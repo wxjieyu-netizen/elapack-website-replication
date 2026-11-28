@@ -20,7 +20,8 @@ const industryContent: Record<
   },
   "Eyewear & Sunglasses": {
     desc: "Slim, structured cases and pouches designed to protect eyewear while communicating brand quality at every touchpoint.",
-    image: "/product-shoppingbag.webp",
+    image: "/images/scenes/eyewear-drawer-box-pouch-1600.webp",
+    imageAlt: "Olive drawer box holding tortoiseshell sunglasses, with a debossed drawstring pouch, microfiber cleaning cloth and ivory carton",
     highlights: [
       "Rigid slide cases & folding cartons",
       "Microfiber pouches & cloths",
@@ -41,7 +42,8 @@ const industryContent: Record<
   },
   "Hair & Wig": {
     desc: "Breathable textile packaging and structured boxes designed to protect and present hair products with care.",
-    image: "/product-textile.webp",
+    image: "/images/scenes/hair-extension-box-satin-bags-1600.webp",
+    imageAlt: "Blush magnetic box with satin lining holding a wavy wig, beside satin drawstring bags and ribbon-tied hair wefts",
     highlights: [
       "Breathable cotton & linen pouches",
       "Structured display boxes",

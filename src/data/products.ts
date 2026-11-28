@@ -250,6 +250,7 @@ export const products: Product[] = [
       "/images/products/custom-ring-boxes/custom-ring-boxes-detail-03.webp",
       "/images/products/custom-ring-boxes/custom-ring-boxes-detail-04.webp",
       "/images/products/custom-ring-boxes/custom-ring-boxes-detail-05.webp",
+      "/images/craft/velvet-ring-insert.webp",
     ],
     galleryAlts: [
       "Navy custom ring box open with a gold band in a velvet slot and a gold foil logo inside the lid",
@@ -258,6 +259,7 @@ export const products: Product[] = [
       "Single-slot and double-slot velvet ring box inserts, top view",
       "Two ring box sizes side by side with a ruler for scale",
       "Ring boxes in three finishes: taupe velvet, black leather-look and burgundy paper",
+      "Navy velvet ring box open on a solitaire ring, with a silver-foil ELAPACK logo inside the lid",
     ],
     descriptionImageAlt: "Hand opening a navy ring box with a gold band inside",
     customizeImageAlt: "Fitting velvet ring inserts into ring boxes by hand",
@@ -454,6 +456,8 @@ export const products: Product[] = [
       "/images/products/magnetic-closure-gift-box/magnetic-closure-gift-box-detail-07.webp",
       "/images/products/magnetic-closure-gift-box/magnetic-closure-gift-box-detail-01.webp",
       "/images/products/magnetic-closure-gift-box/magnetic-closure-gift-box-detail-04.webp",
+      "/images/craft/magnetic-lid-closing.webp",
+      "/images/craft/wrapped-corner-detail.webp",
     ],
     galleryAlts: [
       "Green magnetic closure gift box open with a ring box and a drawstring pouch inside, gold foil logo on the lid",
@@ -462,6 +466,8 @@ export const products: Product[] = [
       "Green magnetic gift box with a black two-cavity EVA insert, top view",
       "Blush magnetic closure gift box open with an inner box and a drawstring pouch",
       "Purple magnetic closure gift box open with a small box and a drawstring pouch inside",
+      "Green textured magnetic box with the lid about to close, gold-foil ELAPACK logo on the lid",
+      "Close-up of a sage rigid box corner showing the wrapped paper and folded edges",
     ],
     descriptionImageAlt: "Hand lifting the magnetic flap of a green gift box holding a ring and a drawstring pouch",
     descriptionImage:
@@ -603,6 +609,7 @@ export const products: Product[] = [
       "/images/products/custom-perfume-boxes/custom-perfume-boxes-detail-04.webp",
       "/images/products/custom-perfume-boxes/custom-perfume-boxes-detail-05.webp",
       "/images/products/custom-perfume-boxes/custom-perfume-boxes-scene-02.webp",
+      "/images/craft/eva-perfume-insert.webp",
     ],
     galleryRatio: "1 / 1",
     descriptionImage:
@@ -1042,6 +1049,7 @@ export const products: Product[] = [
       "/images/products/custom-velvet-pouches/custom-velvet-pouches-detail-02.webp",
       "/images/products/custom-velvet-pouches/custom-velvet-pouches-detail-03.webp",
       "/images/products/custom-velvet-pouches/custom-velvet-pouches-detail-04.webp",
+      "/images/craft/fabric-comparison.webp",
     ],
     galleryRatio: "1 / 1",
     descriptionImage:
@@ -2493,8 +2501,10 @@ export const products: Product[] = [
       category: "Boxes",
       shortDesc: "Slide-out tray in a printed sleeve, with fitted inserts and a ribbon or tab pull — built around your product, from 200 pieces.",
       intro: "A rigid drawer box is a slide-out tray inside a printed sleeve — the box opens sideways, not from the top, so the product is revealed in layers as the tray comes out. ELAPACK makes custom rigid drawer boxes for jewelry, fragrance, gift and multi-item sets, built around your product and your artwork from 200 pieces. This page is about the drawer box as packaging: the sleeve, the tray, the pull and the insert inside it — not a storage drawer or a tool chest.",
-      description: "How the box is built: the sleeve is the outer shell that holds the tray and carries the main print — your logo, colour and finish on the outside face the customer sees first. The tray is the sliding inner box that holds the product and its insert. The tray and the sleeve are specified as a pair: the product cavity is sized to your item and insert first, and the sliding fit — the clearance between the outside of the finished tray and the inside of the finished sleeve — is specified separately. The pull is the way the tray comes out: a ribbon pull, a tab, or a finger notch cut into the tray edge. A ribbon used as a drawer pull is a different detail from a tie that closes a hinged box, and its attachment and clearance at the sleeve opening are confirmed on the sample. The insert is the fitted tray inside the tray: EVA for a contoured, precise fit; sponge for soft cushioning; pearl cotton (EPE) for lightweight shock absorption; or a paper-card fitment where printed copy or a logo belongs beside the product. Flocked, velvet-touch surfaces are available on foam — see our custom foam inserts for the full material comparison.\n\nDrawer boxes suit layered or multi-item presentation — a jewelry set laid out in one tray, a fragrance gift with its accessories beside the bottle, a press-on nail set with its tools in compartments. The slide-out opening also suits repeated opening: the tray comes out and goes back without a hinged lid to align. Against the other rigid structures, the choice is a fit question, not a ranking: a magnetic closure gift box opens from a hinged lid with a magnetic flap, a drawer box slides. Our drawer box packaging guide walks through the sleeve-to-tray fit, the sample checks and the enquiry fields in full — this page is where the box gets specified and ordered.\n\nDrawer boxes are rigid boxes: printed wrap over rigid board, with the same finish range as our other rigid boxes — matt or gloss lamination, varnishing, stamping, embossing, UV coating and gold foil with Pantone colour matching. The sleeve carries the main artwork; the tray edge and pull carry the detail. Board is proposed for your product weight, dimensions and presentation requirements — a thicker board is not automatically a smoother sliding box, and board thickness alone does not establish stacking strength or transport protection, so the proposed construction is confirmed on a loaded sample with your actual product inside. If the box will ship inside an outer carton, say so in the enquiry: the transit outer and route-appropriate protection are agreed separately.\n\nHow ordering works: send your product dimensions and weight, including any accessories that must fit inside; the tray layout you have in mind and how the product must be held in place; the quantity; and your logo artwork (AI, PDF or PNG) and colour reference. We quote the sleeve and tray construction, insert, finish and sampling scope in writing within 1 business day. Approve the finished, loaded sample — tray slide, pull attachment, insert fit and print checked on the actual box, under the intended storage and handling conditions. Production runs after sample approval and payment; drawer boxes ship assembled or in the format agreed for your order — compare actual packed dimensions and assembly requirements rather than assuming one shipping arrangement.\n\nProduct photography is in progress; request a stock sample to check the tray slide and insert fit with your product inside. Ready to specify your drawer box? Send your product measurements and tray layout through our contact page for an itemized quotation.",
-      image: "/images/placeholder/product-coming-soon.svg",
+      description: "How the box is built: the sleeve is the outer shell that holds the tray and carries the main print — your logo, colour and finish on the outside face the customer sees first. The tray is the sliding inner box that holds the product and its insert. The tray and the sleeve are specified as a pair: the product cavity is sized to your item and insert first, and the sliding fit — the clearance between the outside of the finished tray and the inside of the finished sleeve — is specified separately. The pull is the way the tray comes out: a ribbon pull, a tab, or a finger notch cut into the tray edge. A ribbon used as a drawer pull is a different detail from a tie that closes a hinged box, and its attachment and clearance at the sleeve opening are confirmed on the sample. The insert is the fitted tray inside the tray: EVA for a contoured, precise fit; sponge for soft cushioning; pearl cotton (EPE) for lightweight shock absorption; or a paper-card fitment where printed copy or a logo belongs beside the product. Flocked, velvet-touch surfaces are available on foam — see our custom foam inserts for the full material comparison.\n\nDrawer boxes suit layered or multi-item presentation — a jewelry set laid out in one tray, a fragrance gift with its accessories beside the bottle, a press-on nail set with its tools in compartments. The slide-out opening also suits repeated opening: the tray comes out and goes back without a hinged lid to align. Against the other rigid structures, the choice is a fit question, not a ranking: a magnetic closure gift box opens from a hinged lid with a magnetic flap, a drawer box slides. Our drawer box packaging guide walks through the sleeve-to-tray fit, the sample checks and the enquiry fields in full — this page is where the box gets specified and ordered.\n\nDrawer boxes are rigid boxes: printed wrap over rigid board, with the same finish range as our other rigid boxes — matt or gloss lamination, varnishing, stamping, embossing, UV coating and gold foil with Pantone colour matching. The sleeve carries the main artwork; the tray edge and pull carry the detail. Board is proposed for your product weight, dimensions and presentation requirements — a thicker board is not automatically a smoother sliding box, and board thickness alone does not establish stacking strength or transport protection, so the proposed construction is confirmed on a loaded sample with your actual product inside. If the box will ship inside an outer carton, say so in the enquiry: the transit outer and route-appropriate protection are agreed separately.\n\nHow ordering works: send your product dimensions and weight, including any accessories that must fit inside; the tray layout you have in mind and how the product must be held in place; the quantity; and your logo artwork (AI, PDF or PNG) and colour reference. We quote the sleeve and tray construction, insert, finish and sampling scope in writing within 1 business day. Approve the finished, loaded sample — tray slide, pull attachment, insert fit and print checked on the actual box, under the intended storage and handling conditions. Production runs after sample approval and payment; drawer boxes ship assembled or in the format agreed for your order — compare actual packed dimensions and assembly requirements rather than assuming one shipping arrangement.\n\nRequest a stock sample to check the tray slide and insert fit with your product inside. Ready to specify your drawer box? Send your product measurements and tray layout through our contact page for an itemized quotation.",
+      image: "/images/craft/drawer-box-half-open.webp",
+      gallery: ["/images/craft/drawer-box-half-open.webp"],
+      galleryAlts: ["Brown linen-textured drawer box with gold-foil ELAPACK logo, tray half open with a satin ribbon pull"],
       materials: "Rigid board with printed wrap; EVA, sponge, pearl cotton (EPE) or paper-card inserts",
       moq: "200 pcs",
       leadTime: "Typically 15–20 days after sample approval and payment receipt; shipping time is separate",

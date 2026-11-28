@@ -15,6 +15,8 @@ const solutionContent: Record<
     title: string;
     desc: string;
     image: string;
+    /** Close-up craft photos shown as a row under the main image. */
+    crafts?: { src: string; label: string; alt: string }[];
     points: { title: string; desc: string }[];
     links?: { label: string; href: string }[];
   }
@@ -23,6 +25,14 @@ const solutionContent: Record<
     title: "Custom Packaging",
     desc: "From structure and inserts to finish and branding, we turn your idea into packaging that feels consistent with your brand.",
     image: "/custom-options.webp",
+    crafts: [
+      { src: "/images/craft/velvet-ring-insert.webp", label: "Velvet insert", alt: "Navy velvet ring box insert holding a solitaire ring" },
+      { src: "/images/craft/eva-perfume-insert.webp", label: "EVA insert", alt: "Black EVA insert cut to a square perfume bottle" },
+      { src: "/images/craft/paper-card-necklace-insert.webp", label: "Paper-card insert", alt: "Paper-card necklace insert with a pendant in a lilac-lined box" },
+      { src: "/images/craft/magnetic-lid-closing.webp", label: "Magnetic closure", alt: "Green magnetic box lid about to close" },
+      { src: "/images/craft/drawer-box-half-open.webp", label: "Drawer & ribbon pull", alt: "Brown drawer box with the tray half open on a satin pull" },
+      { src: "/images/craft/pantone-colour-match.webp", label: "Colour-matched set", alt: "Forest-green box, paper bag and velvet pouch beside a fan of green colour swatches" },
+    ],
     points: [
       {
         title: "Structure Design",
@@ -51,6 +61,14 @@ const solutionContent: Record<
     title: "Materials & Finishes",
     desc: "Choose from premium materials and logo techniques that match your price point and brand image.",
     image: "/about-materials.webp",
+    crafts: [
+      { src: "/images/craft/gold-foil-linen-box.webp", label: "Gold foil", alt: "Gold-foil ELAPACK logo on a brown linen-textured box lid" },
+      { src: "/images/craft/silver-foil-navy-box.webp", label: "Silver foil", alt: "Silver-foil ELAPACK logo on a navy textured box lid" },
+      { src: "/images/craft/blind-deboss-microfiber.webp", label: "Blind deboss", alt: "Blind-debossed ELAPACK logo on a green microfiber pouch" },
+      { src: "/images/craft/spot-uv-black-box.webp", label: "Spot UV", alt: "Glossy spot-UV ELAPACK logo on a matt black box" },
+      { src: "/images/craft/wrapped-corner-detail.webp", label: "Wrapped corners", alt: "Close-up of a sage rigid box corner with wrapped paper edges" },
+      { src: "/images/craft/fabric-comparison.webp", label: "Fabrics", alt: "Velvet, microfiber, satin, cotton and canvas swatches side by side" },
+    ],
     points: [
       {
         title: "Papers & Board",
@@ -262,6 +280,17 @@ export default function Solutions() {
                 height={768}
               />
             </div>
+
+            {solutionContent[sol].crafts && (
+              <ul className="craft-grid">
+                {solutionContent[sol].crafts!.map((c) => (
+                  <li key={c.src} className="craft-tile">
+                    <img src={c.src} alt={c.alt} loading="lazy" width={1200} height={1200} />
+                    <span>{c.label}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
 
             <div className="solution-points-grid">
               {solutionContent[sol].points.map((point) => (
