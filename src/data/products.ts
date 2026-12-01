@@ -136,7 +136,11 @@ export const products: Product[] = [
       },
       {
         q: "What payment methods do you accept?",
-        a: "We accept T/T (bank transfer) and PayPal.",
+        a: "Payment is by T/T (bank transfer) or PayPal. Smaller orders are paid in full; larger orders can be paid with a 50% deposit and the 50% balance before shipment. Sample fees are paid in advance.",
+      },
+      {
+        q: "Are tooling costs charged separately?",
+        a: "Yes, on the first order: foil stamping plates, printing plates and cutting dies are charged separately — a cutting die costs USD 35–65 depending on the design. Repeat orders of the same design carry no tooling charge.",
       },
     ],
     customizationOptions: [
@@ -221,7 +225,11 @@ export const products: Product[] = [
       },
       {
         q: "What payment methods do you accept?",
-        a: "We accept T/T (bank transfer) and PayPal.",
+        a: "Payment is by T/T (bank transfer) or PayPal. Smaller orders are paid in full; larger orders can be paid with a 50% deposit and the 50% balance before shipment. Sample fees are paid in advance.",
+      },
+      {
+        q: "Are tooling costs charged separately?",
+        a: "Yes, on the first order: foil stamping plates, printing plates and cutting dies are charged separately — a cutting die costs USD 35–65 depending on the design. Repeat orders of the same design carry no tooling charge.",
       },
     ],
     customizationOptions: [
@@ -426,7 +434,11 @@ export const products: Product[] = [
       },
       {
         q: "What payment methods do you accept?",
-        a: "We accept T/T (bank transfer) and PayPal.",
+        a: "Payment is by T/T (bank transfer) or PayPal. Smaller orders are paid in full; larger orders can be paid with a 50% deposit and the 50% balance before shipment. Sample fees are paid in advance.",
+      },
+      {
+        q: "Are tooling costs charged separately?",
+        a: "Yes, on the first order: foil stamping plates, printing plates and cutting dies are charged separately — a cutting die costs USD 35–65 depending on the design. Repeat orders of the same design carry no tooling charge.",
       },
     ],
     customizationOptions: [
@@ -687,7 +699,11 @@ export const products: Product[] = [
       },
       {
         q: "What payment methods do you accept?",
-        a: "We accept T/T (bank transfer) and PayPal.",
+        a: "Payment is by T/T (bank transfer) or PayPal. Smaller orders are paid in full; larger orders can be paid with a 50% deposit and the 50% balance before shipment. Sample fees are paid in advance.",
+      },
+      {
+        q: "Are tooling costs charged separately?",
+        a: "Yes, on the first order: foil stamping plates, printing plates and cutting dies are charged separately — a cutting die costs USD 35–65 depending on the design. Repeat orders of the same design carry no tooling charge.",
       },
     ],
     customizationOptions: [
@@ -778,7 +794,11 @@ export const products: Product[] = [
       },
       {
         q: "What payment methods do you accept?",
-        a: "We accept T/T (bank transfer) and PayPal.",
+        a: "Payment is by T/T (bank transfer) or PayPal. Smaller orders are paid in full; larger orders can be paid with a 50% deposit and the 50% balance before shipment. Sample fees are paid in advance.",
+      },
+      {
+        q: "Are tooling costs charged separately?",
+        a: "Yes, on the first order: foil stamping plates, printing plates and cutting dies are charged separately — a cutting die costs USD 35–65 depending on the design. Repeat orders of the same design carry no tooling charge.",
       },
     ],
     customizationOptions: [
@@ -860,7 +880,11 @@ export const products: Product[] = [
       },
       {
         q: "What payment methods do you accept?",
-        a: "We accept T/T (bank transfer) and PayPal.",
+        a: "Payment is by T/T (bank transfer) or PayPal. Smaller orders are paid in full; larger orders can be paid with a 50% deposit and the 50% balance before shipment. Sample fees are paid in advance.",
+      },
+      {
+        q: "Are tooling costs charged separately?",
+        a: "Yes, on the first order: foil stamping plates, printing plates and cutting dies are charged separately — a cutting die costs USD 35–65 depending on the design. Repeat orders of the same design carry no tooling charge.",
       },
     ],
     customizationOptions: [
@@ -932,7 +956,11 @@ export const products: Product[] = [
       },
       {
         q: "What payment methods do you accept?",
-        a: "We accept T/T (bank transfer) and PayPal.",
+        a: "Payment is by T/T (bank transfer) or PayPal. Smaller orders are paid in full; larger orders can be paid with a 50% deposit and the 50% balance before shipment. Sample fees are paid in advance.",
+      },
+      {
+        q: "Are tooling costs charged separately?",
+        a: "Yes, on the first order: foil stamping plates, printing plates and cutting dies are charged separately — a cutting die costs USD 35–65 depending on the design. Repeat orders of the same design carry no tooling charge.",
       },
     ],
     customizationOptions: [
@@ -1017,7 +1045,11 @@ export const products: Product[] = [
       },
       {
         q: "What payment methods do you accept?",
-        a: "We accept T/T (bank transfer) and PayPal.",
+        a: "Payment is by T/T (bank transfer) or PayPal. Smaller orders are paid in full; larger orders can be paid with a 50% deposit and the 50% balance before shipment. Sample fees are paid in advance.",
+      },
+      {
+        q: "Are tooling costs charged separately?",
+        a: "Yes, on the first order: foil stamping plates, printing plates and cutting dies are charged separately — a cutting die costs USD 35–65 depending on the design. Repeat orders of the same design carry no tooling charge.",
       },
     ],
     customizationOptions: [
