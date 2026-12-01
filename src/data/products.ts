@@ -2038,7 +2038,7 @@ export const products: Product[] = [
   },
   {
     slug: "custom-microfiber-pouches",
-    name: "Custom Microfiber Pouches",
+    name: "Custom Microfiber Pouches & Bags",
     keyFacts: [
       ...KEY_FACTS_LINES,
       "Microfiber pouches for eyewear and jewelry; size, lining and logo method are confirmed on a sample",
