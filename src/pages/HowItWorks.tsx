@@ -18,7 +18,14 @@ const keyFacts: [string, string][] = [
     "Shipping",
     "From Shanghai or Shenzhen, by sea or air; DDP quoted on request",
   ],
-  ["Payment", "T/T or PayPal"],
+  [
+    "Payment",
+    "T/T or PayPal — smaller orders paid in full; larger orders 50% deposit, 50% balance before shipment; sample fees paid in advance",
+  ],
+  [
+    "Tooling",
+    "Foil plates, printing plates and cutting dies charged separately on the first order (cutting dies USD 35–65); no tooling charge on repeat orders",
+  ],
 ];
 
 const steps: {
@@ -133,6 +140,14 @@ const faqs = [
   {
     q: "How long does production take?",
     a: "15–20 days for 200–20,000 pieces and 30–35 days for 20,000–50,000 pieces, counted from sample approval and payment. Sampling (3–5 days) and shipping time are additional.",
+  },
+  {
+    q: "What are the payment terms for a new customer?",
+    a: "Smaller orders are paid in full; larger orders can be paid with a 50% deposit and the 50% balance before shipment. Sample fees are paid in advance. Payment is by T/T or PayPal.",
+  },
+  {
+    q: "Are tooling costs charged separately?",
+    a: "Yes, on the first order: foil stamping plates, printing plates and cutting dies are charged separately — a cutting die costs USD 35–65 depending on the design. Repeat orders of the same design carry no tooling charge.",
   },
   {
     q: "Can you match our brand colour exactly?",
