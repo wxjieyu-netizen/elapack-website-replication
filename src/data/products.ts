@@ -1061,18 +1061,18 @@ export const products: Product[] = [
   },
   {
     slug: "custom-velvet-pouches",
-    name: "Custom Velvet Pouches",
+    name: "Custom Velvet & Suede Pouches",
     keyFacts: [
       ...KEY_FACTS_LINES,
       "Styles: drawstring, flap, envelope and zipper; made to your colour, size and logo. Can be colour-matched with ELAPACK rigid boxes for a box-plus-pouch set.",
     ],
     category: "Pouches & Bags",
     shortDesc:
-      "Soft velvet pouches in drawstring, flap, envelope and zipper styles — your colour, size and logo.",
+      "Soft velvet and microsuede pouches in drawstring, flap, envelope and zipper styles — your colour, size and logo.",
     description:
-      "Custom velvet pouches for programs that want a plush, gift-ready feel at first touch. The dense velvet pile cushions jewelry, eyewear and small luxury goods, and the same pouch carries brands through retail, gifting and unboxing moments. Choose your closure — drawstring, flap, envelope or zipper — your Pantone-matched velvet colour, and your logo silkscreened, hot-stamped or woven into a label. Custom sizing is reviewed against the product and construction, from small gift pouches to larger presentation bags. Orders start at 200 pieces. Typical production takes 15–20 days after sample approval and payment receipt; shipping time is quoted separately. Velvet colour is reviewed against the approved sample before bulk. A custom sample (USD 30 plus USD 25 shipping, 3–5 days) settles pile direction, shade and logo hand before the production order — the cheapest way to see the exact fabric your program will carry.",
+      "Custom velvet pouches for programs that want a plush, gift-ready feel at first touch. The dense velvet pile cushions jewelry, eyewear and small luxury goods, and the same pouch carries brands through retail, gifting and unboxing moments. Choose your closure — drawstring, flap, envelope or zipper — your Pantone-matched velvet colour, and your logo silkscreened, hot-stamped or woven into a label. Custom sizing is reviewed against the product and construction, from small gift pouches to larger presentation bags. Orders start at 200 pieces. Typical production takes 15–20 days after sample approval and payment receipt; shipping time is quoted separately. Velvet colour is reviewed against the approved sample before bulk. A custom sample (USD 30 plus USD 25 shipping, 3–5 days) settles pile direction, shade and logo hand before the production order — the cheapest way to see the exact fabric your program will carry.\n\nTwo fabrics share this page. Velvet has a deeper pile with a soft sheen; microsuede is matte, with a fine, smooth hand. The gallery shows microsuede drawstring pouches; the photo below shows velvet drawstring pouches beside microfiber envelope pouches. If you are choosing between them, sample both with your product inside.",
     intro:
-      "Custom velvet pouches for jewelry, eyewear and small gifts. Choose a drawstring, flap, envelope or zipper closure, match the velvet to your Pantone colour, and add your logo by silkscreen, hot stamp or woven label. MOQ 200 pcs. Custom samples ship in 3–5 days.",
+      "Custom velvet and suede (microsuede) pouches for jewelry, eyewear and small gifts. Choose a drawstring, flap, envelope or zipper closure, match the velvet to your Pantone colour, and add your logo by silkscreen, hot stamp or woven label. MOQ 200 pcs. Custom samples ship in 3–5 days.",
     image:
       "/images/products/custom-velvet-pouches/custom-velvet-pouches-hero.webp",
     gallery: [
@@ -1084,13 +1084,14 @@ export const products: Product[] = [
       "/images/craft/fabric-comparison.webp",
     ],
     galleryRatio: "1 / 1",
-    descriptionImage:
-      "/images/products/custom-velvet-pouches/custom-velvet-pouches-description.webp",
+    descriptionImage: "/images/scenes/velvet-microfiber-jewelry-pouches.webp",
+    descriptionImageAlt: "Rose and caramel velvet drawstring pouches with an ELAPACK logo beside two microfiber envelope pouches holding gold hoop earrings",
     customizeImage:
-      "/images/products/custom-velvet-pouches/custom-velvet-pouches-customize.webp",
-    descriptionImageRatio: "1 / 1",
+      "/images/products/custom-velvet-pouches/custom-velvet-pouches-description.webp",
+    customizeImageAlt: "Fourteen colours of microsuede drawstring pouches with a printed logo",
+    descriptionImageRatio: "16 / 9",
     customizeImageRatio: "1 / 1",
-    materials: "Velvet, cotton cord drawstring",
+    materials: "Velvet or microsuede; cord or satin ribbon drawstring",
     moq: "200 pcs",
     leadTime: "Typically 15–20 days after sample approval and payment receipt; shipping time separate",
     industries: ["Jewelry", "Eyewear & Sunglasses", "Gift"],
@@ -2046,8 +2047,14 @@ export const products: Product[] = [
     shortDesc:
       "Microfiber pouches that clean as they carry — eyewear sleeves, jewelry pouches and cloth-plus-pouch sets with your logo.",
     description:
-      "Custom microfiber pouches for programs where the packaging works twice: it carries the product and polishes it. The fine synthetic weave lifts oils and dust without scratching, which makes it the standard companion for eyewear, sunglasses, screens and polished jewelry. Order the pouch alone, or as a set with a custom-printed microfiber cleaning cloth inside — a proven retail and care-kit combination. Made to order in your size and colour, with drawstring or flap closure and your logo. Product photography is in progress; request a stock sample to test the wipe performance.",
-    image: "/images/placeholder/product-coming-soon.svg",
+      "Custom microfiber pouches for programs where the packaging works twice: it carries the product and polishes it. The fine synthetic weave lifts oils and dust without scratching, which makes it the standard companion for eyewear, sunglasses, screens and polished jewelry. Order the pouch alone, or as a set with a custom-printed microfiber cleaning cloth inside — a proven retail and care-kit combination. Made to order in your size and colour, with drawstring or flap closure and your logo. Request a stock sample to test the wipe performance.",
+    image: "/images/craft/blind-deboss-microfiber.webp",
+    gallery: ["/images/craft/blind-deboss-microfiber.webp"],
+    galleryAlts: ["Green microfiber envelope pouch with a blind-debossed ELAPACK logo and stitched edges"],
+    galleryRatio: "1 / 1",
+    descriptionImage: "/images/scenes/velvet-microfiber-jewelry-pouches.webp",
+    descriptionImageAlt: "Microfiber envelope pouches holding gold hoop earrings beside velvet drawstring pouches",
+    descriptionImageRatio: "16 / 9",
     materials: "Microfiber, drawstring cord",
     moq: "200 pcs",
     leadTime: "Typically 15–20 days after sample approval and payment receipt; shipping time separate",

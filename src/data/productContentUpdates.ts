@@ -526,6 +526,18 @@ export const productContentUpdates: Record<string, any> = {
       [
         "Review fabric, seams and branding on a sample",
         "Check the proposed fabric specification, seam position, opening and artwork placement before approving the pouch. Packaging suitability and cleaning performance are separate requirements. If your project also needs cleaning performance or compatibility with a coated surface, discuss the required evidence or testing separately."
+      ],
+      [
+        "Styles, fabric and weight",
+        "Microfiber pouches are made as flap (envelope) pouches, drawstring pouches or zipper pouches. The fabric is 100% polyester or 80% polyester / 20% polyamide microfiber, conventionally 180–230 g, with other weights on request. Colour is matched to your reference and approved on the sample."
+      ],
+      [
+        "Logo options on microfiber",
+        "The usual routes are blind deboss, hot stamping in gold or silver, silkscreen and digital printing. Fine lines and very small text are checked on the sample. Tooling is charged on the first order only — a foil plate is USD 35 — and repeat orders carry no tooling charge; minimum text sizes per method are on the logo printing page."
+      ],
+      [
+        "Microfiber, suede or velvet?",
+        "Microfiber has a fine, smooth surface and doubles as a wiping cloth for lenses and polished metal. Microsuede is matte with a soft, brushed hand; velvet has a raised pile with a soft sheen. If you are choosing between them, sample two side by side with your product inside."
       ]
     ],
     "checks": [
@@ -614,7 +626,7 @@ export const productContentUpdates: Record<string, any> = {
       ],
       [
         "Can I print my logo on a microfiber pouch?",
-        "Yes — logo printing in one or multiple colours is the standard branding route for microfiber pouches, matched to your artwork. Other branding methods can be reviewed in the quotation if your design needs them. Send a vector file with the size and position you want — the result is approved on the physical sample before production."
+        "Yes. Blind deboss, gold or silver hot stamping, silkscreen and digital printing all work on microfiber; printing in one or more colours is matched to your artwork. Send a vector file with the size and position you want — the result is approved on the physical sample before production."
       ],
       [
         "What is the minimum order and sample process for microfiber pouches?",
@@ -622,6 +634,11 @@ export const productContentUpdates: Record<string, any> = {
       ]
     ],
     "links": [
+      [
+        "/custom-logo-printing/",
+        "Logo printing options and costs",
+        "logo 工艺与开版费说明"
+      ],
       [
         "/eyewear-packaging/",
         "Explore eyewear packaging",
