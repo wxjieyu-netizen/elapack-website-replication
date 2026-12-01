@@ -615,8 +615,6 @@ export const products: Product[] = [
       "/images/products/custom-perfume-boxes/custom-perfume-boxes-hero.webp",
     gallery: [
       "/images/products/custom-perfume-boxes/custom-perfume-boxes-hero.webp",
-      "/images/products/custom-perfume-boxes/custom-perfume-boxes-detail-01.webp",
-      "/images/products/custom-perfume-boxes/custom-perfume-boxes-detail-02.webp",
       "/images/products/custom-perfume-boxes/custom-perfume-boxes-detail-03.webp",
       "/images/products/custom-perfume-boxes/custom-perfume-boxes-detail-04.webp",
       "/images/products/custom-perfume-boxes/custom-perfume-boxes-detail-05.webp",
