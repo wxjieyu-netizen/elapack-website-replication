@@ -515,8 +515,8 @@ export const productContentUpdates: Record<string, any> = {
     }
   },
   "custom-microfiber-pouches": {
-    "title": "Custom Microfiber Pouches with Logo | ELAPACK",
-    "meta": "Custom microfiber packaging pouches with your logo, MOQ 200. Send item dimensions, closure requirements and artwork for a packaging quote.",
+    "title": "Custom Microfiber Pouches & Bags with Logo | ELAPACK",
+    "meta": "Custom microfiber pouches and bags with your logo — envelope, drawstring or zipper, blind deboss or foil logo. MOQ 200; samples in 3–5 days.",
     "intro": "Custom microfiber packaging pouches with your logo, from 200 pieces. Share item dimensions, opening requirements and artwork for a quotation.",
     "body": [
       [
