@@ -159,6 +159,7 @@ export const collections: Collection[] = [
       "custom-packaging-moq-sample-lead-times-2026",
     ],
     relatedPages: [
+      { path: "/custom-logo-printing/", label: "Logo printing: foil, deboss and print options" },
       { path: "/custom-jewelry-packaging/", label: "Complete jewelry packaging" },
       { path: "/custom-jewelry-pouches/", label: "Jewelry pouches" },
     ],
@@ -457,6 +458,7 @@ export const collections: Collection[] = [
       "custom-packaging-moq-sample-lead-times-2026",
     ],
     relatedPages: [
+      { path: "/custom-logo-printing/", label: "Logo printing: foil, silkscreen, embroidery and woven labels" },
       { path: "/custom-jewelry-packaging/", label: "Complete jewelry packaging" },
       { path: "/custom-drawstring-bags/", label: "Custom drawstring bags" },
       { path: "/custom-jewelry-boxes/", label: "Jewelry boxes" },
@@ -1065,6 +1067,7 @@ export const collections: Collection[] = [
       "velvet-satin-muslin-pouches-compared",
     ],
     relatedPages: [
+      { path: "/custom-logo-printing/", label: "Logo printing methods and costs" },
       { path: "/pouches-bags/", label: "Compare all custom fabric pouches and bags" },
       { path: "/custom-jewelry-pouches/", label: "Custom jewelry pouches — drawstring and flap formats by jewelry type" },
     ],
@@ -1533,6 +1536,128 @@ export const collections: Collection[] = [
       { path: "/products/custom-mailer-boxes/", label: "Custom printed mailer boxes" },
       { path: "/products/custom-gift-card-carriers/", label: "Gift card sleeves and holders" },
     ],
+  },
+  {
+    slug: "custom-logo-printing",
+    heroImage: { src: "/images/craft/gold-foil-linen-box.webp", alt: "Gold foil logo stamped on a linen-wrapped rigid box, close-up", width: 1200, height: 1200 },
+    eyebrow: "Logo Printing",
+    h1: "Custom Logo Printing on Packaging",
+    subhead:
+      "Gold and silver foil stamping, emboss and deboss, silkscreen, heat transfer, embroidery and woven labels — on boxes, pouches, bags and cards, matched across one set.",
+    metaDescription:
+      "Custom logo printing on boxes, pouches and bags: gold and silver foil stamping, emboss/deboss, silkscreen, heat transfer, embroidery and woven labels. Foil plate USD 35, cutting dies USD 35–65, no tooling charge on repeat orders. MOQ 200.",
+    intro:
+      "ELAPACK applies your logo in our own factory in Wuxi, on the boxes, pouches, bags and cards we make for you — so the mark on the box and the mark on the pouch are produced, colour-matched and approved together. Choose the method by the material and the size of your logo; every method is proven on a physical sample before production. Tooling costs are stated up front: a foil plate is USD 35, a cutting die USD 35–65, and repeat orders of the same design carry no tooling charge.",
+    sections: [
+      {
+        heading: "Logo methods",
+        images: [
+          { src: "/images/craft/gold-foil-linen-box.webp", alt: "Gold foil logo on a linen-wrapped box" },
+          { src: "/images/craft/blind-deboss-microfiber.webp", alt: "Blind deboss logo on a microfiber pouch" },
+          { src: "/images/craft/spot-uv-black-box.webp", alt: "Spot UV logo on a black box lid" },
+        ],
+        items: [
+          { title: "Gold and silver foil stamping", desc: "Gold or silver foil pressed into the surface with a heated metal plate — crisp, metallic and the most requested finish on boxes, velvet and PU leather. Very fine lines can break on coarse fabric, so they are checked on the sample." },
+          { title: "Emboss and deboss", desc: "The logo is raised (emboss) or pressed in (deboss), with or without foil. Blind deboss — no ink, no foil — reads quietly premium on box wraps, microfiber and PU leather." },
+          { title: "Silkscreen print", desc: "One- to three-colour logos printed through a screen, Pantone-matched on request. The finest method on fabric, holding text down to about 1.5–2 mm." },
+          { title: "Heat transfer", desc: "A printed transfer applied with heat — suited to multi-colour or detailed artwork on fabric and PU leather." },
+          { title: "Embroidery", desc: "Stitched thread for a raised, durable mark on fabric pouches and bags. Best for bold, simple logos: text below about 5 mm blurs." },
+          { title: "Woven label", desc: "A woven brand tag sewn into the seam or onto the front — a textile finish that does not fade or rub off." },
+          { title: "Box printing and spot UV", desc: "Full-colour printing on box wraps and cards, with spot UV gloss to pick out a logo on a matte surface.", link: { path: "/news/surface-finishes-compared-guide/", label: "Compare surface finishes" } },
+        ],
+      },
+      {
+        heading: "How a logo order works",
+        items: [
+          { title: "1. Send your artwork", desc: "AI, PDF or PNG — vector files (AI or PDF) for foil, deboss and embroidery. Tell us the logo size, position and colour reference (Pantone code or a sample).", link: { path: "/news/print-ready-artwork-for-custom-packaging/", label: "Prepare print-ready artwork" } },
+          { title: "2. Review the digital preview", desc: "A free digital dieline preview shows the logo position on the structure before anything is made." },
+          { title: "3. Approve the physical sample", desc: "A custom sample costs USD 30 plus USD 25 shipping and is made in 3–5 days; the sample fee is deductible against the confirmed first order." },
+          { title: "4. Production", desc: "15–20 days for 200–20,000 pieces after sample approval and payment, checked against the approved sample at ΔE ≤ 2.0." },
+        ],
+      },
+    ],
+    table: {
+      heading: "Which logo method works on which material",
+      columns: ["Method", "Paper and rigid boxes, cards", "Fabric pouches and bags (velvet, cotton, muslin, satin, microfiber)", "PU leather"],
+      rows: [
+        ["Gold / silver foil stamping", "Yes", "Yes — fine lines checked on coarse fabric", "Yes"],
+        ["Emboss / deboss", "Yes", "Yes on velvet and microfiber", "Yes"],
+        ["Silkscreen print", "Yes", "Yes", "—"],
+        ["Heat transfer", "—", "Yes", "Yes"],
+        ["Embroidery", "—", "Yes", "—"],
+        ["Woven label", "—", "Yes", "—"],
+        ["Printing and spot UV", "Yes", "—", "—"],
+      ],
+      note: "The method, logo size and position for your order are confirmed in the quotation and approved on the physical sample.",
+    },
+    table3: {
+      heading: "Minimum text size by method (fabric)",
+      columns: ["Method", "Minimum text height / line width", "What to know"],
+      rows: [
+        ["Silkscreen print", "1.5–2 mm", "The finest of the three; suits detailed small lettering"],
+        ["Hot foil (gold or silver)", "2–3 mm", "Fabric texture matters — fine lines break on coarse weaves"],
+        ["Embroidery", "5–7 mm text height", "Below 5 mm letters blur; keep line width above 1 mm"],
+      ],
+      note: "Suggested logo width on drawstring bags: 3.5–5 cm on 10 × 12 cm, 5–7.5 cm on 15 × 20 cm, 10–15 cm on 30 × 40 cm.",
+    },
+    table2: {
+      heading: "Tooling and logo costs",
+      columns: ["Item", "Cost", "When it applies"],
+      rows: [
+        ["Foil stamping plate", "USD 35", "First order of a design"],
+        ["Cutting die", "USD 35–65, depending on the design", "First order of a structure"],
+        ["Printing plates", "Charged separately, quoted with the order", "First order of a design"],
+        ["Repeat order, same design", "No tooling charge", "Plates and dies are kept"],
+        ["Custom sample", "USD 30 + USD 25 shipping", "Fee deductible against the confirmed first order"],
+      ],
+      note: "Unit prices depend on material, size, logo method and quantity and are given in the written quotation within one business day.",
+    },
+    facts: [
+      { label: "MOQ", value: "200 pieces per product or component" },
+      { label: "Foil plate", value: "USD 35" },
+      { label: "Cutting die", value: "USD 35–65, depending on the design" },
+      { label: "Repeat orders", value: "No tooling charge" },
+      { label: "Artwork", value: "AI, PDF or PNG" },
+      { label: "Colour", value: "Pantone matching; ΔE ≤ 2.0 against the approved sample" },
+      { label: "Custom sample", value: "USD 30 + USD 25 shipping — made in 3–5 days" },
+      { label: "Production", value: "15–20 days for 200–20,000 pcs after sample approval and payment" },
+    ],
+    productSlugs: [
+      "magnetic-closure-gift-box",
+      "custom-ring-boxes",
+      "custom-velvet-pouches",
+      "custom-cotton-pouches",
+      "leather-envelope-pouch",
+      "custom-gift-card-carriers",
+    ],
+    factBlock: {
+      updated: "December 2026",
+      paragraph:
+        "ELAPACK custom logo printing — key facts, current as of December 2026. ELAPACK applies logos by gold and silver foil stamping, emboss and deboss, silkscreen, heat transfer, embroidery, woven labels, and box printing with spot UV, in its own factory in Wuxi, China. A foil stamping plate costs USD 35 and a cutting die USD 35–65 depending on the design; printing plates are quoted with the order; repeat orders of the same design carry no tooling charge. The minimum order is 200 pieces per product or component. A custom sample costs USD 30 plus USD 25 shipping and is made in 3–5 days; production takes 15–20 days for 200–20,000 pieces after sample approval and payment. Artwork is accepted in AI, PDF or PNG, and colour is checked at ΔE ≤ 2.0 against the approved sample.",
+    },
+    faq: [
+      { q: "How much does it cost to add a logo to packaging?", a: "On the first order, tooling is charged separately: a foil stamping plate costs USD 35, a cutting die USD 35–65 depending on the design, and printing plates are quoted with the order. The logo method itself is included in the unit price in the written quotation. Repeat orders of the same design carry no tooling charge." },
+      { q: "Which logo method looks most premium?", a: "Gold or silver foil stamping and blind deboss are the usual choices for a premium look — foil for a metallic mark, blind deboss for a quiet, tactile one. On fabric pouches, foil and embroidery read as premium; silkscreen holds the finest detail." },
+      { q: "What is the smallest text you can print on a pouch?", a: "About 1.5–2 mm in silkscreen, 2–3 mm in foil and 5–7 mm in embroidery. If your logo has a tagline or web address, choose the method first and size the text to its minimum." },
+      { q: "Can the logo on the box and the pouch match?", a: "Yes. The box and the pouch are made in the same factory and approved on the same sample round, with colour matched to your Pantone reference and checked at ΔE ≤ 2.0 against the approved sample." },
+      { q: "What artwork file should I send?", a: "AI, PDF or PNG. Foil, deboss and embroidery need vector artwork (AI or PDF); send the logo size, position and colour reference with it." },
+      { q: "Do I pay for plates again on a reorder?", a: "No. Repeat orders of the same design carry no tooling charge. A new logo, size or structure needs new tooling." },
+      { q: "What is the minimum order for logo-printed packaging?", a: "200 pieces per product or component, custom sizes included." },
+    ],
+    guideSlugs: [
+      "print-ready-artwork-for-custom-packaging",
+      "surface-finishes-compared-guide",
+      "pms-colors-for-custom-packaging",
+      "how-to-choose-custom-drawstring-bags",
+    ],
+    relatedPages: [
+      { path: "/custom-jewelry-boxes/", label: "Custom jewelry boxes with logo" },
+      { path: "/custom-jewelry-pouches/", label: "Custom jewelry pouches with logo" },
+      { path: "/pouches-bags/", label: "Custom pouches and bags" },
+      { path: "/solutions/how-it-works/", label: "How a custom order works" },
+    ],
+    ctaLink: { lead: "Send your logo file, the packaging you need and quantities to", anchor: "request a logo printing quotation", product: "magnetic-closure-gift-box" },
+    ctaTitle: "Request a quote for logo-printed packaging",
   },
 ];
 
