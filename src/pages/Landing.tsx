@@ -28,6 +28,14 @@ export default function Landing({ slug }: { slug: string }) {
 
   if (!landing) return null;
 
+  const quoteUrl =
+    slug === "boxes" ? "/contact/?product=magnetic-closure-gift-box"
+    : slug === "sets" ? "/contact/?product=custom-packaging-sets"
+    : "/contact/";
+  const whatsappUrl = `https://wa.me/8618626352096?text=${encodeURIComponent(
+    `Hi ELAPACK, I'd like a quote for custom ${landing.eyebrow.toLowerCase()}.`,
+  )}`;
+
   const catalogCategory = catalogCategoryBySlug[slug];
   const catalogProducts = catalogCategory
     ? products.filter((p) => p.category === catalogCategory)
@@ -42,6 +50,15 @@ export default function Landing({ slug }: { slug: string }) {
           <p className="eyebrow reveal">{landing.eyebrow}</p>
           <h1 className="page-title reveal reveal-delay-1">{landing.h1}</h1>
           <p className="page-subtitle reveal reveal-delay-2">{landing.subhead}</p>
+          <div className="landing-hero-actions reveal reveal-delay-3">
+            <Link to={quoteUrl} className="pd-btn pd-btn-glass">Get a Quote</Link>
+            <a href={whatsappUrl} className="pd-btn pd-btn-sage" target="_blank" rel="noopener noreferrer">
+              WhatsApp Us
+            </a>
+          </div>
+          <p className="landing-hero-note reveal reveal-delay-3">
+            From 200 pcs · Written quote within 1 business day
+          </p>
         </div>
       </section>
 
@@ -316,7 +333,7 @@ export default function Landing({ slug }: { slug: string }) {
               Message Tina on WhatsApp or phone:{" "}
               <a href="https://wa.me/8618626352096">+86 186 2635 2096</a>
               {" "}· Email: <a href="mailto:tina@elapack.com">tina@elapack.com</a>
-              {" "}· <Link to={slug === "boxes" ? "/contact/?product=magnetic-closure-gift-box" : slug === "sets" ? "/contact/?product=custom-packaging-sets" : "/contact/"}>Send project details</Link>
+              {" "}· <Link to={quoteUrl}>Send project details</Link>
             </p>
           </div>
         </div>

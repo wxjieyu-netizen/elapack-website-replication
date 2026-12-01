@@ -1670,6 +1670,32 @@
   margin: 0 auto;
 }
 
+/* Landing hero CTAs (pouches-bags / boxes / sets) */
+.landing-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: var(--space-6);
+}
+
+.landing-hero-actions .pd-btn {
+  min-width: 13rem;
+}
+
+.landing-hero-note {
+  margin-top: 0.875rem;
+  font-size: var(--fs-kicker);
+  letter-spacing: 0.04em;
+  color: var(--color-text-soft);
+}
+
+@media (max-width: 480px) {
+  .landing-hero-actions .pd-btn {
+    padding: 0.9rem 1.75rem;
+  }
+}
+
 /* ===== Filter Bar ===== */
 .filter-bar-wrapper {
   padding: var(--space-5) 0;
