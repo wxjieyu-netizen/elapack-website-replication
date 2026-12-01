@@ -2930,17 +2930,17 @@ export const products: Product[] = [
     name: "Custom Gift Card Carriers & Sleeves",
     keyFacts: [
       ...KEY_FACTS_LINES,
-      "Paper card sleeves and leather card holders, sized to your actual card; structure, material and logo finish are confirmed in the quotation and approved sample",
+      "Paper card sleeves and PU leather card holders, sized to your actual card; structure, material and logo finish are confirmed in the quotation and approved sample",
     ],
     category: "Packaging Paper",
     shortDesc:
-      "Custom gift card carriers with your logo — printed paper sleeves and leather card holders, sized to your card, from 200 pieces.",
+      "Custom gift card carriers with your logo — printed paper sleeves and PU leather card holders, sized to your card, from 200 pieces.",
     intro:
-      "Custom gift card carriers for retail, hospitality and gifting brands: printed paper card sleeves for the counter and the mailer, and leather card holders for gift cards that should feel like part of the present. Each carrier is sized to your actual card and finished with your logo — from 200 pieces, with a written quotation within one business day.",
+      "Custom gift card carriers for retail, hospitality and gifting brands: printed paper card sleeves for the counter and the mailer, and PU leather card holders for gift cards that should feel like part of the present. Each carrier is sized to your actual card and finished with your logo — from 200 pieces, with a written quotation within one business day.",
     description:
-      "A gift card is small, but the carrier decides how it is received. ELAPACK makes two families of gift card carriers to order. Paper card sleeves, envelopes and folded holders are printed on paperboard or specialty paper with your artwork, and can be finished with foil stamping, embossing or spot UV; the front panel carries the brand and the card slides in and is held by fit. Leather card holders turn the card into a keepsake: a slim leather holder with a foil or blind-debossed logo that the recipient keeps after the card is used.\n\nEvery carrier is sized from the card you will actually use. Most plastic gift cards follow the CR80 bank-card size (85.60 × 53.98 mm), but paper vouchers and oversized promotional cards often do not, so send the measured card with the enquiry. Retention — the card stays in through handling but slides out without bending — is checked on the physical sample before production.\n\nCarriers can be ordered on their own or matched to a gift box, pouch or paper bag in the same colour and logo, with each component at its own 200-piece minimum. A custom sample costs USD 30 plus USD 25 shipping and is made in 3–5 days; production takes 15–20 days for 200–20,000 pieces after sample approval and payment.",
+      "A gift card is small, but the carrier decides how it is received. ELAPACK makes two families of gift card carriers to order. Paper card sleeves, envelopes and folded holders are printed on paperboard or specialty paper with your artwork, and can be finished with foil stamping, embossing or spot UV; the front panel carries the brand and the card slides in and is held by fit. PU leather card holders turn the card into a keepsake: a slim faux-leather holder with a foil or blind-debossed logo that the recipient keeps after the card is used.\n\nEvery carrier is sized from the card you will actually use. Most plastic gift cards follow the CR80 bank-card size (85.60 × 53.98 mm), but paper vouchers and oversized promotional cards often do not, so send the measured card with the enquiry. Retention — the card stays in through handling but slides out without bending — is checked on the physical sample before production.\n\nCarriers can be ordered on their own or matched to a gift box, pouch or paper bag in the same colour and logo, with each component at its own 200-piece minimum. A custom sample costs USD 30 plus USD 25 shipping and is made in 3–5 days; production takes 15–20 days for 200–20,000 pieces after sample approval and payment.",
     image: "/images/placeholder/product-coming-soon.svg",
-    materials: "Paperboard or specialty paper (sleeves, envelopes, folded holders); leather (card holders)",
+    materials: "Paperboard or specialty paper (sleeves, envelopes, folded holders); PU (faux) leather (card holders)",
     moq: "200 pcs per design",
     leadTime: "Typically 15–20 days after sample approval and payment receipt; shipping time separate",
     industries: ["Gift", "Fashion", "Beauty", "Jewelry"],
@@ -2950,8 +2950,8 @@ export const products: Product[] = [
         desc: "Sleeves, envelopes and folded holders in paperboard or specialty paper, with foil, emboss or spot UV on the brand panel.",
       },
       {
-        title: "Leather Card Holders",
-        desc: "A slim leather holder with a foil or blind-debossed logo — a gift card carrier the recipient keeps.",
+        title: "PU Leather Card Holders",
+        desc: "A slim faux-leather holder with a foil or blind-debossed logo — a gift card carrier the recipient keeps.",
       },
       {
         title: "Sized to Your Card",
@@ -2964,9 +2964,9 @@ export const products: Product[] = [
     ],
     specs: [
       { label: "Paper carriers", value: "Sleeve, envelope or folded holder in paperboard or specialty paper; stock and weight confirmed in the quotation" },
-      { label: "Leather carriers", value: "Leather card holder; leather grade, grain and colour confirmed in the quotation and approved sample" },
+      { label: "PU leather carriers", value: "PU (faux) leather card holder; grain and colour confirmed in the quotation and approved sample" },
       { label: "Card size", value: "Made to your measured card — CR80 (85.60 × 53.98 mm) or custom" },
-      { label: "Logo method", value: "Paper: printing, foil stamping, embossing / debossing, spot UV. Leather: foil stamping or blind deboss" },
+      { label: "Logo method", value: "Paper: printing, foil stamping, embossing / debossing, spot UV. PU leather: foil stamping or blind deboss" },
       { label: "MOQ", value: "200 pcs per design" },
       { label: "Sample & Production", value: "Custom sample USD 30 + USD 25 shipping, 3–5 days (fee deductible against the confirmed first order); production 15–20 days for 200–20,000 pcs and 30–35 days for 20,000–50,000 pcs after sample approval and payment" },
     ],
@@ -2977,7 +2977,7 @@ export const products: Product[] = [
       },
       {
         q: "Can you make leather gift card holders?",
-        a: "Yes. Leather card holders are made to your card size with a foil-stamped or blind-debossed logo. Leather grade and colour are confirmed in the quotation and on the sample.",
+        a: "Yes, in PU (faux) leather — not genuine leather. PU leather card holders are made to your card size with a foil-stamped or blind-debossed logo; grain and colour are confirmed in the quotation and on the sample.",
       },
       {
         q: "What size is a gift card carrier?",
@@ -2993,7 +2993,7 @@ export const products: Product[] = [
       },
     ],
     customizationOptions: [
-      "Sleeve, envelope, folded holder or leather holder",
+      "Sleeve, envelope, folded holder or PU leather holder",
       "Card pocket sized to your actual card",
       "Printing, foil, emboss / deboss or spot UV",
       "Colour matched to your gift box or pouch",
