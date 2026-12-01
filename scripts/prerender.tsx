@@ -88,6 +88,7 @@ const STATIC_TITLES: Record<string, string> = {
   "/products/custom-white-jewelry-box": "White Jewelry Boxes with Logo, Custom Sizes from 200 pcs | ELAPACK",
   "/products/custom-perfume-boxes": "Custom Perfume Boxes with Logo | ELAPACK",
   "/products/custom-perfume-sample-card-boxes": "Custom Perfume Sample Cards with Logo | ELAPACK",
+  "/products/custom-gift-card-carriers": "Custom Gift Card Carriers & Sleeves with Logo — Paper & Leather | ELAPACK",
   "/products/custom-watch-boxes": "Custom Watch Boxes with Logo | ELAPACK",
   "/products/custom-cotton-pouches": "Custom Cotton Pouches & Drawstring Bags with Logo — MOQ 200 | ELAPACK",
   "/products/custom-cotton-envelope-pouches": "Custom Cotton Envelope Pouches with Logo | ELAPACK",
@@ -179,6 +180,8 @@ const STATIC_DESCRIPTIONS: Record<string, string> = {
     "Velvet necklace display stands for retail assortments — height, presentation and branding set per project, in your colours. MOQ per project. Request a quote.",
   "/products/acrylic-earring-display":
     "Acrylic earring display stands for retail projects — layout, capacity and material discussed for your assortment. MOQ per project. Request a quote.",
+  "/products/custom-gift-card-carriers":
+    "Custom gift card carriers with your logo — printed paper sleeves, envelopes and leather card holders, sized to your card. MOQ 200 pcs, samples in 3–5 days.",
   "/products/leather-envelope-pouch":
     "Custom leather envelope pouches in pebbled faux leather with gold foil logo, snap closure and suede-touch lining. MOQ 200 pcs, samples in 3–5 days. Request a quote.",
   "/products/custom-watch-boxes":

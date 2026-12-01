@@ -2925,6 +2925,80 @@ export const products: Product[] = [
         "Wine bags: 250 g polyester velvet with a double drawstring and a round or square base; 15 × 35 cm for 750 ml, 17 × 38 cm for champagne, 12 × 40 cm for slim bottles, 10 × 20 cm for 187 ml minis; two-bottle bags about 28 × 38 cm, or 32 × 38 cm with a centre divider",
       ],
     },
+  {
+    slug: "custom-gift-card-carriers",
+    name: "Custom Gift Card Carriers & Sleeves",
+    keyFacts: [
+      ...KEY_FACTS_LINES,
+      "Paper card sleeves and leather card holders, sized to your actual card; structure, material and logo finish are confirmed in the quotation and approved sample",
+    ],
+    category: "Packaging Paper",
+    shortDesc:
+      "Custom gift card carriers with your logo — printed paper sleeves and leather card holders, sized to your card, from 200 pieces.",
+    intro:
+      "Custom gift card carriers for retail, hospitality and gifting brands: printed paper card sleeves for the counter and the mailer, and leather card holders for gift cards that should feel like part of the present. Each carrier is sized to your actual card and finished with your logo — from 200 pieces, with a written quotation within one business day.",
+    description:
+      "A gift card is small, but the carrier decides how it is received. ELAPACK makes two families of gift card carriers to order. Paper card sleeves, envelopes and folded holders are printed on paperboard or specialty paper with your artwork, and can be finished with foil stamping, embossing or spot UV; the front panel carries the brand and the card slides in and is held by fit. Leather card holders turn the card into a keepsake: a slim leather holder with a foil or blind-debossed logo that the recipient keeps after the card is used.\n\nEvery carrier is sized from the card you will actually use. Most plastic gift cards follow the CR80 bank-card size (85.60 × 53.98 mm), but paper vouchers and oversized promotional cards often do not, so send the measured card with the enquiry. Retention — the card stays in through handling but slides out without bending — is checked on the physical sample before production.\n\nCarriers can be ordered on their own or matched to a gift box, pouch or paper bag in the same colour and logo, with each component at its own 200-piece minimum. A custom sample costs USD 30 plus USD 25 shipping and is made in 3–5 days; production takes 15–20 days for 200–20,000 pieces after sample approval and payment.",
+    image: "/images/placeholder/product-coming-soon.svg",
+    materials: "Paperboard or specialty paper (sleeves, envelopes, folded holders); leather (card holders)",
+    moq: "200 pcs per design",
+    leadTime: "Typically 15–20 days after sample approval and payment receipt; shipping time separate",
+    industries: ["Gift", "Fashion", "Beauty", "Jewelry"],
+    features: [
+      {
+        title: "Paper Sleeves, Printed to Your Artwork",
+        desc: "Sleeves, envelopes and folded holders in paperboard or specialty paper, with foil, emboss or spot UV on the brand panel.",
+      },
+      {
+        title: "Leather Card Holders",
+        desc: "A slim leather holder with a foil or blind-debossed logo — a gift card carrier the recipient keeps.",
+      },
+      {
+        title: "Sized to Your Card",
+        desc: "Made from your measured card, standard CR80 or not, with retention and removal checked on the sample.",
+      },
+      {
+        title: "Matched to Your Set",
+        desc: "Colour and logo matched to your gift box, pouch or paper bag, ordered and sampled together.",
+      },
+    ],
+    specs: [
+      { label: "Paper carriers", value: "Sleeve, envelope or folded holder in paperboard or specialty paper; stock and weight confirmed in the quotation" },
+      { label: "Leather carriers", value: "Leather card holder; leather grade, grain and colour confirmed in the quotation and approved sample" },
+      { label: "Card size", value: "Made to your measured card — CR80 (85.60 × 53.98 mm) or custom" },
+      { label: "Logo method", value: "Paper: printing, foil stamping, embossing / debossing, spot UV. Leather: foil stamping or blind deboss" },
+      { label: "MOQ", value: "200 pcs per design" },
+      { label: "Sample & Production", value: "Custom sample USD 30 + USD 25 shipping, 3–5 days (fee deductible against the confirmed first order); production 15–20 days for 200–20,000 pcs and 30–35 days for 20,000–50,000 pcs after sample approval and payment" },
+    ],
+    faqs: [
+      {
+        q: "Do you make custom gift card sleeves with a logo?",
+        a: "Yes. Paper gift card sleeves, envelopes and folded holders are printed with your artwork and can be finished with foil stamping, embossing or spot UV, from 200 pieces per design.",
+      },
+      {
+        q: "Can you make leather gift card holders?",
+        a: "Yes. Leather card holders are made to your card size with a foil-stamped or blind-debossed logo. Leather grade and colour are confirmed in the quotation and on the sample.",
+      },
+      {
+        q: "What size is a gift card carrier?",
+        a: "It is made from your card. Most plastic gift cards are CR80 (85.60 × 53.98 mm), but paper vouchers and oversized cards differ, so send the measured card with the enquiry; the fit is checked on the sample.",
+      },
+      {
+        q: "What is the minimum order for gift card carriers?",
+        a: "200 pieces per design. If carriers are ordered with a box or pouch, each component has its own 200-piece minimum.",
+      },
+      {
+        q: "How long do samples and production take?",
+        a: "A custom sample costs USD 30 plus USD 25 shipping and is made in 3–5 days. Production takes 15–20 days for 200–20,000 pieces after sample approval and payment; shipping is by air or sea from Shanghai or Shenzhen, with DDP quoted on request.",
+      },
+    ],
+    customizationOptions: [
+      "Sleeve, envelope, folded holder or leather holder",
+      "Card pocket sized to your actual card",
+      "Printing, foil, emboss / deboss or spot UV",
+      "Colour matched to your gift box or pouch",
+    ],
+  },
 ];
 
 export const categories = [
