@@ -1876,10 +1876,28 @@ export const products: Product[] = [
     shortDesc:
       "Lustrous satin pouches with drawstring or flap closure — your colour, size and logo.",
     description:
-      "Custom satin pouches for programs that want a gift feel at first touch. The lustrous face catches light in retail displays and unboxing photos, while the soft drape protects finishes and platings — a natural fit for jewelry, bridal, beauty and gifting lines, and a classic choice for perfume bottle gift bags. Made to order in your satin colour and size, with drawstring or flap closure and your logo silkscreened or hot-stamped. Product photography is in progress; request a stock sample to feel the material.",
+      "Custom satin pouches for programs that want a gift feel at first touch. The lustrous face catches light in retail displays and unboxing photos, while the soft drape protects finishes and platings — a natural fit for jewelry, bridal, beauty and gifting lines, and a classic choice for perfume bottle gift bags. Made to order in your satin colour and size, with drawstring or flap closure and your logo silkscreened or hot-stamped. Request a stock sample to feel the material.",
     intro:
       "Custom satin pouches with a lustrous face that catches light in retail displays and unboxing photos, and a soft drape that protects finishes and platings. Made to order in your satin colour and size, with drawstring or flap closure and your logo applied to the satin face.",
-    image: "/images/placeholder/product-coming-soon.svg",
+    image: "/images/products/custom-satin-wig-bag/custom-satin-wig-bag-hero.webp",
+    gallery: [
+      "/images/products/custom-satin-wig-bag/custom-satin-wig-bag-hero.webp",
+      "/images/products/custom-satin-wig-bag/custom-satin-wig-bag-detail-02.webp",
+      "/images/products/custom-satin-wig-bag/custom-satin-wig-bag-detail-01.webp",
+      "/images/products/custom-satin-wig-bag/custom-satin-wig-bag-detail-03.webp",
+      "/images/products/custom-satin-wig-bag/custom-satin-wig-bag-detail-05.webp",
+    ],
+    galleryAlts: [
+      "Custom satin drawstring bags in plum, rose, taupe and ivory with an ELAPACK logo",
+      "Taupe satin drawstring bag with a printed logo and ribbon drawstring",
+      "Olive and lime green satin drawstring bags with a logo",
+      "Plum and blush satin drawstring bags side by side",
+      "Close-up of a blush satin bag showing the sheen and printed logo",
+    ],
+    galleryRatio: "1 / 1",
+    descriptionImage: "/images/products/custom-satin-wig-bag/custom-satin-wig-bag-customize.webp",
+    descriptionImageRatio: "4 / 3",
+    descriptionImageAlt: "Mauve satin drawstring bags with a printed logo on a warm stone background",
     materials: "Satin, drawstring cord",
     moq: "200 pcs",
     leadTime: "Typically 15–20 days after sample approval and payment receipt; shipping time separate",
