@@ -43,6 +43,7 @@ export type Collection = {
 export const collections: Collection[] = [
   {
     slug: "custom-jewelry-boxes",
+    browserTitle: "Custom Jewelry Boxes Wholesale — Logo Jewelry Packaging from 200 pcs | ELAPACK",
     heroImage: { src: "/images/scenes/jewelry-boxes-plum.webp", alt: "Plum and charcoal octagonal jewelry boxes with gold-foil logo, one open with a pendant necklace, on a travertine block", width: 2400, height: 1350 },
     eyebrow: "Jewelry Boxes",
     h1: "Custom Jewelry Boxes with Logo — Wholesale",
@@ -351,6 +352,7 @@ export const collections: Collection[] = [
   },
   {
     slug: "custom-jewelry-pouches",
+    browserTitle: "Custom Jewelry Pouches & Bags with Logo — Bulk & Wholesale from 200 pcs | ELAPACK",
     heroImage: { src: "/images/scenes/velvet-microfiber-jewelry-pouches.webp", alt: "Velvet drawstring pouches in rose and cognac and microfiber envelope pouches with debossed logo and gold hoop earrings", width: 2400, height: 1350 },
     eyebrow: "Jewelry Pouches",
     h1: "Custom Jewelry Pouches & Bags with Your Logo",
@@ -552,8 +554,9 @@ export const collections: Collection[] = [
   },
   {
     slug: "custom-jewelry-packaging",
+    browserTitle: "Custom Jewelry Packaging Sets — Boxes, Pouches & Display | ELAPACK",
     eyebrow: "Jewelry Packaging",
-    h1: "Custom Jewelry Packaging — Boxes, Pouches & Display",
+    h1: "Custom Jewelry Packaging Sets — Boxes, Pouches & Display",
     subhead:
       "One manufacturer for the whole jewelry program — logo boxes, fabric pouches, display and sets, matched in colour and branding.",
     metaDescription:
@@ -655,6 +658,7 @@ export const collections: Collection[] = [
   },
   {
     slug: "custom-gift-boxes",
+    browserTitle: "Custom Gift Boxes with Logo, from 200 pcs | ELAPACK",
     heroImage: { src: "/images/scenes/complete-set-sage-ivory.webp", alt: "Sage and ivory packaging set: linen rigid box, drawer box with ribbon pull, ribbon-handle paper bag, drawstring pouch and thank-you card", width: 2400, height: 1350 },
     eyebrow: "Gift Boxes",
     h1: "Custom Gift Boxes with Logo",
@@ -748,6 +752,7 @@ export const collections: Collection[] = [
   },
   {
     slug: "custom-candle-boxes",
+    browserTitle: "Custom Candle Boxes with Logo, from 200 pcs | ELAPACK",
     eyebrow: "Candle Packaging",
     h1: "Custom Candle Boxes — Rigid Formats and Inserts",
     subhead:
@@ -830,6 +835,7 @@ export const collections: Collection[] = [
   },
   {
     slug: "custom-cosmetic-packaging",
+    browserTitle: "Custom Cosmetic Packaging Boxes with Logo | ELAPACK",
     heroImage: { src: "/images/scenes/lash-press-on-nail-boxes.webp", alt: "Pink magnetic lash box and ivory press-on nail box with gold-foil logo, beside a canvas cosmetic pouch", width: 2400, height: 1350 },
     eyebrow: "Cosmetic & Beauty Packaging",
     h1: "Custom Cosmetic Packaging Boxes",
@@ -916,6 +922,7 @@ export const collections: Collection[] = [
   },
   {
     slug: "custom-drawstring-bags",
+    browserTitle: "Custom Drawstring Bags & Pouches with Logo | ELAPACK",
     heroImage: { src: "/images/scenes/dust-bag-garment-cover.webp", alt: "Cotton drawstring dust bag with printed logo holding a leather handbag, beside a garment cover", width: 2400, height: 1350 },
     eyebrow: "Drawstring Bags",
     h1: "Custom Drawstring Bags & Pouches",
@@ -1074,6 +1081,7 @@ export const collections: Collection[] = [
   },
   {
     slug: "ribbons-accessories",
+    browserTitle: "Custom Printed Ribbons & Accessories with Logo | ELAPACK",
     eyebrow: "Ribbons & Accessories",
     h1: "Custom Printed Ribbons & Packaging Accessories",
     subhead:
@@ -1143,6 +1151,7 @@ export const collections: Collection[] = [
   },
   {
     slug: "custom-cosmetic-pouches",
+    browserTitle: "Custom Makeup Bags & Cosmetic Pouches with Logo | ELAPACK",
     eyebrow: "Cosmetic Pouches",
     h1: "Custom Makeup Bags & Cosmetic Pouches",
     subhead:
@@ -1247,6 +1256,7 @@ export const collections: Collection[] = [
   },
   {
     slug: "subscription-box-packaging",
+    browserTitle: "Custom Subscription Box Packaging with Logo | ELAPACK",
     heroImage: { src: "/images/scenes/sage-mailer-box-unboxing.webp", alt: "Sage printed mailer box opened to tissue paper, a thank-you card and a small ivory gift box", width: 2400, height: 1350 },
     eyebrow: "Subscription Box Packaging",
     h1: "Custom Subscription Box Packaging — Boxes, Pouches & Inserts",
@@ -1407,6 +1417,7 @@ export const collections: Collection[] = [
   },
   {
     slug: "custom-christmas-packaging",
+    browserTitle: "Custom Christmas Gift Bags & Boxes with Logo — Wholesale from 200 pcs | ELAPACK",
     eyebrow: "Christmas Packaging",
     heroImage: { src: "/images/collections/christmas/christmas-hero.webp", alt: "Christmas packaging set: a burgundy magnetic gift box holding a green velvet pouch, a burgundy velvet wine bag on a bottle and a red mailer box printed with gold snowflakes inside, with pine and gold baubles", width: 1536, height: 1024 },
     h1: "Custom Christmas Gift Bags & Boxes with Your Logo",
@@ -1539,6 +1550,7 @@ export const collections: Collection[] = [
   },
   {
     slug: "custom-logo-printing",
+    browserTitle: "Custom Logo Printing on Packaging — Gold & Silver Foil, Deboss, Silkscreen | ELAPACK",
     heroImage: { src: "/images/craft/gold-foil-linen-box.webp", alt: "Gold foil logo stamped on a linen-wrapped rigid box, close-up", width: 1200, height: 1200 },
     eyebrow: "Logo Printing",
     h1: "Custom Logo Printing on Packaging",

@@ -1867,7 +1867,7 @@ export const products: Product[] = [
   },
   {
     slug: "custom-satin-pouches",
-    name: "Custom Satin Pouches",
+    name: "Custom Satin Bags & Pouches",
     keyFacts: [
       ...KEY_FACTS_LINES,
       "Satin colour matched to your specification; size and logo method are confirmed on a physical sample",
