@@ -596,7 +596,7 @@ export default function ProductDetail() {
             )}
             {slug === "custom-perfume-boxes" && (
               <p className="product-description-text">
-                Building a wider beauty program around the fragrance line? Compare <Link to="/custom-cosmetic-packaging/">cosmetic boxes and sets</Link> made by the same factory.
+                Need sample cards, bottle bags or carrier bags to match? See the full <Link to="/custom-perfume-packaging/">perfume packaging range</Link>, or compare <Link to="/custom-cosmetic-packaging/">cosmetic boxes and sets</Link> made by the same factory.
               </p>
             )}
             {slug === "custom-pvc-bags" && (

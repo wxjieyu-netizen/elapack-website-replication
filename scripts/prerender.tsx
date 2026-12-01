@@ -43,6 +43,7 @@ const ROUTES = [
   "/custom-jewelry-packaging",
   "/custom-gift-boxes",
   "/custom-candle-boxes",
+  "/custom-perfume-packaging",
   "/custom-cosmetic-packaging",
   "/custom-drawstring-bags",
   "/custom-christmas-packaging",
@@ -116,6 +117,7 @@ const STATIC_TITLES: Record<string, string> = {
   "/custom-jewelry-packaging": "Custom Jewelry Packaging Sets — Boxes, Pouches & Display | ELAPACK",
   "/custom-gift-boxes": "Custom Gift Boxes with Logo, from 200 pcs | ELAPACK",
   "/custom-candle-boxes": "Custom Candle Boxes with Logo, from 200 pcs | ELAPACK",
+  "/custom-perfume-packaging": "Custom Perfume Packaging Boxes with Logo — Bottle Boxes, Sample Cards & Gift Bags | ELAPACK",
   "/custom-cosmetic-packaging": "Custom Cosmetic Packaging Boxes with Logo | ELAPACK",
   "/custom-drawstring-bags": "Custom Drawstring Bags & Pouches with Logo | ELAPACK",
   "/custom-christmas-packaging": "Custom Christmas Gift Bags & Boxes with Logo — Wholesale from 200 pcs | ELAPACK",
@@ -208,6 +210,7 @@ const STATIC_DESCRIPTIONS: Record<string, string> = {
   "/custom-jewelry-packaging": "Custom jewelry packaging sets from one manufacturer: logo jewelry boxes with matching velvet, satin and cotton pouches, inserts and display, colour-matched, from 200 pieces per item.",
   "/custom-gift-boxes": "Custom gift boxes with your logo — magnetic closure, satin ribbon-tie and two-piece rigid boxes in any size and finish, including candle jar and tin formats. MOQ from 200 pieces, free stock samples.",
   "/custom-candle-boxes": "Custom candle boxes with logo — rigid, magnetic and sleeve formats sized to jars and tins, with steady-glass inserts. MOQ 200 pieces, free stock samples.",
+  "/custom-perfume-packaging": "Custom perfume packaging with your logo: rigid bottle boxes with EVA inserts, drawer and magnetic boxes, perfume sample cards, satin bottle bags and paper bags. MOQ 200 pcs (sample cards 500).",
   "/custom-cosmetic-packaging": "Custom cosmetic packaging for beauty brands, including eyelash and press-on nail boxes, gift boxes and pouches. MOQ from 200 pieces.",
   "/custom-christmas-packaging": "Custom Christmas gift bags, velvet pouches and wine bags, gift boxes and printed shipping boxes with your logo — red, green and gold, foil and ribbon, made to order from 200 pcs. DDP to the US.",
   "/custom-logo-printing": "Custom logo printing on boxes, pouches and bags — gold and silver foil stamping, emboss/deboss, silkscreen, heat transfer, embroidery and woven labels. Foil plate USD 35; no tooling charge on repeat orders. MOQ 200.",
@@ -347,6 +350,7 @@ for (const route of ROUTES) {
       "/velvet-jewelry-boxes": `${SITE}/images/products/custom-ring-boxes/custom-ring-boxes-hero.webp`,
       "/custom-christmas-packaging": `${SITE}/images/collections/christmas/christmas-hero.webp`,
       "/custom-logo-printing": `${SITE}/images/craft/gold-foil-linen-box.webp`,
+      "/custom-perfume-packaging": `${SITE}/images/scenes/perfume-box-eva-insert.webp`,
     };
     const ogImage =
       OG_IMAGE_OVERRIDES[route] ??
