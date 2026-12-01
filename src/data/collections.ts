@@ -1543,9 +1543,9 @@ export const collections: Collection[] = [
     eyebrow: "Logo Printing",
     h1: "Custom Logo Printing on Packaging",
     subhead:
-      "Foil stamping, emboss and deboss, silkscreen, heat transfer, embroidery and woven labels — on boxes, pouches, bags and cards, matched across one set.",
+      "Gold and silver foil stamping, emboss and deboss, silkscreen, heat transfer, embroidery and woven labels — on boxes, pouches, bags and cards, matched across one set.",
     metaDescription:
-      "Custom logo printing on boxes, pouches and bags: hot foil, emboss/deboss, silkscreen, heat transfer, embroidery and woven labels. Foil plate USD 35, cutting dies USD 35–65, no tooling charge on repeat orders. MOQ 200.",
+      "Custom logo printing on boxes, pouches and bags: gold and silver foil stamping, emboss/deboss, silkscreen, heat transfer, embroidery and woven labels. Foil plate USD 35, cutting dies USD 35–65, no tooling charge on repeat orders. MOQ 200.",
     intro:
       "ELAPACK applies your logo in our own factory in Wuxi, on the boxes, pouches, bags and cards we make for you — so the mark on the box and the mark on the pouch are produced, colour-matched and approved together. Choose the method by the material and the size of your logo; every method is proven on a physical sample before production. Tooling costs are stated up front: a foil plate is USD 35, a cutting die USD 35–65, and repeat orders of the same design carry no tooling charge.",
     sections: [
@@ -1557,7 +1557,7 @@ export const collections: Collection[] = [
           { src: "/images/craft/spot-uv-black-box.webp", alt: "Spot UV logo on a black box lid" },
         ],
         items: [
-          { title: "Hot foil stamping", desc: "Gold, silver or coloured foil pressed into the surface with a metal plate — crisp, metallic and the most requested finish on boxes, velvet and PU leather. Very fine lines can break on coarse fabric, so they are checked on the sample." },
+          { title: "Gold and silver foil stamping", desc: "Gold or silver foil pressed into the surface with a heated metal plate — crisp, metallic and the most requested finish on boxes, velvet and PU leather. Very fine lines can break on coarse fabric, so they are checked on the sample." },
           { title: "Emboss and deboss", desc: "The logo is raised (emboss) or pressed in (deboss), with or without foil. Blind deboss — no ink, no foil — reads quietly premium on box wraps, microfiber and PU leather." },
           { title: "Silkscreen print", desc: "One- to three-colour logos printed through a screen, Pantone-matched on request. The finest method on fabric, holding text down to about 1.5–2 mm." },
           { title: "Heat transfer", desc: "A printed transfer applied with heat — suited to multi-colour or detailed artwork on fabric and PU leather." },
@@ -1580,7 +1580,7 @@ export const collections: Collection[] = [
       heading: "Which logo method works on which material",
       columns: ["Method", "Paper and rigid boxes, cards", "Fabric pouches and bags (velvet, cotton, muslin, satin, microfiber)", "PU leather"],
       rows: [
-        ["Hot foil stamping", "Yes", "Yes — fine lines checked on coarse fabric", "Yes"],
+        ["Gold / silver foil stamping", "Yes", "Yes — fine lines checked on coarse fabric", "Yes"],
         ["Emboss / deboss", "Yes", "Yes on velvet and microfiber", "Yes"],
         ["Silkscreen print", "Yes", "Yes", "—"],
         ["Heat transfer", "—", "Yes", "Yes"],
@@ -1633,11 +1633,11 @@ export const collections: Collection[] = [
     factBlock: {
       updated: "December 2026",
       paragraph:
-        "ELAPACK custom logo printing — key facts, current as of December 2026. ELAPACK applies logos by hot foil stamping, emboss and deboss, silkscreen, heat transfer, embroidery, woven labels, and box printing with spot UV, in its own factory in Wuxi, China. A foil stamping plate costs USD 35 and a cutting die USD 35–65 depending on the design; printing plates are quoted with the order; repeat orders of the same design carry no tooling charge. The minimum order is 200 pieces per product or component. A custom sample costs USD 30 plus USD 25 shipping and is made in 3–5 days; production takes 15–20 days for 200–20,000 pieces after sample approval and payment. Artwork is accepted in AI, PDF or PNG, and colour is checked at ΔE ≤ 2.0 against the approved sample.",
+        "ELAPACK custom logo printing — key facts, current as of December 2026. ELAPACK applies logos by gold and silver foil stamping, emboss and deboss, silkscreen, heat transfer, embroidery, woven labels, and box printing with spot UV, in its own factory in Wuxi, China. A foil stamping plate costs USD 35 and a cutting die USD 35–65 depending on the design; printing plates are quoted with the order; repeat orders of the same design carry no tooling charge. The minimum order is 200 pieces per product or component. A custom sample costs USD 30 plus USD 25 shipping and is made in 3–5 days; production takes 15–20 days for 200–20,000 pieces after sample approval and payment. Artwork is accepted in AI, PDF or PNG, and colour is checked at ΔE ≤ 2.0 against the approved sample.",
     },
     faq: [
       { q: "How much does it cost to add a logo to packaging?", a: "On the first order, tooling is charged separately: a foil stamping plate costs USD 35, a cutting die USD 35–65 depending on the design, and printing plates are quoted with the order. The logo method itself is included in the unit price in the written quotation. Repeat orders of the same design carry no tooling charge." },
-      { q: "Which logo method looks most premium?", a: "Hot foil stamping and blind deboss are the usual choices for a premium look — foil for a metallic mark, blind deboss for a quiet, tactile one. On fabric pouches, foil and embroidery read as premium; silkscreen holds the finest detail." },
+      { q: "Which logo method looks most premium?", a: "Gold or silver foil stamping and blind deboss are the usual choices for a premium look — foil for a metallic mark, blind deboss for a quiet, tactile one. On fabric pouches, foil and embroidery read as premium; silkscreen holds the finest detail." },
       { q: "What is the smallest text you can print on a pouch?", a: "About 1.5–2 mm in silkscreen, 2–3 mm in foil and 5–7 mm in embroidery. If your logo has a tagline or web address, choose the method first and size the text to its minimum." },
       { q: "Can the logo on the box and the pouch match?", a: "Yes. The box and the pouch are made in the same factory and approved on the same sample round, with colour matched to your Pantone reference and checked at ΔE ≤ 2.0 against the approved sample." },
       { q: "What artwork file should I send?", a: "AI, PDF or PNG. Foil, deboss and embroidery need vector artwork (AI or PDF); send the logo size, position and colour reference with it." },
