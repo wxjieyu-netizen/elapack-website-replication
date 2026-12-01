@@ -737,7 +737,7 @@ export const collections: Collection[] = [
       },
     
     ],
-    relatedPages: [{ path: "/custom-candle-boxes/", label: "rigid candle boxes" }, { path: "/custom-christmas-packaging/", label: "Christmas gift boxes and bags" }, { path: "/products/custom-gift-card-carriers/", label: "gift card sleeves and holders" }],
+    relatedPages: [{ path: "/custom-candle-boxes/", label: "rigid candle boxes" }, { path: "/custom-christmas-packaging/", label: "Christmas gift boxes and bags" }, { path: "/products/custom-gift-card-carriers/", label: "gift card sleeves and holders" }, { path: "/custom-perfume-packaging/", label: "perfume gift boxes and bottle bags" }],
     ctaLink: { lead: "Send your product size, structure, finish and quantity to", anchor: "request a gift box quotation", product: "magnetic-closure-gift-box" },
     ctaTitle: "Request a quote for your custom gift boxes",
     guideSlugs: [
@@ -834,6 +834,118 @@ export const collections: Collection[] = [
     ],
   },
   {
+    slug: "custom-perfume-packaging",
+    browserTitle: "Custom Perfume Packaging Boxes with Logo — Bottle Boxes, Sample Cards & Gift Bags | ELAPACK",
+    heroImage: { src: "/images/scenes/perfume-box-eva-insert.webp", alt: "Ivory book-style perfume box with a gold-foil logo and a dark EVA insert holding a square bottle, beside a matching paper gift bag", width: 2400, height: 1350 },
+    eyebrow: "Perfume & Fragrance Packaging",
+    h1: "Custom Perfume Packaging — Boxes, Sample Cards & Gift Bags",
+    subhead:
+      "Rigid perfume boxes with fitted inserts, printed sample cards, satin bottle bags and paper carrier bags — sized from your bottle and branded with your logo.",
+    metaDescription:
+      "Custom perfume packaging with your logo: rigid bottle boxes with EVA inserts, drawer and magnetic boxes, perfume sample cards, satin bottle bags and paper bags. MOQ 200 pcs (sample cards 500).",
+    intro:
+      "A fragrance programme usually needs more than one piece: the bottle box, the insert that holds the bottle, sample cards for discovery and the bag the customer carries home. ELAPACK makes each of them to order and can specify them together, so colour, logo and finish match across the set. Start with the bottle — send its dimensions, filled weight, cap shape and the number of bottles per box — and the box, insert and bag are sized from it and checked with your bottle in an approved sample.",
+    sections: [
+      {
+        heading: "Perfume bottle boxes",
+        images: [
+          { src: "/images/craft/eva-perfume-insert.webp", alt: "Ivory perfume box with a black EVA insert cut to a square bottle, with a finger notch for lifting it out" },
+        ],
+        items: [
+          { title: "Book-style & magnetic flip-top", desc: "A rigid box that opens like a book, with a magnetic flap — the most common presentation format for a single bottle.", link: { path: "/products/custom-perfume-boxes/", label: "Custom perfume boxes" } },
+          { title: "Drawer box", desc: "A slide-out tray inside a printed sleeve, for a bottle with its accessories laid out beside it.", link: { path: "/products/custom-rigid-drawer-box/", label: "Rigid drawer boxes" } },
+          { title: "Lift-off lid", desc: "A lid-and-base rigid box for gift sets and multi-bottle discovery sets." },
+          { title: "Cologne, attar & reed diffuser", desc: "The same structures built around the measured vessel — cologne bottles, small roll-on or attar bottles, and reed diffuser sets with a reed compartment." },
+        ],
+      },
+      {
+        heading: "Inserts that hold the bottle",
+        items: [
+          { title: "EVA foam", desc: "Firm, cleanly cut cavities for heavy glass bottles; the neck and cap are cradled and a finger notch lets the bottle lift out cleanly.", link: { path: "/products/custom-foam-inserts/", label: "Custom foam inserts" } },
+          { title: "Sponge & pearl cotton (EPE)", desc: "Softer or lighter options for small bottles and gift sets that travel." },
+          { title: "Paperboard", desc: "A plastic-free, printable insert where the programme calls for paper only." },
+          { title: "Flocked surface", desc: "A velvet-touch finish on the foam face, colour-matched to the box lining." },
+        ],
+      },
+      {
+        heading: "Sample cards & discovery",
+        images: [
+          { src: "/images/products/custom-perfume-sample-card-boxes/custom-perfume-sample-card-boxes-hero.webp", alt: "Sage-green folding perfume sample card with an embossed leaf pattern, opened to show a spray vial held by paper bands beside printed scent notes" },
+        ],
+        items: [
+          { title: "Folding vial cards", desc: "A printed card that holds one or more sample vials, with room for scent notes and your logo. Minimum order 500 pieces.", link: { path: "/products/custom-perfume-sample-card-boxes/", label: "Perfume sample cards" } },
+          { title: "Multi-scent layouts", desc: "Single to multi-vial layouts; send the vial dimensions and the number of samples per card." },
+        ],
+      },
+      {
+        heading: "Bags for the bottle and the counter",
+        items: [
+          { title: "Satin bottle gift bags", desc: "Drawstring or flap satin bags sized to your bottle, in your colour with a silkscreened or hot-stamped logo.", link: { path: "/products/custom-satin-pouches/", label: "Custom satin bags & pouches" } },
+          { title: "Paper carrier bags", desc: "Luxury white-card or kraft paper bags with your logo; the small size suits fragrance samples and single boxed bottles.", link: { path: "/products/kraft-paper-shopping-bag/", label: "Paper shopping bags" } },
+        ],
+      },
+    ],
+    table: {
+      heading: "Which perfume packaging format fits your launch?",
+      columns: ["Format", "Best for", "Confirm on the sample"],
+      rows: [
+        ["Book-style / magnetic rigid box + EVA insert", "Single full-size bottle, retail and gifting", "Bottle fit, cap clearance, how the bottle lifts out"],
+        ["Rigid drawer box", "Bottle plus accessories, layered unboxing", "Tray slide, pull, insert fit"],
+        ["Lift-off lid box with multi-cavity insert", "Gift sets and discovery sets", "Cavity spacing and bottle separation"],
+        ["Folding sample card", "Discovery mailers, counter sampling, inserts in orders", "Vial retention and card size (MOQ 500)"],
+        ["Satin bottle bag", "Gift presentation, travel, a lighter alternative to a box", "Bag size against the bottle, closure, logo position"],
+        ["Paper carrier bag", "Retail counter and events", "Bag size against the boxed bottle, handle strength"],
+      ],
+      note: "Formats can be ordered on their own or as a matched set; every component has its own minimum order and is confirmed in the quotation.",
+    },
+    facts: [
+      { label: "MOQ", value: "200 pieces per product or component; perfume sample cards 500 pieces" },
+      { label: "Stock sample", value: "Free sample; USD 25 shipping; delivery 4–7 days" },
+      { label: "Custom sample", value: "USD 30 + USD 25 shipping — made in 3–5 days" },
+      { label: "Production time", value: "15–20 days for 200–20,000 pcs; 30–35 days for 20,000–50,000 pcs after sample approval and payment" },
+      { label: "Shipping", value: "By air or by sea from Shanghai or Shenzhen" },
+      { label: "Payment", value: "T/T · PayPal" },
+    ],
+    productSlugs: [
+      "custom-perfume-boxes",
+      "custom-perfume-sample-card-boxes",
+      "custom-rigid-drawer-box",
+      "magnetic-closure-gift-box",
+      "custom-foam-inserts",
+      "custom-satin-pouches",
+      "kraft-paper-shopping-bag",
+    ],
+    factBlock: {
+      updated: "December 2026",
+      paragraph:
+        "ELAPACK custom perfume packaging — key facts, current as of December 2026. ELAPACK makes rigid perfume boxes (book-style magnetic, drawer and lift-off lid) with EVA, sponge, pearl cotton or paperboard inserts, printed perfume sample cards, satin bottle bags and paper carrier bags, sized from the customer's bottle. Minimum order quantity is 200 pieces per product or component; perfume sample cards start at 500 pieces. Production takes 15–20 days for 200–20,000 pieces and 30–35 days for 20,000–50,000 pieces after sample approval and payment; shipping time is quoted separately. A free stock sample carries USD 25 shipping and typically arrives in 4–7 days; a custom sample costs USD 30 plus USD 25 shipping and is made in 3–5 days from confirmed artwork. Finished orders ship by air or by sea from Shanghai or Shenzhen; payment by T/T or PayPal.",
+    },
+    faq: [
+      { q: "What should I send for a perfume packaging quote?", a: "The bottle dimensions, filled weight and cap shape, the number of bottles per box, the formats you need (box, insert, sample card, bag), quantity, artwork and destination. We reply with a written quotation within one business day." },
+      { q: "What is the minimum order for perfume boxes and sample cards?", a: "Perfume boxes, inserts and bags start at 200 pieces per product or component. Perfume sample cards start at 500 pieces. In a matched set, each component is quoted against its own minimum." },
+      { q: "Which insert is best for a glass perfume bottle?", a: "For heavy glass bottles, a firm EVA cavity that cradles the neck and cap is the usual starting point; sponge or pearl cotton suits lighter bottles, and paperboard suits plastic-free programmes. The bottle's weight and shape decide, and the fit is checked with your actual bottle in the sample." },
+      { q: "Can the box, sample card and bag be matched as one set?", a: "Yes. Each piece is specified from the same colour reference and logo artwork so the set reads as one brand. The gift box, sample card and bag can also be ordered separately." },
+      { q: "Can I sample before ordering?", a: "Yes. A free stock sample carries USD 25 shipping and arrives in 4–7 days; a custom sample costs USD 30 plus USD 25 shipping and is made in 3–5 days from confirmed artwork." },
+      { q: "Are tooling costs charged separately?", a: "Yes, on the first order: foil stamping plates, printing plates and cutting dies are charged separately — a cutting die costs USD 35–65 depending on the design. Repeat orders of the same design carry no tooling charge." },
+      { q: "How long does production take?", a: "15–20 days for 200–20,000 pieces and 30–35 days for 20,000–50,000 pieces, after sample approval and payment. Shipping by air or by sea from Shanghai or Shenzhen is quoted separately." },
+    ],
+    ctaLink: { lead: "Send your bottle dimensions, weight, quantity and artwork to", anchor: "request a perfume packaging quotation", product: "custom-perfume-boxes" },
+    relatedPages: [
+      { path: "/custom-cosmetic-packaging/", label: "Cosmetic & beauty packaging" },
+      { path: "/custom-logo-printing/", label: "Logo printing methods — foil, deboss, silkscreen" },
+      { path: "/custom-gift-boxes/", label: "Custom gift boxes" },
+      { path: "/custom-candle-boxes/", label: "Candle boxes — for home fragrance lines" },
+    ],
+    ctaTitle: "Request a quote for your perfume packaging",
+    guideSlugs: [
+      "custom-perfume-packaging-guide",
+      "wholesale-perfume-boxes-guide",
+      "perfume-sample-cards-guide",
+      "how-to-package-perfume-for-shipping",
+      "perfume-packaging-sourcing-guide",
+    ],
+  },
+  {
     slug: "custom-cosmetic-packaging",
     browserTitle: "Custom Cosmetic Packaging Boxes with Logo | ELAPACK",
     heroImage: { src: "/images/scenes/lash-press-on-nail-boxes.webp", alt: "Pink magnetic lash box and ivory press-on nail box with gold-foil logo, beside a canvas cosmetic pouch", width: 2400, height: 1350 },
@@ -909,6 +1021,7 @@ export const collections: Collection[] = [
       { path: "/products/custom-press-on-nail-boxes/", label: "Press-on nail boxes — product page" },
       { path: "/news/press-on-nail-packaging-guide/", label: "Press-on nail packaging — guide" },
       { path: "/custom-cosmetic-pouches/", label: "Cosmetic pouches & makeup bags" },
+      { path: "/custom-perfume-packaging/", label: "Perfume packaging — boxes, sample cards & bottle bags" },
       { path: "/custom-wig-packaging/", label: "Wig packaging — bags & boxes" },
     ],
     ctaTitle: "Request a quote: share your product dimensions, quantity, artwork and destination",

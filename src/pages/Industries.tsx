@@ -193,8 +193,8 @@ export default function Industries() {
             </p>
             <p className="markets-note" style={{ marginBottom: "0.6rem" }}>
               Fragrance brands can go straight to{" "}
-              <Link to="/products/custom-perfume-boxes/">custom perfume boxes</Link>{" "}
-              — rigid and drawer-style boxes with fitted inserts.
+              <Link to="/custom-perfume-packaging/">custom perfume packaging</Link>{" "}
+              — rigid and drawer-style boxes with fitted inserts, sample cards and bottle bags.
             </p>
             <p className="markets-note" style={{ marginBottom: "0.6rem" }}>
               Hair and wig brands can go straight to{" "}

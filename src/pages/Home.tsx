@@ -301,7 +301,9 @@ export default function Home() {
             </p>
             <p>
               <strong>By industry — common set programs: </strong>
-              <Link to="/custom-cosmetic-packaging/" className="text-link">Beauty &amp; Fragrance <span className="text-link-arrow">→</span></Link>
+              <Link to="/custom-cosmetic-packaging/" className="text-link">Beauty <span className="text-link-arrow">→</span></Link>
+              {" · "}
+              <Link to="/custom-perfume-packaging/" className="text-link">Perfume &amp; Fragrance <span className="text-link-arrow">→</span></Link>
               {" · "}
               <Link to="/custom-drawstring-bags/" className="text-link">Storage Bags <span className="text-link-arrow">→</span></Link>
               {" · "}
