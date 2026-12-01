@@ -200,7 +200,7 @@ export const productContentUpdates: Record<string, any> = {
       ],
       [
         "Payment",
-        "T/T (bank transfer) and PayPal."
+        "T/T (bank transfer) or PayPal — smaller orders paid in full; larger orders 50% deposit, 50% balance before shipment; sample fees paid in advance."
       ],
       [
         "Shipping origin",
@@ -226,7 +226,11 @@ export const productContentUpdates: Record<string, any> = {
       ],
       [
         "What payment methods are available?",
-        "We accept T/T (bank transfer) and PayPal."
+        "Payment is by T/T (bank transfer) or PayPal. Smaller orders are paid in full; larger orders can be paid with a 50% deposit and the 50% balance before shipment. Sample fees are paid in advance."
+      ],
+      [
+        "Are tooling costs charged separately?",
+        "Yes, on the first order: foil stamping plates, printing plates and cutting dies are charged separately — a cutting die costs USD 35–65 depending on the design. Repeat orders of the same design carry no tooling charge."
       ]
     ],
     "links": [
@@ -392,7 +396,7 @@ export const productContentUpdates: Record<string, any> = {
       ],
       [
         "Payment",
-        "T/T (bank transfer) and PayPal."
+        "T/T (bank transfer) or PayPal — smaller orders paid in full; larger orders 50% deposit, 50% balance before shipment; sample fees paid in advance."
       ],
       [
         "Shipping origin",
@@ -430,7 +434,11 @@ export const productContentUpdates: Record<string, any> = {
       ],
       [
         "What payment methods are available?",
-        "We accept T/T (bank transfer) and PayPal."
+        "Payment is by T/T (bank transfer) or PayPal. Smaller orders are paid in full; larger orders can be paid with a 50% deposit and the 50% balance before shipment. Sample fees are paid in advance."
+      ],
+      [
+        "Are tooling costs charged separately?",
+        "Yes, on the first order: foil stamping plates, printing plates and cutting dies are charged separately — a cutting die costs USD 35–65 depending on the design. Repeat orders of the same design carry no tooling charge."
       ],
       [
         "Where can my logo appear on a magnetic closure box?",
@@ -584,7 +592,7 @@ export const productContentUpdates: Record<string, any> = {
       ],
       [
         "Payment",
-        "T/T (bank transfer) and PayPal."
+        "T/T (bank transfer) or PayPal — smaller orders paid in full; larger orders 50% deposit, 50% balance before shipment; sample fees paid in advance."
       ],
       [
         "Shipping origin",

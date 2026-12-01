@@ -731,7 +731,7 @@ export const collections: Collection[] = [
       },
     
     ],
-    relatedPages: [{ path: "/custom-candle-boxes/", label: "rigid candle boxes" }, { path: "/custom-christmas-packaging/", label: "Christmas gift boxes and bags" }],
+    relatedPages: [{ path: "/custom-candle-boxes/", label: "rigid candle boxes" }, { path: "/custom-christmas-packaging/", label: "Christmas gift boxes and bags" }, { path: "/products/custom-gift-card-carriers/", label: "gift card sleeves and holders" }],
     ctaLink: { lead: "Send your product size, structure, finish and quantity to", anchor: "request a gift box quotation", product: "magnetic-closure-gift-box" },
     ctaTitle: "Request a quote for your custom gift boxes",
     guideSlugs: [
@@ -1531,6 +1531,7 @@ export const collections: Collection[] = [
       { path: "/custom-gift-boxes/", label: "Custom gift boxes — all structures" },
       { path: "/pouches-bags/", label: "Custom pouches and bags" },
       { path: "/products/custom-mailer-boxes/", label: "Custom printed mailer boxes" },
+      { path: "/products/custom-gift-card-carriers/", label: "Gift card sleeves and holders" },
     ],
   },
 ];
