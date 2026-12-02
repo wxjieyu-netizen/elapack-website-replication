@@ -314,7 +314,8 @@ export const products: Product[] = [
       { label: "Exterior options", value: "Rigid board with paper wrap, leather-look wrap, textured paper or kraft — choose from the quotation; final material confirmed in approved sample" },
       { label: "Board / Core", value: "Rigid board; thickness and construction confirmed in quotation and approved sample" },
       { label: "Interior / Insert options", value: "EVA foam, sponge, pearl cotton or paper card insert cores, with a flocked surface available; the insert is made as part of the box set — check the slot layout and ring fit with your actual ring in an approved sample" },
-      { label: "Closure options", value: "Lift-off lid, magnetic flip-top, ribbon tie or drawer — confirm with the proposed structure" },
+      { label: "Styles", value: "Classic hinged ring box, slim proposal ring box, octagon velvet ring box and drawer ring box — each with a single or double slot" },
+      { label: "Closure options", value: "Hinged lid, lift-off lid, magnetic flip-top, ribbon tie or drawer — confirm with the proposed structure" },
       { label: "Finish options", value: "Foil stamping, embossing, debossing, spot UV, matte / gloss lamination" },
       { label: "Logo method", value: "Hot foil, emboss / deboss, screen or digital print; Pantone-matched colours on request" },
       { label: "Dimensions", value: "Made to your product dimensions — confirm internal clearance and finished outside size separately in the quotation" },
@@ -326,6 +327,10 @@ export const products: Product[] = [
       { label: "Sample & Production", value: "Stock sample free + USD 25 shipping (4–7 days); custom sample USD 30 + USD 25 shipping, 3–5 days; production 15–20 days for 200–20,000 pcs and 30–35 days for 20,000–50,000 pcs after sample approval and payment" },
     ],
     faqs: [
+      {
+        q: "Which ring box styles do you make?",
+        a: "Four styles, all made to order from 200 pieces: classic hinged ring boxes, slim proposal ring boxes that fit in a pocket, octagon velvet ring boxes and drawer ring boxes with a slide-out tray. Each can take a single or double slot and your logo.",
+      },
       {
         q: "What size is a ring box?",
         a: "The ring boxes we make most often measure 5.0 × 5.0 × 3.5 cm (2.0 × 2.0 × 1.4 in) for a single ring, and 6.0 × 6.0 × 4.0 cm (2.4 × 2.4 × 1.6 in) for larger settings or a deeper insert, both as outside dimensions. Every box is made to order, so the final size follows your ring and insert.",

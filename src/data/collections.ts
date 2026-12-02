@@ -188,7 +188,7 @@ export const collections: Collection[] = [
       {
         heading: "Velvet boxes by jewelry type",
         items: [
-          { title: "Ring & engagement boxes", desc: "The classic velvet format: a hinged box with a single or double slot, where the pile carries the presentation moment.", link: { path: "/products/custom-ring-boxes/", label: "View custom ring boxes" } },
+          { title: "Ring & engagement boxes", desc: "The classic velvet format: a hinged box with a single or double slot, where the pile carries the presentation moment — also made as slim proposal boxes and octagon velvet boxes.", link: { path: "/products/custom-ring-boxes/", label: "View custom ring boxes" } },
           { title: "Necklace & pendant boxes", desc: "A laid-out cavity with the chain controlled, sized from the piece and its packed arrangement." },
           { title: "Earring boxes", desc: "Fitted pair positions that hold posts and drops in place under a velvet-covered lid." },
           { title: "Bracelet boxes & complete sets", desc: "Compact footprints for the counter and for gifting, or the velvet box specified as one component of a complete program.", link: { path: "/sets/", label: "Explore complete packaging sets" } },
