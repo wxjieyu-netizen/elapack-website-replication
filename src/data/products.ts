@@ -2140,7 +2140,7 @@ export const products: Product[] = [
       },
       {
         title: "Logo Placement",
-        desc: "Logos print clearly on clear PVC — centred on the front panel, at least 2 cm from the zip and seams, sized with your products inside in mind.",
+        desc: "Logos print clearly on clear PVC, usually by silkscreen — centred on the front panel, at least 2 cm from the zip and seams, sized with your products inside in mind.",
       },
       {
         title: "MOQ 200",
@@ -2152,7 +2152,7 @@ export const products: Product[] = [
       { label: "Material", value: "Confirm clear film composition in quote and sample" },
       { label: "Closure type", value: "Confirm closure type for your specification in the quotation and approved sample" },
       { label: "Thickness / gauge", value: "Confirm film thickness / gauge in the quotation and approved sample" },
-      { label: "Print method", value: "Confirm print method for the selected film in the quotation and approved sample" },
+      { label: "Print method", value: "Silkscreen is the most common logo method on clear PVC; the method for your film and artwork is confirmed in the quotation and approved sample" },
       { label: "Logo placement", value: "Centred on the front panel, at least 2 cm from the zip and seams; logo size and position chosen with your products inside the bag" },
       { label: "MOQ", value: "200 pcs" },
     ],
@@ -2175,7 +2175,7 @@ export const products: Product[] = [
       },
       {
         q: "Can clear PVC bags be printed with our logo?",
-        a: "Yes — logos print clearly and sharply on clear PVC. We recommend placing the logo centred on the front panel and keeping it at least 2 cm from the zip and seams, so it is not caught in the seam or distorted when the bag is made. Because the bag is clear, the products inside show around the logo and become part of the design, so it is worth viewing the sample with your real products inside to choose the logo size and position.",
+        a: "Yes — logos print clearly and sharply on clear PVC, most commonly by silkscreen. We recommend placing the logo centred on the front panel and keeping it at least 2 cm from the zip and seams, so it is not caught in the seam or distorted when the bag is made. Because the bag is clear, the products inside show around the logo and become part of the design, so it is worth viewing the sample with your real products inside to choose the logo size and position.",
       },
     ],
     customizationOptions: [
