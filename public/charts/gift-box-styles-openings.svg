@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Six gift box styles drawn by how they open: magnetic flip-top, ribbon-tie, drawer, lift-off lid, book-style and box-in-a-box">
+  <rect width="1200" height="675" fill="#faf9f7"/>
+  <g font-family="Helvetica,Arial,sans-serif">
+    <text x="60" y="64" font-family="Georgia,serif" font-size="26" font-weight="600" fill="#18120c">Six gift box styles, by how they open</text>
+    <text x="60" y="90" font-size="14" fill="#6b6258">The opening is the unboxing: choose it first, then the wrap, insert and finish</text>
+
+    <!-- card frames -->
+    <g fill="#ffffff" stroke="#e4ddd3" stroke-width="1.5">
+      <rect x="60" y="120" width="340" height="250" rx="10"/>
+      <rect x="430" y="120" width="340" height="250" rx="10"/>
+      <rect x="800" y="120" width="340" height="250" rx="10"/>
+      <rect x="60" y="395" width="340" height="250" rx="10"/>
+      <rect x="430" y="395" width="340" height="250" rx="10"/>
+      <rect x="800" y="395" width="340" height="250" rx="10"/>
+    </g>
+
+    <!-- 1 magnetic flip-top -->
+    <g transform="translate(60 120)" stroke="#8a7d6d" stroke-width="2.2" fill="none">
+      <rect x="95" y="105" width="150" height="70" fill="#efe9e1"/>
+      <path d="M95 105 L95 40 L245 40 L245 105" fill="#f7f3ee"/>
+      <path d="M95 40 L245 40 L245 62 L95 62 Z" fill="#e7dfd4"/>
+      <circle cx="170" cy="98" r="5" fill="#b08d46" stroke="none"/>
+      <circle cx="170" cy="56" r="5" fill="#b08d46" stroke="none"/>
+    </g>
+    <text x="230" y="335" text-anchor="middle" font-size="17" font-weight="600" fill="#18120c">Magnetic flip-top</text>
+    <text x="230" y="356" text-anchor="middle" font-size="13" fill="#6b6258">lid and flap in one wrap; recloses</text>
+
+    <!-- 2 ribbon-tie -->
+    <g transform="translate(430 120)" stroke="#8a7d6d" stroke-width="2.2" fill="none">
+      <rect x="95" y="80" width="150" height="95" fill="#efe9e1"/>
+      <path d="M95 80 L120 50 L270 50 L245 80" fill="#f7f3ee"/>
+      <path d="M270 50 L270 145 L245 175" fill="#e7dfd4"/>
+      <path d="M170 80 L170 175" stroke="#b08d46" stroke-width="4"/>
+      <path d="M170 128 C140 108 140 148 170 128 C200 108 200 148 170 128" stroke="#b08d46" stroke-width="3"/>
+    </g>
+    <text x="600" y="335" text-anchor="middle" font-size="17" font-weight="600" fill="#18120c">Ribbon-tie</text>
+    <text x="600" y="356" text-anchor="middle" font-size="13" fill="#6b6258">untied to open; ceremony, more packing time</text>
+
+    <!-- 3 drawer -->
+    <g transform="translate(800 120)" stroke="#8a7d6d" stroke-width="2.2" fill="none">
+      <rect x="80" y="70" width="150" height="80" fill="#e7dfd4"/>
+      <rect x="150" y="100" width="150" height="70" fill="#f7f3ee"/>
+      <path d="M300 128 L322 128" stroke="#b08d46" stroke-width="4"/>
+    </g>
+    <text x="970" y="335" text-anchor="middle" font-size="17" font-weight="600" fill="#18120c">Drawer</text>
+    <text x="970" y="356" text-anchor="middle" font-size="13" fill="#6b6258">tray slides out of a sleeve by a pull tab</text>
+
+    <!-- 4 lift-off lid -->
+    <g transform="translate(60 395)" stroke="#8a7d6d" stroke-width="2.2" fill="none">
+      <rect x="95" y="110" width="150" height="65" fill="#efe9e1"/>
+      <rect x="88" y="45" width="164" height="32" fill="#f7f3ee"/>
+      <path d="M170 82 L170 102" stroke="#b08d46" stroke-width="2" stroke-dasharray="4 4"/>
+    </g>
+    <text x="230" y="610" text-anchor="middle" font-size="17" font-weight="600" fill="#18120c">Lift-off lid</text>
+    <text x="230" y="631" text-anchor="middle" font-size="13" fill="#6b6258">lid over base; the classic two-piece box</text>
+
+    <!-- 5 book-style -->
+    <g transform="translate(430 395)" stroke="#8a7d6d" stroke-width="2.2" fill="none">
+      <rect x="150" y="70" width="110" height="110" fill="#efe9e1"/>
+      <path d="M150 70 L70 50 L70 160 L150 180" fill="#f7f3ee"/>
+      <path d="M150 70 L150 180" stroke="#b08d46" stroke-width="4"/>
+    </g>
+    <text x="600" y="610" text-anchor="middle" font-size="17" font-weight="600" fill="#18120c">Book-style</text>
+    <text x="600" y="631" text-anchor="middle" font-size="13" fill="#6b6258">opens like a hardcover from a spine</text>
+
+    <!-- 6 box-in-a-box -->
+    <g transform="translate(800 395)" stroke="#8a7d6d" stroke-width="2.2" fill="none">
+      <rect x="70" y="60" width="200" height="120" fill="#f7f3ee"/>
+      <rect x="120" y="95" width="100" height="60" fill="#e7dfd4"/>
+      <text x="170" y="80" text-anchor="middle" font-size="12" fill="#6b6258" stroke="none">printed mailer</text>
+      <text x="170" y="131" text-anchor="middle" font-size="12" fill="#18120c" stroke="none">rigid gift box</text>
+    </g>
+    <text x="970" y="610" text-anchor="middle" font-size="17" font-weight="600" fill="#18120c">Box-in-a-box</text>
+    <text x="970" y="631" text-anchor="middle" font-size="13" fill="#6b6258">gift box shipped inside a printed mailer</text>
+  </g>
+</svg>

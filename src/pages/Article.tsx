@@ -185,6 +185,11 @@ const RELATED: Record<string, string[]> = {
     "custom-cotton-envelope-pouches",
   ],
   "custom-clothing-apparel-packaging-guide": ["kraft-paper-shopping-bag", "luxury-gift-box-ribbon"],
+  "gift-box-ideas-for-brands": [
+    "magnetic-closure-gift-box",
+    "luxury-gift-box-ribbon",
+    "custom-rigid-drawer-box",
+  ],
   "custom-gift-packaging-guide": [
     "magnetic-closure-gift-box",
     "luxury-gift-box-ribbon",
