@@ -91,6 +91,7 @@ const STATIC_TITLES: Record<string, string> = {
   "/products/custom-perfume-boxes": "Custom Perfume Boxes with Logo — Rigid Bottle Boxes with Inserts | ELAPACK",
   "/products/custom-perfume-sample-card-boxes": "Custom Perfume Sample Cards with Logo | ELAPACK",
   "/products/custom-gift-card-carriers": "Custom Gift Card Carriers & Sleeves with Logo — Paper & Leather | ELAPACK",
+  "/products/custom-zipper-makeup-bags": "Custom Makeup Bags with Logo — Zipper Cosmetic Bags, Canvas, PU & Velvet | ELAPACK",
   "/products/custom-watch-boxes": "Custom Watch Boxes with Logo | ELAPACK",
   "/products/custom-cotton-pouches": "Custom Cotton Pouches & Drawstring Bags with Logo — MOQ 200 | ELAPACK",
   "/products/custom-cotton-envelope-pouches": "Custom Cotton Envelope Pouches with Logo | ELAPACK",
@@ -188,6 +189,8 @@ const STATIC_DESCRIPTIONS: Record<string, string> = {
     "Velvet necklace display stands for retail assortments — height, presentation and branding set per project, in your colours. MOQ per project. Request a quote.",
   "/products/acrylic-earring-display":
     "Acrylic earring display stands for retail projects — layout, capacity and material discussed for your assortment. MOQ per project. Request a quote.",
+  "/products/custom-zipper-makeup-bags":
+    "Custom makeup bags and zipper cosmetic bags with your logo — canvas, cotton, PU, nylon, velvet, satin or corduroy; mini, standard 17 × 9 × 5 cm or full-kit sizes; lined or water-resistant. From 500 pcs.",
   "/products/custom-gift-card-carriers":
     "Custom gift card carriers with your logo — printed paper sleeves, envelopes and leather card holders, sized to your card. MOQ 200 pcs, samples in 3–5 days.",
   "/products/leather-envelope-pouch":
@@ -220,7 +223,7 @@ const STATIC_DESCRIPTIONS: Record<string, string> = {
   "/custom-logo-printing": "Custom logo printing on boxes, pouches and bags — gold and silver foil stamping, emboss/deboss, silkscreen, heat transfer, embroidery and woven labels. Foil plate USD 35; no tooling charge on repeat orders. MOQ 200.",
   "/custom-drawstring-bags": "Custom drawstring bags and pouches for jewelry, beauty and gift brands — cotton, velvet, satin, muslin or linen, printed, foiled or embroidered with your logo. Made to your size from 200 pcs; DDP to the US.",
   "/ribbons-accessories": "Custom printed ribbons and packaging accessories — satin ribbon closures, logo-printed ribbon programs, cotton cords and drawstrings matched to your box and pouch programs.",
-  "/custom-cosmetic-pouches": "Custom cosmetic pouches and makeup bags with your logo — drawstring, flap, envelope and zip styles in cotton, satin, velvet and canvas. MOQ 200 pcs.",
+  "/custom-cosmetic-pouches": "Custom makeup bags and cosmetic pouches with your logo — zipper, drawstring, envelope and clear PVC styles in canvas, cotton, PU leather-look, nylon, velvet and satin. Pouches from 200 pcs, zipper bags from 500.",
   "/subscription-box-packaging": "Custom subscription box packaging from one manufacturer — printed boxes, fabric pouches and insert cards for monthly themed programs. Pantone-matched, MOQ from 200 pieces, free stock samples.",
   "/lightweight-luxury-packaging": "Lightweight luxury packaging — right-sized boxes and board inserts, MOQ 200. Weight, volume and freight comparison confirmed by sample for your specific box.",
   "/products": "Browse ELAPACK's custom packaging catalog — rigid jewelry boxes, velvet and cotton pouches, retail bags, display systems and gift sets.",

@@ -3074,6 +3074,94 @@ export const products: Product[] = [
       "Colour matched to your gift box or pouch",
     ],
   },
+  {
+    slug: "custom-zipper-makeup-bags",
+    name: "Custom Zipper Makeup Bags",
+    keyFacts: [
+      "Minimum order: 500 pieces per design for zipper makeup bags",
+      ...KEY_FACTS_LINES.slice(1),
+      "Canvas, cotton, PU leather-look, nylon, velvet, satin or corduroy; flat, boxed (with a base), handled or drawstring; lined or water-resistant lining; made to your contents",
+    ],
+    category: "Pouches & Bags",
+    shortDesc:
+      "Custom zipper makeup bags with your logo — canvas, cotton, PU leather-look, nylon, velvet, satin or corduroy, flat or boxed with a base, lined or water-resistant. From 500 pieces.",
+    intro:
+      "Custom makeup bags and cosmetic bags with your logo, made to the kit they carry. Choose the fabric, the shape — flat, boxed with a base, with a carry handle, or a drawstring pouch — and the lining, then add your logo by silkscreen, hot stamping, embroidery, a woven label or a leather patch.",
+    description:
+      "A makeup bag is the piece of brand packaging customers carry every day, so it has to work as a bag first. ELAPACK makes zipper makeup bags to order in canvas, cotton, PU leather-look, nylon, velvet, satin and corduroy. Flat zip pouches suit brushes, pencils and slim kits; boxed bags with a base stand up and take compacts and bottles; a carry handle turns the bag into a travel case; and a drawstring makeup pouch is the soft, gift-friendly alternative. Inside, choose a fabric lining or a water-resistant 210D nylon or polyester lining that wipes clean after spills. Common sizes are 12 × 12 × 4 cm for a mini bag, 17 × 9 × 5 cm for the standard makeup bag, 25 × 18 × 5 cm for a full kit and 20 × 5 × 3 cm for a long brush bag (length × height × gusset), and any size can be made to your contents. Measure from the inside out: the usable space is about 1–1.5 cm smaller than the outside, so take the height of the tallest bottle and add 2–3 cm, and choose a boxed bag with a gusset base if bottles must stand upright. The logo goes on by silkscreen, hot stamping, embroidery, a woven label or a leather patch, chosen to suit the fabric. Zipper makeup bags start at 500 pieces per design; production typically takes 15–20 days after sample approval and payment, with shipping time separate.",
+    image: "/images/placeholder/product-coming-soon.svg",
+    materials: "Canvas, cotton, PU leather-look, nylon, velvet, satin, corduroy; fabric lining or water-resistant lining",
+    moq: "500 pcs per design",
+    leadTime: "Typically 15–20 days after sample approval and payment receipt; shipping time separate",
+    industries: ["Beauty", "Gift", "Fashion"],
+    features: [
+      {
+        title: "Seven Fabrics",
+        desc: "Canvas, cotton, PU leather-look, nylon, velvet, satin or corduroy — chosen by how the bag will be used and the look of the brand.",
+      },
+      {
+        title: "Flat, Boxed or Handled",
+        desc: "Flat zip pouches for brushes and slim kits, boxed bags with a base for bottles and compacts, a carry handle for travel, or a drawstring pouch.",
+      },
+      {
+        title: "Lined or Water-Resistant",
+        desc: "A fabric lining for a finished inside, or a water-resistant 210D nylon or polyester lining that wipes clean after spills.",
+      },
+      {
+        title: "Logo to Suit the Fabric",
+        desc: "Silkscreen, hot stamping, embroidery, a woven label or a leather patch — matched to the fabric and approved on the sample.",
+      },
+    ],
+    specs: [
+      { label: "Styles", value: "Flat zip pouch, boxed makeup bag with a base, makeup bag with a carry handle, drawstring makeup pouch" },
+      { label: "Fabrics", value: "Canvas, cotton, PU leather-look, nylon, velvet, satin, corduroy" },
+      { label: "Lining", value: "Fabric lining, or water-resistant 210D nylon or polyester lining that wipes clean" },
+      { label: "Common sizes (L × H × gusset)", value: "Mini 12 × 12 × 4 cm (lipstick, cushion compact, fragrance samples); Standard 17 × 9 × 5 cm (daily skincare and makeup); Full kit 25 × 18 × 5 cm (full-size bottles and brush sets); Brush bag 20 × 5 × 3 cm (brushes and pencils) — any size made to your contents" },
+      { label: "Sizing method", value: "Usable space is about 1–1.5 cm smaller than the outside; bag height = tallest bottle + 2–3 cm; bottles that stand upright need a boxed bag with a gusset base" },
+      { label: "Logo method", value: "Silkscreen, hot stamping, embroidery, woven label or leather patch" },
+      { label: "Logo size & placement", value: "Silkscreen about 1/3–1/2 of the panel width; embroidery letters at least 5–7 mm high with lines over 1 mm; side-seam woven label 1.5 × 3.0 cm or 2 × 2 cm; keep every logo at least 2 cm from the zip and seams" },
+      { label: "MOQ", value: "500 pcs per design" },
+      { label: "Sample & Production", value: "Custom sample USD 30 + USD 25 shipping, 3–5 days (fee deductible against the confirmed first order); production 15–20 days after sample approval and payment" },
+      { label: "Tooling", value: "Printing plates and foil plates charged separately on the first order; no tooling charge on repeat orders" },
+    ],
+    faqs: [
+      {
+        q: "Do you make custom makeup bags with a logo?",
+        a: "Yes. ELAPACK makes zipper makeup bags and cosmetic bags to order in canvas, cotton, PU leather-look, nylon, velvet, satin and corduroy, with your logo by silkscreen, hot stamping, embroidery, a woven label or a leather patch.",
+      },
+      {
+        q: "What is the minimum order for custom makeup bags?",
+        a: "500 pieces per design for zipper makeup bags. Drawstring, envelope and clear PVC cosmetic pouches start at 200 pieces.",
+      },
+      {
+        q: "Which makeup bag styles can you make?",
+        a: "Flat zip pouches, boxed makeup bags with a base that stand up, makeup bags with a carry handle, and drawstring makeup pouches — each with a fabric lining or a water-resistant lining.",
+      },
+      {
+        q: "What size should a makeup bag be?",
+        a: "The common sizes are 12 × 12 × 4 cm for a mini bag, 17 × 9 × 5 cm for a standard makeup bag, 25 × 18 × 5 cm for a full kit and 20 × 5 × 3 cm for a brush bag (length × height × gusset). To size your own, remember the usable space is about 1–1.5 cm smaller than the outside: take the height of your tallest bottle and add 2–3 cm. Bottles that stand upright need a boxed bag with a gusset base.",
+      },
+      {
+        q: "Can the lining be waterproof?",
+        a: "A water-resistant lining in 210D nylon or polyester is available: it wipes clean after spills from skincare or makeup. Confirm the lining in the quotation and check it on the sample.",
+      },
+      {
+        q: "Where should the logo go on a makeup bag?",
+        a: "Keep the logo at least 2 cm from the zip and the seams; closer than that, it can be caught in the seam allowance or distorted when the bag is sewn and turned. A silkscreen logo usually takes 1/3–1/2 of the panel width, embroidered letters should be at least 5–7 mm high, and a side-seam woven label is typically 1.5 × 3.0 cm or 2 × 2 cm.",
+      },
+      {
+        q: "How long do samples and production take?",
+        a: "A custom sample costs USD 30 plus USD 25 shipping and is made in 3–5 days. Production typically takes 15–20 days after sample approval and payment; shipping is by air or sea from Shanghai or Shenzhen, with DDP quoted on request.",
+      },
+    ],
+    customizationOptions: [
+      "Fabric: canvas, cotton, PU leather-look, nylon, velvet, satin or corduroy",
+      "Style: flat, boxed with a base, with handle, or drawstring",
+      "Size: mini, standard, full kit, brush bag or made to your contents",
+      "Lining: fabric or water-resistant",
+      "Logo: silkscreen, hot stamping, embroidery, woven label or leather patch",
+    ],
+  },
 ];
 
 export const categories = [
