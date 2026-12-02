@@ -87,7 +87,7 @@ const STATIC_TITLES: Record<string, string> = {
   "/products/custom-mailer-boxes": "Custom Mailer Boxes with Logo — Printed Inside & Out, from 200 pcs | ELAPACK",
   "/products/kraft-paper-shopping-bag": "Custom Paper Gift Bags with Logo — Kraft & Luxury Shopping Bags from 200 pcs | ELAPACK",
   "/products/black-leather-jewelry-box": "Custom Jewelry Boxes with Logo — Black | ELAPACK",
-  "/products/custom-white-jewelry-box": "White Jewelry Boxes with Logo, Custom Sizes from 200 pcs | ELAPACK",
+  "/products/custom-white-jewelry-box": "Custom White Jewelry Boxes with Logo — Wholesale from 200 pcs | ELAPACK",
   "/products/custom-perfume-boxes": "Custom Perfume Boxes with Logo | ELAPACK",
   "/products/custom-perfume-sample-card-boxes": "Custom Perfume Sample Cards with Logo | ELAPACK",
   "/products/custom-gift-card-carriers": "Custom Gift Card Carriers & Sleeves with Logo — Paper & Leather | ELAPACK",
@@ -149,7 +149,7 @@ const STATIC_DESCRIPTIONS: Record<string, string> = {
   "/products/custom-velvet-pouches":
     "Custom velvet and microsuede pouches (velvet 200–300 gsm), sized to your product or from 8 × 10, 10 × 12 and 12 × 15 cm, with silkscreen, hot stamp or woven label logos. MOQ 200; samples in 3–5 days.",
   "/products/custom-white-jewelry-box":
-    "Custom white jewelry boxes with your logo — structure, insert and logo finish set per project and confirmed on a sample. MOQ 200 pcs, samples in 3–5 days.",
+    "Custom white jewelry boxes with your logo — lift-off, magnetic, drawer or ribbon-tie, in white, off-white or ivory with velvet or EVA inserts. Wholesale from 200 pcs; samples in 3–5 days.",
   "/products/custom-press-on-nail-boxes":
     "Custom press-on nail boxes with your logo, from 200 pieces — sized to your nail sets and trays, with shade and size systems shown on pack.",
   "/products/custom-tissue-paper":

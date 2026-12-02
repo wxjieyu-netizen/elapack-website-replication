@@ -151,18 +151,21 @@ export const products: Product[] = [
   },
   {
     slug: "custom-white-jewelry-box",
-    name: "Custom Jewelry Boxes — White",
+    name: "Custom White Jewelry Boxes",
     keyFacts: [
       ...KEY_FACTS_LINES,
       "White colourway of the custom jewelry box range; structure, insert and logo finish are specified per project and confirmed on a physical sample",
     ],
     category: "Boxes",
     shortDesc:
-      "White jewelry box packaging; confirm shell, insert, closure and logo method against your approved sample.",
+      "White jewelry boxes with your logo — lift-off lid, magnetic flip-top, drawer or ribbon-tie, sized to your rings, earrings, necklaces and bracelets. Wholesale from 200 pieces.",
     description:
-      "For a white jewelry box, share the jewelry dimensions, item count, preferred opening and artwork. Confirm the shell material, insert and closure for your order. Confirm the proposed construction, finish and fit in the quotation and approved sample before bulk. Orders start at 200 pieces. Typical production takes 15–20 days after sample approval and payment receipt; shipping time is separate.",
+      "White is the most requested jewelry box colour, and the hardest to get exactly right. White, off-white and ivory papers look different under shop lighting, so the shade is matched to your physical reference or Pantone and approved on the sample. White also shows handling marks first: a matte or gloss laminated wrap wipes cleaner than uncoated paper. For the logo, gold or silver foil gives the clearest contrast on white, blind deboss gives a tonal, minimal look, and printed colour can be Pantone-matched. Inside, the insert is cut to the piece — ring slot, earring card, necklace pad or bracelet cushion — in EVA, sponge or paperboard with a velvet or flocked surface. Orders start at 200 pieces; production typically takes 15–20 days after sample approval and payment, with shipping time separate.",
+    descriptionImage: "/images/products/custom-white-jewelry-box/custom-white-jewelry-box-detail-02.webp",
+    descriptionImageAlt: "Four white jewelry boxes with a gold ELAPACK logo — hinged, lift-off lid, drawer and ribbon-tie styles",
+    descriptionImageRatio: "1 / 1",
     intro:
-      "Custom white jewelry boxes built to your specification. Share the jewelry dimensions, item count, preferred opening and artwork; the proposed construction, finish and fit are confirmed in the quotation and approved sample before bulk production.",
+      "Custom white jewelry boxes with your logo, sized to your jewelry. Choose the white, the opening and the insert; the shade, fit and logo finish are approved on a physical sample before bulk production.",
     image: "/images/products/custom-white-jewelry-box/custom-white-jewelry-box-hero.webp",
     gallery: [
       "/images/products/custom-white-jewelry-box/custom-white-jewelry-box-hero.webp",
@@ -178,20 +181,20 @@ export const products: Product[] = [
     industries: ["Jewelry", "Gift", "Fashion"],
     features: [
       {
-        title: "White Exterior",
-        desc: "Specify the required surface appearance and confirm shell material in the approved sample.",
+        title: "Choose the White",
+        desc: "White, off-white or ivory paper — matched to your physical reference or Pantone and approved on the sample, not on screen.",
       },
       {
-        title: "Item Fit",
-        desc: "Provide jewelry dimensions and placement so the insert can be reviewed with the item.",
+        title: "Keep It Clean",
+        desc: "White shows handling marks first; a matte or gloss laminated wrap wipes cleaner than uncoated paper.",
       },
       {
-        title: "Box Size",
-        desc: "Confirm internal clearance and finished outside size separately in the quotation.",
+        title: "Logo on White",
+        desc: "Gold or silver foil for the clearest contrast, blind deboss for a tonal look, or Pantone-matched print.",
       },
       {
-        title: "Logo Review",
-        desc: "Send your artwork and preferred position; confirm the suitable print or finish method.",
+        title: "Insert to the Piece",
+        desc: "Ring slot, earring card, necklace pad or bracelet cushion in EVA, sponge or paperboard with a velvet or flocked surface.",
       },
     ],
     specs: [
@@ -207,6 +210,18 @@ export const products: Product[] = [
       { label: "Sample & Production", value: "Stock sample free + USD 25 shipping (4–7 days); custom sample USD 30 + USD 25 shipping, 3–5 days; production 15–20 days for 200–20,000 pcs and 30–35 days for 20,000–50,000 pcs after sample approval and payment" },
     ],
     faqs: [
+      {
+        q: "Which white should I choose — white, off-white or ivory?",
+        a: "Bright white reads crisp next to silver and diamonds; off-white and ivory read softer next to gold. Shades vary between paper batches, so send a physical reference or a Pantone number and approve the shade on the sample rather than on a screen.",
+      },
+      {
+        q: "Which logo finish works best on a white jewelry box?",
+        a: "Gold or silver foil stamping gives the clearest contrast on white. Blind deboss — a pressed logo with no colour — gives a tonal, minimal look. Printed logos can be matched to a Pantone colour. A foil plate costs USD 35 and is charged once, on the first order.",
+      },
+      {
+        q: "Are these stock or custom white jewelry boxes?",
+        a: "Custom. Each order is made to your jewelry size, white shade, opening and logo, from 200 pieces. Stock samples are free (USD 25 shipping) if you want to check structure and finish first.",
+      },
       {
         q: "What should I send for a white jewelry box quote?",
         a: "Share the jewelry dimensions, item count, preferred opening — lift-off lid, magnetic flip-top, ribbon tie or drawer — and artwork. Choose the exterior (paper wrap, leather-look wrap, textured paper or kraft), insert and finish from the quotation; board thickness and construction are confirmed in the quotation and approved sample.",
@@ -3101,6 +3116,7 @@ export const productGuides: Record<string, string[]> = {
       "ppwr-recyclability-grades-guide",
   ],
   "custom-white-jewelry-box": [
+    "white-jewelry-boxes-guide",
     "how-to-choose-custom-jewelry-boxes",
     "jewelry-box-inserts-guide",
     "necklace-bracelet-packaging-guide",
