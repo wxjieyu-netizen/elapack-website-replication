@@ -192,6 +192,11 @@ const RELATED: Record<string, string[]> = {
     "custom-cotton-envelope-pouches",
   ],
   "custom-clothing-apparel-packaging-guide": ["kraft-paper-shopping-bag", "luxury-gift-box-ribbon"],
+  "how-to-order-custom-makeup-bags": [
+    "custom-zipper-makeup-bags",
+    "custom-pvc-bags",
+    "custom-cotton-pouches",
+  ],
   "gift-box-ideas-for-brands": [
     "magnetic-closure-gift-box",
     "luxury-gift-box-ribbon",
