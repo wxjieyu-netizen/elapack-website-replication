@@ -3074,6 +3074,87 @@ export const products: Product[] = [
       "Colour matched to your gift box or pouch",
     ],
   },
+  {
+    slug: "custom-zipper-makeup-bags",
+    name: "Custom Zipper Makeup Bags",
+    keyFacts: [
+      "Minimum order: 500 pieces per design for zipper makeup bags",
+      ...KEY_FACTS_LINES.slice(1),
+      "Canvas, cotton, PU leather-look, nylon, velvet, satin or corduroy; flat, boxed (with a base), handled or drawstring; lined or water-resistant lining; made to your contents",
+    ],
+    category: "Pouches & Bags",
+    shortDesc:
+      "Custom zipper makeup bags with your logo — canvas, cotton, PU leather-look, nylon, velvet, satin or corduroy, flat or boxed with a base, lined or water-resistant. From 500 pieces.",
+    intro:
+      "Custom makeup bags and cosmetic bags with your logo, made to the kit they carry. Choose the fabric, the shape — flat, boxed with a base, with a carry handle, or a drawstring pouch — and the lining, then add your logo by silkscreen, hot stamping, embroidery, a woven label or a leather patch.",
+    description:
+      "A makeup bag is the piece of brand packaging customers carry every day, so it has to work as a bag first. ELAPACK makes zipper makeup bags to order in canvas, cotton, PU leather-look, nylon, velvet, satin and corduroy. Flat zip pouches suit brushes, pencils and slim kits; boxed bags with a base stand up and take compacts and bottles; a carry handle turns the bag into a travel case; and a drawstring makeup pouch is the soft, gift-friendly alternative. Inside, choose a fabric lining or a water-resistant lining that wipes clean. The size follows your contents: send what the bag must hold and it is sized with clearance for the zip to close. The logo goes on by silkscreen, hot stamping, embroidery, a woven label or a leather patch, chosen to suit the fabric. Zipper makeup bags start at 500 pieces per design; production typically takes 15–20 days after sample approval and payment, with shipping time separate.",
+    image: "/images/placeholder/product-coming-soon.svg",
+    materials: "Canvas, cotton, PU leather-look, nylon, velvet, satin, corduroy; fabric lining or water-resistant lining",
+    moq: "500 pcs per design",
+    leadTime: "Typically 15–20 days after sample approval and payment receipt; shipping time separate",
+    industries: ["Beauty", "Gift", "Fashion"],
+    features: [
+      {
+        title: "Seven Fabrics",
+        desc: "Canvas, cotton, PU leather-look, nylon, velvet, satin or corduroy — chosen by how the bag will be used and the look of the brand.",
+      },
+      {
+        title: "Flat, Boxed or Handled",
+        desc: "Flat zip pouches for brushes and slim kits, boxed bags with a base for bottles and compacts, a carry handle for travel, or a drawstring pouch.",
+      },
+      {
+        title: "Lined or Water-Resistant",
+        desc: "A fabric lining for a finished inside, or a water-resistant lining that wipes clean after spills.",
+      },
+      {
+        title: "Logo to Suit the Fabric",
+        desc: "Silkscreen, hot stamping, embroidery, a woven label or a leather patch — matched to the fabric and approved on the sample.",
+      },
+    ],
+    specs: [
+      { label: "Styles", value: "Flat zip pouch, boxed makeup bag with a base, makeup bag with a carry handle, drawstring makeup pouch" },
+      { label: "Fabrics", value: "Canvas, cotton, PU leather-look, nylon, velvet, satin, corduroy" },
+      { label: "Lining", value: "Fabric lining or water-resistant lining" },
+      { label: "Size", value: "Made to your contents — send the items the bag must hold; size and depth confirmed in the quotation and sample" },
+      { label: "Logo method", value: "Silkscreen, hot stamping, embroidery, woven label or leather patch" },
+      { label: "MOQ", value: "500 pcs per design" },
+      { label: "Sample & Production", value: "Custom sample USD 30 + USD 25 shipping, 3–5 days (fee deductible against the confirmed first order); production 15–20 days after sample approval and payment" },
+      { label: "Tooling", value: "Printing plates and foil plates charged separately on the first order; no tooling charge on repeat orders" },
+    ],
+    faqs: [
+      {
+        q: "Do you make custom makeup bags with a logo?",
+        a: "Yes. ELAPACK makes zipper makeup bags and cosmetic bags to order in canvas, cotton, PU leather-look, nylon, velvet, satin and corduroy, with your logo by silkscreen, hot stamping, embroidery, a woven label or a leather patch.",
+      },
+      {
+        q: "What is the minimum order for custom makeup bags?",
+        a: "500 pieces per design for zipper makeup bags. Drawstring, envelope and clear PVC cosmetic pouches start at 200 pieces.",
+      },
+      {
+        q: "Which makeup bag styles can you make?",
+        a: "Flat zip pouches, boxed makeup bags with a base that stand up, makeup bags with a carry handle, and drawstring makeup pouches — each with a fabric lining or a water-resistant lining.",
+      },
+      {
+        q: "What size should a makeup bag be?",
+        a: "It is made to your contents. Send the items the bag must hold — brushes, compacts, bottles or travel minis — and the bag is sized with enough clearance for the zip to close; the size is confirmed on the sample.",
+      },
+      {
+        q: "Can the lining be waterproof?",
+        a: "A water-resistant lining is available: it wipes clean after spills from skincare or makeup. Confirm the lining material in the quotation and check it on the sample.",
+      },
+      {
+        q: "How long do samples and production take?",
+        a: "A custom sample costs USD 30 plus USD 25 shipping and is made in 3–5 days. Production typically takes 15–20 days after sample approval and payment; shipping is by air or sea from Shanghai or Shenzhen, with DDP quoted on request.",
+      },
+    ],
+    customizationOptions: [
+      "Fabric: canvas, cotton, PU leather-look, nylon, velvet, satin or corduroy",
+      "Style: flat, boxed with a base, with handle, or drawstring",
+      "Lining: fabric or water-resistant",
+      "Logo: silkscreen, hot stamping, embroidery, woven label or leather patch",
+    ],
+  },
 ];
 
 export const categories = [

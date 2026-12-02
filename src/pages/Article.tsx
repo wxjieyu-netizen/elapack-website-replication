@@ -17,11 +17,17 @@ const RELATED: Record<string, string[]> = {
     "acrylic-earring-display",
     "velvet-necklace-display",
   ],
+  "custom-toiletry-bags-guide": [
+    "custom-zipper-makeup-bags",
+    "custom-pvc-bags",
+  ],
   "clear-cosmetic-bags-guide": [
+    "custom-zipper-makeup-bags",
     "custom-pvc-bags",
     "custom-cotton-pouches",
   ],
   "custom-leather-cosmetic-bags-guide": [
+    "custom-zipper-makeup-bags",
     "leather-envelope-pouch",
     "custom-satin-pouches",
   ],
@@ -79,6 +85,7 @@ const RELATED: Record<string, string[]> = {
     "custom-ring-boxes",
   ],
   "custom-cosmetic-bags-guide": [
+    "custom-zipper-makeup-bags",
     "custom-pvc-bags",
     "custom-velvet-pouches",
   ],
