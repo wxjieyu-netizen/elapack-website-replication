@@ -79,16 +79,16 @@ const STATIC_TITLES: Record<string, string> = {
   "/products/custom-ring-boxes": "Custom Ring Boxes & Engagement Ring Boxes with Logo | ELAPACK",
   "/products/custom-tissue-paper": "Custom Tissue Paper with Logo | ELAPACK",
   "/products/custom-hang-tags": "Custom Hang Tags with Logo for Clothing Brands — MOQ 500 | ELAPACK",
-  "/products/custom-foam-inserts": "Custom Foam Inserts for Packaging Boxes | ELAPACK",
+  "/products/custom-foam-inserts": "Custom Foam Inserts for Jewelry & Gift Boxes — EVA, Sponge, EPE | ELAPACK",
   "/products/custom-rigid-drawer-box": "Custom Rigid Drawer Boxes with Logo | ELAPACK",
   "/products/custom-wine-bags": "Custom Wine Bags with Logo — Velvet Wine Bags from 200 pcs | ELAPACK",
   "/products/custom-dust-bags": "Custom Dust Bags with Logo — Handbag, Shoe & Jewelry Dust Bags from 200 pcs | ELAPACK",
   "/products/custom-garment-bags": "Custom Garment Bags with Logo — Suit & Dress Covers from 500 pcs | ELAPACK",
   "/products/custom-mailer-boxes": "Custom Mailer Boxes with Logo — Printed Inside & Out, from 200 pcs | ELAPACK",
   "/products/kraft-paper-shopping-bag": "Custom Paper Gift Bags with Logo — Kraft & Luxury Shopping Bags from 200 pcs | ELAPACK",
-  "/products/black-leather-jewelry-box": "Custom Jewelry Boxes with Logo — Black | ELAPACK",
+  "/products/black-leather-jewelry-box": "Black Leather-Look Jewelry Boxes with Logo, from 200 pcs | ELAPACK",
   "/products/custom-white-jewelry-box": "Custom White Jewelry Boxes with Logo — Wholesale from 200 pcs | ELAPACK",
-  "/products/custom-perfume-boxes": "Custom Perfume Boxes with Logo | ELAPACK",
+  "/products/custom-perfume-boxes": "Custom Perfume Boxes with Logo — Rigid Bottle Boxes with Inserts | ELAPACK",
   "/products/custom-perfume-sample-card-boxes": "Custom Perfume Sample Cards with Logo | ELAPACK",
   "/products/custom-gift-card-carriers": "Custom Gift Card Carriers & Sleeves with Logo — Paper & Leather | ELAPACK",
   "/products/custom-watch-boxes": "Custom Watch Boxes with Logo | ELAPACK",
@@ -101,7 +101,7 @@ const STATIC_TITLES: Record<string, string> = {
   "/products/custom-pvc-bags": "Custom Clear PVC Bags with Logo | ELAPACK",
   "/products/custom-microfiber-cleaning-cloth-eyewear": "Custom Microfiber Cleaning Cloths for Eyewear with Logo | ELAPACK",
   "/products/custom-microfiber-cleaning-cloth-jewelry": "Custom Microfiber Cleaning Cloths for Jewelry with Logo | ELAPACK",
-  "/products/luxury-gift-box-ribbon": "Custom Ribbon-Tie Gift Boxes with Logo | ELAPACK",
+  "/products/luxury-gift-box-ribbon": "Luxury Gift Boxes with Ribbon — Custom Rigid Boxes with Logo | ELAPACK",
   "/products/acrylic-earring-display": "Acrylic Earring Display Stands for Jewelry Retail | ELAPACK",
   "/products/stackable-jewelry-tray": "Stackable Jewelry Trays for Retail Display | ELAPACK",
   "/products/velvet-jewelry-display-set": "Velvet Jewelry Display Sets for Retail | ELAPACK",
@@ -148,6 +148,10 @@ const STATIC_DESCRIPTIONS: Record<string, string> = {
     "Custom ring boxes and engagement ring boxes with your logo, made to your ring — common sizes 5 × 5 × 3.5 cm and 6 × 6 × 4 cm, single or double slots. MOQ 200; samples in 3–5 days; DDP to the US.",
   "/products/custom-velvet-pouches":
     "Custom velvet and microsuede pouches (velvet 200–300 gsm), sized to your product or from 8 × 10, 10 × 12 and 12 × 15 cm, with silkscreen, hot stamp or woven label logos. MOQ 200; samples in 3–5 days.",
+  "/products/black-leather-jewelry-box":
+    "Custom black jewelry boxes in leather-look, textured or paper wrap, with velvet, satin or EVA inserts and a foil or debossed logo. MOQ 200 pcs; samples in 3–5 days.",
+  "/products/custom-perfume-boxes":
+    "Custom perfume boxes with your logo — book-style magnetic, drawer and lift-off rigid boxes with EVA inserts cut to your bottle. MOQ 200 pcs; samples in 3–5 days; matching sample cards and bags.",
   "/products/custom-white-jewelry-box":
     "Custom white jewelry boxes with your logo — lift-off, magnetic, drawer or ribbon-tie, in white, off-white or ivory with velvet or EVA inserts. Wholesale from 200 pcs; samples in 3–5 days.",
   "/products/custom-press-on-nail-boxes":
@@ -157,7 +161,7 @@ const STATIC_DESCRIPTIONS: Record<string, string> = {
   "/products/custom-hang-tags":
     "Custom hang tags from 500 pieces — cardstocks, hot foil and print colour-matched to your boxes and bags, with optional cotton or jute cords. Custom samples in 3–5 days.",
   "/products/custom-foam-inserts":
-    "Custom foam inserts cut to your product and box — EVA, sponge, pearl cotton or card, with flocked surfaces. Supplied with your boxes, from 200 sets.",
+    "Custom foam inserts for jewelry and gift boxes — EVA, sponge, pearl cotton (EPE) or card, cut to your rings, earrings, bottles or products, with flocked surfaces. Supplied with your boxes, from 200 sets.",
   "/products/custom-wine-bags":
     "Custom velvet wine bags with your logo — 250 g polyester velvet, double drawstring, upright base; 15 × 35 cm for 750 ml, champagne, slim and mini sizes. MOQ 200.",
   "/products/custom-dust-bags":
@@ -173,7 +177,7 @@ const STATIC_DESCRIPTIONS: Record<string, string> = {
   "/products/custom-microfiber-cleaning-cloth-jewelry":
     "Custom microfiber polishing cloths for jewelry — rings, necklaces and watches — in your size, edge finish and print. MOQ 200 pcs, samples in 3–5 days. Request a quote.",
   "/products/luxury-gift-box-ribbon":
-    "Rigid luxury gift boxes with satin ribbon tie closure, made to your size, colour and branding for corporate gifting. MOQ 200 pcs, samples in 3–5 days. Request a quote.",
+    "Luxury rigid gift boxes with a satin ribbon tie, made to your size and colour with a foil or embossed logo — for corporate gifts, weddings and retail. MOQ 200 pcs; samples in 3–5 days.",
   "/products/stackable-jewelry-tray":
     "Stackable jewelry display trays for retail projects — compartment layout, fixture fit and stacking confirmed per project. MOQ per project. Request a quote.",
   "/products/custom-cotton-envelope-pouches":

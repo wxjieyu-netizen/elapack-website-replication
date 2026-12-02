@@ -57,7 +57,7 @@ export type Product = {
 export const products: Product[] = [
   {
     slug: "black-leather-jewelry-box",
-    name: "Custom Jewelry Boxes — Black",
+    name: "Custom Black Leather-Look Jewelry Boxes",
     keyFacts: [
       ...KEY_FACTS_LINES,
       "Black colourway of the custom jewelry box range; structure, insert and logo finish are specified per project and confirmed on a physical sample",
@@ -369,7 +369,7 @@ export const products: Product[] = [
   },
   {
     slug: "luxury-gift-box-ribbon",
-    name: "Custom Ribbon-Tie Gift Boxes",
+    name: "Luxury Gift Boxes with Ribbon",
     keyFacts: [
       ...KEY_FACTS_LINES,
       "Ribbon-tie closure gift boxes; board, wrap and ribbon colour are specified per project and confirmed on a sample",
