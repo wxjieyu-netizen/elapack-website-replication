@@ -2140,7 +2140,7 @@ export const products: Product[] = [
       },
       {
         title: "Logo Placement",
-        desc: "Print the logo centred on the front panel, at least 2 cm from the zip and seams, and check how it reads with the contents behind it.",
+        desc: "Logos print clearly on clear PVC — centred on the front panel, at least 2 cm from the zip and seams, sized with your products inside in mind.",
       },
       {
         title: "MOQ 200",
@@ -2153,7 +2153,7 @@ export const products: Product[] = [
       { label: "Closure type", value: "Confirm closure type for your specification in the quotation and approved sample" },
       { label: "Thickness / gauge", value: "Confirm film thickness / gauge in the quotation and approved sample" },
       { label: "Print method", value: "Confirm print method for the selected film in the quotation and approved sample" },
-      { label: "Logo placement", value: "Centred on the front panel, at least 2 cm from the zip and seams; check the print against the actual contents behind the clear film" },
+      { label: "Logo placement", value: "Centred on the front panel, at least 2 cm from the zip and seams; logo size and position chosen with your products inside the bag" },
       { label: "MOQ", value: "200 pcs" },
     ],
     faqs: [
@@ -2175,7 +2175,7 @@ export const products: Product[] = [
       },
       {
         q: "Can clear PVC bags be printed with our logo?",
-        a: "Yes — logos are printed on the PVC surface. We recommend placing the logo centred on the front panel and keeping it at least 2 cm from the zip and seams, so it is not caught in the seam or distorted when the bag is made. Because the bag is clear, the contents sit behind the logo and become part of the design: check the print on the sample with the real products inside, where overlapping items can make a fine logo harder to read.",
+        a: "Yes — logos print clearly and sharply on clear PVC. We recommend placing the logo centred on the front panel and keeping it at least 2 cm from the zip and seams, so it is not caught in the seam or distorted when the bag is made. Because the bag is clear, the products inside show around the logo and become part of the design, so it is worth viewing the sample with your real products inside to choose the logo size and position.",
       },
     ],
     customizationOptions: [
