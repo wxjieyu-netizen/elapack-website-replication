@@ -1306,7 +1306,7 @@ export const collections: Collection[] = [
       },
     ],
     facts: [
-      { label: "MOQ", value: "200 pieces per product or component; fabric zipper makeup bags 500 pieces per design" },
+      { label: "MOQ", value: "200 pieces per product or component; fabric and PU leather-look zipper makeup bags 500 pieces per design" },
       { label: "Stock sample", value: "Free sample; USD 25 shipping; delivery 4–7 days" },
       { label: "Custom sample", value: "USD 30 + USD 25 shipping — made in 3–5 days" },
       { label: "Production time", value: "15–20 days for 200–20,000 pcs; 30–35 days for 20,000–50,000 pcs after sample approval and payment" },
@@ -1324,7 +1324,7 @@ export const collections: Collection[] = [
     factBlock: {
       updated: "November 2026",
       paragraph:
-        "ELAPACK custom cosmetic pouches — key facts, current as of November 2026. Minimum order quantity is 200 pieces per product or component for drawstring, flap and envelope pouches and clear PVC zip bags, and 500 pieces per design for fabric zipper makeup bags, custom sizes included. Production takes 15–20 days for 200–20,000 pieces and 30–35 days for 20,000–50,000 pieces after sample approval and payment; shipping time is quoted separately. A free stock sample carries USD 25 shipping and typically arrives in 4–7 days; a custom sample costs USD 30 plus USD 25 shipping, is built in 3–5 days from confirmed artwork. Finished orders ship by air or by sea from Shanghai or Shenzhen; payment by T/T or PayPal.",
+        "ELAPACK custom cosmetic pouches — key facts, current as of November 2026. Minimum order quantity is 200 pieces per product or component for drawstring, flap and envelope pouches and clear PVC zip bags, and 500 pieces per design for fabric and PU leather-look zipper makeup bags, custom sizes included. Production takes 15–20 days for 200–20,000 pieces and 30–35 days for 20,000–50,000 pieces after sample approval and payment; shipping time is quoted separately. A free stock sample carries USD 25 shipping and typically arrives in 4–7 days; a custom sample costs USD 30 plus USD 25 shipping, is built in 3–5 days from confirmed artwork. Finished orders ship by air or by sea from Shanghai or Shenzhen; payment by T/T or PayPal.",
     },
     table: {
       heading: "Choose a cosmetic pouch style",
@@ -1352,7 +1352,7 @@ export const collections: Collection[] = [
       note: "These are starting points for a quotation, not production sizes — the final size is set on a sample loaded with your actual products. Send the contents list and dimensions with your enquiry and we will recommend a size in the quotation.",
     },
     faq: [
-      { q: "Are cosmetic pouches made to order?", a: "Yes — every pouch is made to your specification: style, material, dimensions and branding. There are no stock styles; the minimum order is 200 pieces per product or component, and 500 pieces per design for fabric zipper makeup bags." },
+      { q: "Are cosmetic pouches made to order?", a: "Yes — every pouch is made to your specification: style, material, dimensions and branding. There are no stock styles; the minimum order is 200 pieces per product or component, and 500 pieces per design for fabric and PU leather-look zipper makeup bags." },
       { q: "Fabric or clear PVC — which suits my product?", a: "Fabric pouches in cotton, canvas, satin or velvet carry everyday and gift programs; clear PVC zip bags show cosmetics, skincare and travel sizes without opening the bag. Confirm the style, material and dimensions for your project in the quotation." },
       { q: "How will my logo be applied?", a: "The logo method depends on the chosen material and quantity — ask which method suits your combination and approve it on a sample before production." },
       { q: "What size makeup bag do I need?", a: "Lay the kit out as it will be packed, measure the grouped footprint and the tallest item, then add about 2–3 cm of clearance across the footprint and above the tallest piece. Bottle-led kits need a gusseted base; flat kits can use a flat pouch. The size table above walks through it by kit type, and the final size is confirmed on a sample loaded with your products." },
