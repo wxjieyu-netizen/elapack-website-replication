@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Six steps to order custom makeup bags: brief, quotation within 1 business day, sample in 3–5 days, approve and pay, production in 15–20 days, ship by sea or air">
+  <rect width="1200" height="675" fill="#faf9f7"/>
+  <g font-family="Helvetica,Arial,sans-serif">
+    <text x="60" y="64" font-family="Georgia,serif" font-size="26" font-weight="600" fill="#18120c">Ordering custom makeup bags: six steps</text>
+    <text x="60" y="90" font-size="14" fill="#6b6258">ELAPACK terms, December 2026 · zipper makeup bags from 500 pieces per design</text>
+    <line x1="160" y1="250" x2="1040" y2="250" stroke="#8a7d6d" stroke-width="2" stroke-dasharray="6 6"/>
+    <g fill="#ffffff" stroke="#b08d46" stroke-width="2.5">
+      <circle cx="160" cy="250" r="46"/><circle cx="336" cy="250" r="46"/><circle cx="512" cy="250" r="46"/>
+      <circle cx="688" cy="250" r="46"/><circle cx="864" cy="250" r="46"/><circle cx="1040" cy="250" r="46"/>
+    </g>
+    <g font-family="Georgia,serif" font-size="30" font-weight="600" fill="#b08d46" text-anchor="middle">
+      <text x="160" y="261">1</text><text x="336" y="261">2</text><text x="512" y="261">3</text>
+      <text x="688" y="261">4</text><text x="864" y="261">5</text><text x="1040" y="261">6</text>
+    </g>
+    <g font-size="17" font-weight="700" fill="#18120c" text-anchor="middle">
+      <text x="160" y="335">Brief</text><text x="336" y="335">Quotation</text><text x="512" y="335">Sample</text>
+      <text x="688" y="335">Approve &amp; pay</text><text x="864" y="335">Production</text><text x="1040" y="335">Shipping</text>
+    </g>
+    <g font-size="14" fill="#6b6258" text-anchor="middle">
+      <text x="160" y="362">contents, size,</text><text x="160" y="381">fabric, logo,</text><text x="160" y="400">quantity</text>
+      <text x="336" y="362">in writing within</text><text x="336" y="381">1 business day</text>
+      <text x="512" y="362">made in 3–5 days</text><text x="512" y="381">USD 30 + USD 25</text><text x="512" y="400">shipping</text>
+      <text x="688" y="362">check the sample,</text><text x="688" y="381">confirm the order,</text><text x="688" y="400">pay deposit or full</text>
+      <text x="864" y="362">15–20 days after</text><text x="864" y="381">approval and</text><text x="864" y="400">payment</text>
+      <text x="1040" y="362">sea or air from</text><text x="1040" y="381">Shanghai or Shenzhen;</text><text x="1040" y="400">DDP on request</text>
+    </g>
+    <rect x="60" y="470" width="1080" height="140" rx="10" fill="#ffffff" stroke="#e4ddd3" stroke-width="1.5"/>
+    <text x="90" y="510" font-size="16" font-weight="700" fill="#18120c">Factory time, enquiry to goods ready: about 19–26 days</text>
+    <text x="90" y="540" font-size="14" fill="#6b6258">1 day quotation + 3–5 days sample + 15–20 days production. Add sample transit, your approval time and shipping.</text>
+    <text x="90" y="568" font-size="14" fill="#6b6258">The sample fee is deductible against the confirmed first order; free stock samples ship for USD 25 and arrive in 4–7 days.</text>
+    <text x="90" y="596" font-size="14" fill="#6b6258">Production for 20,000–50,000 pieces runs 30–35 days.</text>
+  </g>
+</svg>
