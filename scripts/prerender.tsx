@@ -190,7 +190,7 @@ const STATIC_DESCRIPTIONS: Record<string, string> = {
   "/products/acrylic-earring-display":
     "Acrylic earring display stands for retail projects — layout, capacity and material discussed for your assortment. MOQ per project. Request a quote.",
   "/products/custom-zipper-makeup-bags":
-    "Custom makeup bags and zipper cosmetic bags with your logo — canvas, cotton, PU leather-look, nylon, velvet, satin or corduroy; flat, boxed or handled; lined or water-resistant. From 500 pcs.",
+    "Custom makeup bags and zipper cosmetic bags with your logo — canvas, cotton, PU, nylon, velvet, satin or corduroy; mini, standard 17 × 9 × 5 cm or full-kit sizes; lined or water-resistant. From 500 pcs.",
   "/products/custom-gift-card-carriers":
     "Custom gift card carriers with your logo — printed paper sleeves, envelopes and leather card holders, sized to your card. MOQ 200 pcs, samples in 3–5 days.",
   "/products/leather-envelope-pouch":
