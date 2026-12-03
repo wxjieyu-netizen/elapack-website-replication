@@ -422,7 +422,7 @@ for (const route of ROUTES) {
         description: STATIC_DESCRIPTIONS[route],
         contentUrl: `${SITE}/videos/factory-tour.mp4`,
         thumbnailUrl: `${SITE}/factory-video-poster.webp`,
-        uploadDate: "2026-11-06",
+        uploadDate: "2026-11-06T00:00:00+08:00",
         duration: "PT49.6S",
       });
     }
