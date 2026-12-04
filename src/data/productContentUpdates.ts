@@ -457,6 +457,11 @@ export const productContentUpdates: Record<string, any> = {
         "比较另一种闭合方式；不是本款变体"
       ],
       [
+        "/products/custom-pr-boxes/",
+        "Custom PR boxes for launches and gifting",
+        "磁吸硬盒是 PR 盒的主力结构之一；PR 页承接寄样与发布整套场景"
+      ],
+      [
         "/products/",
         "Explore packaging products",
         "保留产品目录入口"

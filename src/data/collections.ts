@@ -1428,6 +1428,7 @@ export const collections: Collection[] = [
     ],
     productSlugs: [
       "magnetic-closure-gift-box",
+      "custom-pr-boxes",
       "custom-velvet-pouches",
       "custom-cotton-pouches",
       "custom-muslin-drawstring-pouch",

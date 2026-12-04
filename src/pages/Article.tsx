@@ -269,6 +269,16 @@ const RELATED: Record<string, string[]> = {
     "magnetic-closure-gift-box",
     "custom-velvet-pouches",
     "custom-cotton-pouches",
+    "custom-pr-boxes",
+  ],
+  "what-is-a-pr-box": [
+    "custom-pr-boxes",
+    "magnetic-closure-gift-box",
+    "custom-mailer-boxes",
+  ],
+  "custom-thank-you-cards-guide": [
+    "custom-pr-boxes",
+    "magnetic-closure-gift-box",
   ],
   "subscription-box-packaging-buyers-guide": [
     "magnetic-closure-gift-box",

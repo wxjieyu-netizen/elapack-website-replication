@@ -2772,6 +2772,82 @@ export const products: Product[] = [
       ],
     },
     {
+      slug: "custom-pr-boxes",
+      name: "Custom PR Boxes",
+      keyFacts: [
+        ...KEY_FACTS_LINES,
+        "Box, fitted insert, launch cards and finishing from one maker — the full PR kit is quoted item by item: box, insert, printed pieces, finishes and tooling",
+      ],
+      category: "Boxes",
+      shortDesc:
+        "Custom PR boxes with your logo — rigid presentation boxes or printed mailers with fitted inserts and launch cards, from 200 pieces per design.",
+      intro:
+        "Custom PR boxes for product launches, influencer gifting and press kits: a rigid presentation box or a printed mailer, a fitted insert cut to your products, and launch cards that carry the campaign message — made as one set by one maker, from 200 pieces per design, with a written quotation within one business day.",
+      description:
+        "A PR box is the first time a creator, an editor or a retail buyer holds your product, and it is often opened on camera. It has to arrive exactly as you packed it, open in the order you planned, and make each product easy to find, photograph and keep. ELAPACK makes the complete kit to order — the box, the fitted insert and the printed cards — so the colours, the logo and the fit are settled in one sample, not across three suppliers.\\n\\nStart with how the kit will travel. Rigid presentation boxes — magnetic closure, lid-and-base or drawer formats wrapped in printed or specialty paper — are the gift-like route: a substantial box that opens slowly and keeps its shape on a shelf. Choose them for VIP launches, press events and higher-value sets. A rigid box is presentation-first, so when kits are couriered to individual recipients, plan a protective outer carton around it. Printed mailer boxes are the send-out route: corrugated board printed outside and in, with a fitted insert, supplied flat and assembled at packing. A mailer travels on its own and opens straight onto your message and products, which makes it the practical choice for influencer send-outs at volume.\\n\\nInside either route, the insert is cut to your actual products. Inserts are made in EVA, sponge, pearl cotton or paper card; the surface can be flocked, and the foam itself carries no logo — branding sits on the box and the cards. Launch cards and thank-you cards are printed on 350gsm uncoated cotton stock and can be foil-stamped to match the box. Tissue paper and custom ribbon complete the set, colour- and logo-matched to the box. Each component is made to its own 200-piece minimum, so a kit of 200 boxes, 200 inserts and 200 cards is a standard order, and a later campaign can reuse the box structure with new cards.\\n\\nThe same kit logic adapts to what is being launched. Jewellery PR sets need small, exact compartments that keep pieces separated and upright. Beauty and fragrance launches are built around bottle fit — height, weight and shoulder shape set the insert cut, and the fit is checked with your bottle in the approved sample. Eyewear kits lay frames flat beside a case and a card. In each case the structure, insert material and branding method are itemised in the quotation and confirmed on the physical sample before production.\\n\\nFinishes follow the box: full-colour printing, foil stamping, embossing or debossing, spot UV and specialty papers. Artwork files are accepted in AI, PDF or PNG. Colour is accepted at ΔE ≤ 2.0 against the approved sample, grey scale grade 4. A free electronic dieline preview is drawn to your dimensions within one business day, in PDF, editable AI or PSD.\\n\\nELAPACK makes the packaging itself. Packing your products into the finished boxes and mailing them to individual recipients stays with your team or your fulfilment partner — the quotation covers the box, insert, printed pieces, finishes, tooling and shipping of the packaging to you. To start a brief, send the product dimensions and weight, the item count per kit, your preferred route (rigid or mailer), the artwork, the quantity and the destination.",
+      image: "/images/placeholder/product-coming-soon.svg",
+      materials: "Rigid board with printed or specialty paper wrap (presentation boxes); corrugated board (mailer boxes); inserts in EVA, sponge, pearl cotton or paper card",
+      moq: "200 pcs per design",
+      leadTime: "Typically 15–20 days after sample approval and payment receipt; shipping time separate",
+      industries: ["Beauty", "Fragrance", "Jewelry", "Fashion", "Gift"],
+      features: [
+        {
+          title: "Two Routes, One Kit",
+          desc: "Rigid presentation boxes for VIP launches and press events, or printed mailer boxes that travel on their own — the insert, cards and finishing are planned with the box from the start.",
+        },
+        {
+          title: "Fitted Inserts, Cut to Your Products",
+          desc: "EVA, sponge, pearl cotton or paper card inserts cut to your product dimensions, with a flocked surface available; fit is checked on the physical sample.",
+        },
+        {
+          title: "Cards That Carry the Launch",
+          desc: "Launch and thank-you cards on 350gsm uncoated cotton stock, printed and foil-stamped to match the box, so the campaign message arrives inside the kit.",
+        },
+        {
+          title: "The Full Set from One Maker",
+          desc: "Box, insert, cards, tissue paper and ribbon colour- and logo-matched in one order and one sample round — no split suppliers, no mismatched colours.",
+        },
+      ],
+      specs: [
+        { label: "Box styles", value: "Rigid magnetic, lid-and-base or drawer boxes; printed corrugated mailer boxes" },
+        { label: "Inserts", value: "EVA, sponge, pearl cotton or paper card, cut to your products; flocked surface available; the foam itself carries no logo" },
+        { label: "Cards", value: "Launch and thank-you cards on 350gsm uncoated cotton stock" },
+        { label: "Logo & finish", value: "Full-colour print, foil stamping, embossing / debossing, spot UV, specialty papers" },
+        { label: "Sizes", value: "Made to your product set — send product dimensions, weight and item count; structure confirmed in the quotation and approved sample" },
+        { label: "MOQ", value: "200 pcs per design (each set component at its own 200-piece minimum)" },
+        { label: "Sample & Production", value: "Custom sample USD 30 + USD 25 shipping, 3–5 days (fee deductible against the confirmed first order); production 15–20 days for 200–20,000 pcs and 30–35 days for 20,000–50,000 pcs after sample approval and payment" },
+      ],
+      faqs: [
+        {
+          q: "What is the minimum order for custom PR boxes?",
+          a: "200 pieces per design. Every campaign can carry its own design; if the kit combines a box, an insert and cards, each component has its own 200-piece minimum.",
+        },
+        {
+          q: "Can the box, the insert and the cards come from one order?",
+          a: "Yes. The box, fitted insert, launch cards, tissue paper and ribbon are made together and quoted item by item, and the full kit is checked in one sample before production.",
+        },
+        {
+          q: "Should I choose a rigid box or a mailer box for influencer send-outs?",
+          a: "A printed mailer box travels on its own and is supplied flat, which suits send-outs at volume. A rigid box gives the slower, gift-like opening for VIP launches and press events; for individual courier sends it needs a protective outer carton.",
+        },
+        {
+          q: "Do you pack our products into the boxes and mail them to our influencer list?",
+          a: "No. ELAPACK manufactures the packaging — box, insert and printed pieces. Kitting your products and mailing to individual recipients stays with your team or your fulfilment partner.",
+        },
+        {
+          q: "How long do samples and production take?",
+          a: "A custom sample costs USD 30 plus USD 25 shipping and is made in 3–5 days. Production takes 15–20 days for 200–20,000 pieces after sample approval and payment; shipping is by air or sea from Shanghai or Shenzhen, with DDP quoted on request.",
+        },
+      ],
+      customizationOptions: [
+        "Rigid magnetic, lid-and-base or drawer box, or a printed mailer box",
+        "Fitted insert in EVA, sponge, pearl cotton or paper card, flocked on request",
+        "Launch cards and thank-you cards on 350gsm uncoated cotton stock",
+        "Full-colour or Pantone print; foil stamping, embossing and spot UV",
+        "Tissue paper and custom ribbon matched to the box",
+      ],
+    },
+    {
       slug: "custom-dust-bags",
       name: "Custom Dust Bags",
       category: "Pouches & Bags",
@@ -3257,6 +3333,12 @@ export const productGuides: Record<string, string[]> = {
       "ppwr-packaging-regulation-guide",
       "ppwr-recyclability-grades-guide",
       "ppwr-empty-space-rules-guide",
+  ],
+  "custom-pr-boxes": [
+    "what-is-a-pr-box",
+    "custom-thank-you-cards-guide",
+    "subscription-box-packaging-buyers-guide",
+    "die-cutting-and-dielines-guide",
   ],
   "custom-perfume-boxes": [
     "custom-perfume-packaging-guide",
