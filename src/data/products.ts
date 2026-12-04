@@ -3381,6 +3381,9 @@ export function getProductBySlug(slug: string): Product | undefined {
 
 /** Related /news sourcing guides linked on each product detail page — curated, never forced. */
 export const productGuides: Record<string, string[]> = {
+  "custom-zipper-makeup-bags": [
+    "how-to-order-custom-makeup-bags",
+  ],
   "black-leather-jewelry-box": [
     "how-to-choose-custom-jewelry-boxes",
     "jewelry-box-inserts-guide",
@@ -3411,6 +3414,7 @@ export const productGuides: Record<string, string[]> = {
       "ppwr-recyclability-grades-guide",
       "aql-sampling-defect-classification-packaging-orders",
     "packaging-quote-beyond-unit-price",
+    "ring-box-materials-guide",
   ],
   "luxury-gift-box-ribbon": [
     "custom-printed-ribbon-guide",
@@ -3419,6 +3423,7 @@ export const productGuides: Record<string, string[]> = {
     "christmas-packaging-ordering-timeline",
       "ppwr-packaging-regulation-guide",
       "ppwr-recyclability-grades-guide",
+    "gift-box-ideas-for-brands",
   ],
   "magnetic-closure-gift-box": [
     "magnetic-gift-boxes-wholesale-guide",
@@ -3475,6 +3480,7 @@ export const productGuides: Record<string, string[]> = {
       "ppwr-packaging-regulation-guide",
       "ppwr-recyclability-grades-guide",
       "ppwr-empty-space-rules-guide",
+    "custom-press-on-nail-boxes-guide",
   ],
   "custom-hair-extension-boxes": [
     "custom-hair-extension-boxes-guide",
@@ -3568,6 +3574,7 @@ export const productGuides: Record<string, string[]> = {
     "custom-clothing-apparel-packaging-guide",
     "custom-logo-pouches-guide",
       "candle-packaging-guide",
+    "paper-shopping-bag-handle-specification",
   ],
   "stackable-jewelry-tray": [
     "jewelry-display-trays-guide",

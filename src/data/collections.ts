@@ -333,6 +333,7 @@ export const collections: Collection[] = [
       "custom-velvet-pouches",
       "custom-microfiber-pouches",
       "leather-envelope-pouch",
+      "custom-microfiber-cleaning-cloth-eyewear",
     ],
     faq: [
       { q: "Should I order a box, a pouch, or both?", a: "They do different jobs: a rigid or magnetic box presents the frames and holds a fitted insert, while a velvet, cotton or microfiber pouch travels with the eyewear after the sale. Box and pouch are specified and quoted as separate components, each from 200 pieces." },
@@ -348,6 +349,7 @@ export const collections: Collection[] = [
       "custom-rigid-boxes-guide",
       "packaging-inserts-guide",
       "custom-logo-pouches-guide",
+      "how-to-choose-custom-glasses-boxes",
     ],
   },
   {
@@ -458,6 +460,7 @@ export const collections: Collection[] = [
       "custom-logo-pouches-guide",
       "packaging-colour-tolerance-explained",
       "custom-packaging-moq-sample-lead-times-2026",
+      "drawstring-vs-zipper-jewelry-pouches",
     ],
     relatedPages: [
       { path: "/custom-logo-printing/", label: "Logo printing: foil, silkscreen, embroidery and woven labels" },
@@ -632,6 +635,7 @@ export const collections: Collection[] = [
       "acrylic-earring-display",
       "stackable-jewelry-tray",
       "velvet-jewelry-display-set",
+      "custom-microfiber-cleaning-cloth-jewelry",
     ],
     faq: [
       { q: "Can I order the box and pouch from one supplier as one program?", a: "Yes. ELAPACK makes the boxes, pouches and display in-house, designed together — same colour, same branding, one order. Each component is quoted at its own quantity, from 200 pieces per product or component." },
@@ -749,6 +753,7 @@ export const collections: Collection[] = [
       "mothers-day-packaging-timeline",
       "valentines-day-packaging-timeline",
       "custom-packaging-samples-guide",
+      "gift-box-ideas-for-brands",
     ],
   },
   {
@@ -1032,6 +1037,8 @@ export const collections: Collection[] = [
       "how-to-customize-eyelash-boxes",
       "press-on-nail-packaging-guide",
       "beauty-subscription-box-contents",
+      "custom-soap-packaging-guide",
+      "custom-press-on-nail-boxes-guide",
     ],
   },
   {
@@ -1261,6 +1268,7 @@ export const collections: Collection[] = [
       "custom-printed-ribbon-guide",
       "magnetic-closure-vs-ribbon-tie-gift-boxes",
       "packaging-colour-tolerance-explained",
+      "custom-belly-band-packaging-guide",
     ],
   },
   {
@@ -1367,6 +1375,8 @@ export const collections: Collection[] = [
       "custom-cosmetic-bags-guide",
       "custom-cosmetic-packaging-guide",
       "custom-perfume-packaging-guide",
+      "custom-leather-cosmetic-bags-guide",
+      "how-to-order-custom-makeup-bags",
     ],
   },
   {
@@ -1457,6 +1467,7 @@ export const collections: Collection[] = [
       "beauty-subscription-box-contents",
       "valentines-day-packaging-timeline",
       "custom-packaging-moq-sample-lead-times-2026",
+      "subscription-box-design",
     ],
   },
   {
@@ -1777,6 +1788,7 @@ export const collections: Collection[] = [
       "surface-finishes-compared-guide",
       "pms-colors-for-custom-packaging",
       "how-to-choose-custom-drawstring-bags",
+      "offset-vs-flexo-vs-digital-printing-packaging",
     ],
     relatedPages: [
       { path: "/custom-jewelry-boxes/", label: "Custom jewelry boxes with logo" },
