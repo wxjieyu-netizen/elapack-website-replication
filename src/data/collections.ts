@@ -361,7 +361,7 @@ export const collections: Collection[] = [
     metaDescription:
       "Custom jewelry pouches and bags with your logo, in bulk from 200 pieces — velvet, suede, cotton, satin and microfiber, drawstring, flap or zip, in your size and Pantone colour. DDP to the US on request.",
     intro:
-      "Fabric jewelry pouches and jewelry bags for brands that want the packaging to feel like part of the piece. Choose the fabric, the closure and the branding; we make each pouch to your spec — from standard 7×9 cm jewelry sizes up to large gift bags. MOQ from 200 pieces, including custom sizes.",
+      "Custom jewelry pouches and custom jewelry bags for brands that want the packaging to feel like part of the piece. Choose the fabric, the closure and the branding; we make each pouch to your spec — from standard 7×9 cm jewelry sizes up to large gift bags. MOQ from 200 pieces, including custom sizes.",
     sections: [
       {
         heading: "Fabrics",
@@ -391,7 +391,7 @@ export const collections: Collection[] = [
       {
         heading: "Branding",
         items: [
-          { title: "Screen printing", desc: "Single to multi-colour prints with water-based inks." },
+          { title: "Screen printing", desc: "Custom printed jewelry pouches in single to multi-colour prints with water-based inks." },
           { title: "Foil & deboss", desc: "Hot-stamped logos that read premium without noise." },
           { title: "Woven label & embroidery", desc: "Stitched marks inside or outside the pouch." },
           { title: "Pantone matching", desc: "Fabric and cord dyed to your brand colour." },
