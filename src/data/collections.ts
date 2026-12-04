@@ -1209,7 +1209,7 @@ export const collections: Collection[] = [
         heading: "Ribbons",
         items: [
           { title: "Satin ribbon closures", desc: "Double-face satin ribbon ties for rigid and gift boxes — part of the unboxing ritual." },
-          { title: "Custom printed ribbon", desc: "Logo printing on ribbon programs — quoted to your width, artwork and run length." },
+          { title: "Custom printed ribbon", desc: "Custom logo ribbon printing — quoted to your width, artwork and run length." },
           { title: "Colour matching", desc: "Ribbon colours aligned to your box wrap and Pantone reference." },
         ],
       },
