@@ -3263,6 +3263,7 @@ export const productGuides: Record<string, string[]> = {
     "custom-rigid-boxes-guide",
     "packaging-inserts-guide",
       "ppwr-packaging-regulation-guide",
+    "die-cutting-and-dielines-guide",
       "ppwr-recyclability-grades-guide",
       "wholesale-perfume-boxes-guide",
   ],
