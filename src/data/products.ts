@@ -3348,6 +3348,7 @@ export const productGuides: Record<string, string[]> = {
   "custom-rigid-drawer-box": [
     "drawer-box-packaging-guide",
     "packaging-inserts-guide",
+    "die-cutting-and-dielines-guide",
   ],
   "custom-wine-bags": [
     "christmas-packaging-ordering-timeline",

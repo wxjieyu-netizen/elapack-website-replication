@@ -469,6 +469,11 @@ export const productContentUpdates: Record<string, any> = {
         "summary": "Compare structural choices and the size, board and closure information needed for an enquiry."
       },
       {
+        "url": "https://elapack.com/news/die-cutting-and-dielines-guide/",
+        "title": "Download the magnetic rigid box dieline",
+        "summary": "Need a flat layout template for this box? Download the reference PDF and editable AI files for the magnetic rigid box."
+      },
+      {
         "url": "https://elapack.com/news/magnetic-closure-vs-ribbon-tie-gift-boxes/",
         "title": "Compare magnetic and ribbon closures",
         "summary": "Review the actual construction, packing sequence and like-for-like quotation scope."
