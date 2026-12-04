@@ -150,7 +150,7 @@ const STATIC_DESCRIPTIONS: Record<string, string> = {
   "/products/custom-ring-boxes":
     "Custom ring boxes and engagement ring boxes with your logo — slim proposal, octagon velvet, drawer or classic hinged, single or double slot. Common sizes 5 × 5 × 3.5 cm and 6 × 6 × 4 cm. MOQ 200; samples in 3–5 days.",
   "/products/custom-velvet-pouches":
-    "Custom velvet and microsuede pouches (velvet 200–300 gsm), sized to your product or from 8 × 10, 10 × 12 and 12 × 15 cm, with silkscreen, hot stamp or woven label logos. MOQ 200; samples in 3–5 days.",
+    "Custom velvet pouches with your logo in drawstring, envelope, flap or zip styles — standard sizes 8 × 10, 10 × 12 and 12 × 15 cm or made to your product, in Pantone-matched velvet or microsuede with silkscreen, hot stamp or woven-label logos. MOQ 200; custom samples in 3–5 days.",
   "/products/black-leather-jewelry-box":
     "Custom black jewelry boxes in leather-look, textured or paper wrap, with velvet, satin or EVA inserts and a foil or debossed logo. MOQ 200 pcs; samples in 3–5 days.",
   "/products/custom-perfume-boxes":
