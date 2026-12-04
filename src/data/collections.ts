@@ -720,6 +720,7 @@ export const collections: Collection[] = [
       { label: "Payment", value: "T/T · PayPal" },
     ],
     productSlugs: [
+      "custom-rigid-boxes",
       "magnetic-closure-gift-box",
       "luxury-gift-box-ribbon",
       "custom-white-jewelry-box",

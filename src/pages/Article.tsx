@@ -106,6 +106,7 @@ const RELATED: Record<string, string[]> = {
     "custom-ring-boxes",
   ],
   "custom-rigid-boxes-guide": [
+    "custom-rigid-boxes",
     "magnetic-closure-gift-box",
     "custom-ring-boxes",
   ],

@@ -462,6 +462,11 @@ export const productContentUpdates: Record<string, any> = {
         "磁吸硬盒是 PR 盒的主力结构之一；PR 页承接寄样与发布整套场景"
       ],
       [
+        "/products/custom-rigid-boxes/",
+        "Custom rigid boxes — lid-and-base, magnetic, drawer and book-style",
+        "rigid 结构总伞页；磁吸是其四结构之一"
+      ],
+      [
         "/products/",
         "Explore packaging products",
         "保留产品目录入口"

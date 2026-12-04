@@ -90,6 +90,7 @@ const STATIC_TITLES: Record<string, string> = {
   "/products/custom-white-jewelry-box": "Custom White Jewelry Boxes with Logo — Wholesale from 200 pcs | ELAPACK",
   "/products/custom-perfume-boxes": "Custom Perfume Boxes with Logo — Rigid Bottle Boxes with Inserts | ELAPACK",
   "/products/custom-pr-boxes": "Custom PR Boxes with Logo — Rigid & Mailer PR Packaging for Launches, from 200 Pcs | ELAPACK",
+  "/products/custom-rigid-boxes": "Custom Rigid Boxes with Logo — Two-Piece, Magnetic & Drawer Styles, from 200 Pcs | ELAPACK",
   "/products/custom-perfume-sample-card-boxes": "Custom Perfume Sample Cards with Logo | ELAPACK",
   "/products/custom-gift-card-carriers": "Custom Gift Card Carriers & Sleeves with Logo — Paper & Leather | ELAPACK",
   "/products/custom-zipper-makeup-bags": "Custom Makeup Bags with Logo — Zipper Cosmetic Bags, Canvas, PU & Velvet | ELAPACK",
@@ -156,6 +157,8 @@ const STATIC_DESCRIPTIONS: Record<string, string> = {
     "Custom perfume boxes with your logo — book-style magnetic, drawer and lift-off rigid boxes with EVA inserts cut to your bottle. MOQ 200 pcs; samples in 3–5 days; matching sample cards and bags.",
   "/products/custom-pr-boxes":
     "Custom PR boxes for launches and influencer gifting: rigid presentation boxes or printed mailers with fitted inserts and launch cards, from 200 pieces per design.",
+  "/products/custom-rigid-boxes":
+    "Custom rigid boxes with your logo — lid-and-base, magnetic, drawer and book-style structures in wrapped greyboard with fitted inserts, from 200 pieces per design.",
   "/products/custom-white-jewelry-box":
     "Custom white jewelry boxes with your logo — lift-off, magnetic, drawer or ribbon-tie, in white, off-white or ivory with velvet or EVA inserts. Wholesale from 200 pcs; samples in 3–5 days.",
   "/products/custom-press-on-nail-boxes":

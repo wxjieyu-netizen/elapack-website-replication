@@ -2334,6 +2334,98 @@ export const products: Product[] = [
     ],
   },
     {
+      slug: "custom-rigid-boxes",
+      name: "Custom Rigid Boxes",
+      keyFacts: [
+        ...KEY_FACTS_LINES,
+        "Four rigid structures from one maker — lid-and-base, magnetic, drawer and book-style — with fitted inserts and finishes confirmed on one sample",
+      ],
+      category: "Boxes",
+      shortDesc:
+        "Custom rigid boxes with your logo — lid-and-base, magnetic, drawer and book-style structures in wrapped greyboard with fitted inserts, from 200 pieces per design.",
+      intro:
+        "Custom rigid boxes for jewellery, beauty, fragrance and gift brands: four structures — lid-and-base, magnetic, drawer and book-style — built in wrapped greyboard to your product dimensions, with fitted inserts and your logo finish, from 200 pieces per design, with a written quotation within one business day.",
+      description:
+        `A rigid box is built, not folded. Greyboard is cut and formed into a fixed shell, then wrapped in printed paper, specialty stock or fabric — so the box holds its shape, carries weight and stays presentable long after it is opened. Unlike a folding carton, it does not collapse flat; it is the structure customers keep. ELAPACK makes rigid boxes to order in four structures, and the choice between them is the first decision in a brief: how the box should open, what it holds, and how it will be handled after delivery.
+
+The lid-and-base box — also called a two-piece or lift-off lid box — is the classic rigid format: a separate lid slides over the base and holds by friction, with no magnet or hinge. A full-depth lid covers the base completely, giving one clean block of colour; a shorter lid leaves a band of the base visible, which can carry a contrasting colour or the logo. Choose this structure for gift sets, apparel and presentation boxes where the lid coming fully off is part of the reveal. The lid fit — secure in transit, releasing without force — is set in the quotation and checked on the physical sample.
+
+Magnetic closure boxes keep the lid attached: hidden magnets close the wrapped flap with a soft click, and every outside surface stays clean for branding. They suit products that are opened repeatedly and boxes that will live on a shelf or counter. Drawer boxes slide a tray out of a printed sleeve, a layered opening that works well for jewellery, accessories and sets revealed in stages. Book-style boxes hinge along a spine like a hardcover and present the contents as a spread — the format for launch kits, catalogues and curated sets. Each structure is made to your dimensions; the magnetic and drawer formats have their own product pages with their detailed specifications.
+
+Inside any of the four structures, a fitted insert holds the products in a fixed layout. Inserts are made in EVA, sponge, pearl cotton or paper card, cut to your products; the surface can be flocked, and the foam itself carries no logo — branding sits on the wrap and the cards. Matching launch or thank-you cards, tissue paper and custom ribbon complete the set, colour- and logo-matched to the box, each component at its own 200-piece minimum.
+
+The wrap decides how the box reads before it is opened: printed paper for full artwork, specialty and textured papers for a tactile surface, a leather-look wrap, or a velvet cover for jewellery presentation. Finishes follow the wrap — foil stamping, embossing or debossing, spot UV and lamination. Artwork files are accepted in AI, PDF or PNG. Colour is accepted at ΔE ≤ 2.0 against the approved sample, grey scale grade 4. A free electronic dieline preview is drawn to your dimensions within one business day, in PDF, editable AI or PSD.
+
+Board thickness is matched to the box size and the load it carries, and is confirmed in the quotation rather than read from a generic table — a small jewellery box and a large gift set do not take the same board. Rigid boxes ship assembled, not flat, so freight is planned around finished cartons. To start a brief, send the product dimensions and weight, the structure you prefer, the insert and finish you have in mind, your artwork, the quantity and the destination; the proposed structure, board and insert are itemised in the quotation and confirmed on the sample before production.`,
+      image: "/images/placeholder/product-coming-soon.svg",
+      materials:
+        "Rigid greyboard with printed paper, specialty paper, leather-look or fabric wrap; inserts in EVA, sponge, pearl cotton or paper card",
+      moq: "200 pcs per design",
+      leadTime: "Typically 15–20 days after sample approval and payment receipt; shipping time separate",
+      industries: ["Jewelry", "Beauty", "Fragrance", "Fashion", "Gift"],
+      features: [
+        {
+          title: "Lid-and-Base (Two-Piece)",
+          desc: "A separate lid lifts off a solid base and holds by friction. Full-depth lids give one clean block; shallow lids show a band of the base in a second colour.",
+        },
+        {
+          title: "Magnetic Closure",
+          desc: "Hidden magnets close the wrapped flap with a soft click, keeping every surface clean for branding — for boxes that are opened often and kept.",
+        },
+        {
+          title: "Drawer",
+          desc: "A tray slides out of a printed sleeve for a layered reveal, suited to jewellery, accessories and staged sets.",
+        },
+        {
+          title: "Book-Style",
+          desc: "Hinged along a spine like a hardcover book, presenting contents as a spread — for launch kits, catalogues and curated sets.",
+        },
+      ],
+      specs: [
+        { label: "Structures", value: "Lid-and-base (two-piece), magnetic closure, drawer and book-style rigid boxes" },
+        { label: "Board", value: "Rigid greyboard, wrapped; board thickness matched to box size and load, confirmed in the quotation" },
+        { label: "Wrap", value: "Printed paper, specialty and textured papers, leather-look wrap, velvet cover" },
+        { label: "Inserts", value: "EVA, sponge, pearl cotton or paper card, cut to your products; flocked surface available; the foam itself carries no logo" },
+        { label: "Logo & finish", value: "Full-colour print, foil stamping, embossing / debossing, spot UV, lamination" },
+        { label: "Sizes", value: "Made to your product — send product dimensions and weight; structure and fit confirmed in the quotation and approved sample" },
+        { label: "MOQ", value: "200 pcs per design (each set component at its own 200-piece minimum)" },
+        {
+          label: "Sample & Production",
+          value:
+            "Custom sample USD 30 + USD 25 shipping, 3–5 days (fee deductible against the confirmed first order); production 15–20 days for 200–20,000 pcs and 30–35 days for 20,000–50,000 pcs after sample approval and payment",
+        },
+      ],
+      faqs: [
+        {
+          q: "What is a rigid box, and how is it different from a folding carton?",
+          a: "A rigid box is a fixed shell of greyboard, wrapped in paper or fabric, that keeps its shape permanently. A folding carton is thinner paperboard that ships and stores flat and is folded at packing. Rigid boxes are chosen for presentation and keeping; folding cartons for flat shipping and high-volume retail runs.",
+        },
+        {
+          q: "Should I choose a full-depth lid or a shallow lid on a two-piece box?",
+          a: "A full-depth lid covers the whole base, giving a single clean block of colour. A shallow lid leaves part of the base visible, which can carry a contrasting colour or branding, and is slightly easier to lift. Both are made to your size; the lid fit is checked on the sample.",
+        },
+        {
+          q: "What is the minimum order for custom rigid boxes?",
+          a: "200 pieces per design. If the box is ordered with an insert, cards or ribbon as a set, each component has its own 200-piece minimum.",
+        },
+        {
+          q: "Can a rigid box include a fitted insert and matching cards?",
+          a: "Yes. Inserts in EVA, sponge, pearl cotton or paper card are cut to your products, and launch or thank-you cards, tissue paper and ribbon are made in the same order, colour- and logo-matched to the box.",
+        },
+        {
+          q: "How long do samples and production take?",
+          a: "A custom sample costs USD 30 plus USD 25 shipping and is made in 3–5 days. Production takes 15–20 days for 200–20,000 pieces after sample approval and payment; shipping is by air or sea from Shanghai or Shenzhen, with DDP quoted on request.",
+        },
+      ],
+      customizationOptions: [
+        "Lid-and-base, magnetic, drawer or book-style structure",
+        "Printed, specialty, textured, leather-look or velvet wrap",
+        "Fitted insert in EVA, sponge, pearl cotton or paper card",
+        "Foil stamping, embossing / debossing, spot UV and lamination",
+        "Matching cards, tissue paper and ribbon for the set",
+      ],
+    },
+    {
       slug: "custom-tissue-paper",
       name: "Custom Tissue Paper",
       category: "Packaging Paper",
@@ -3339,6 +3431,12 @@ export const productGuides: Record<string, string[]> = {
     "custom-thank-you-cards-guide",
     "subscription-box-packaging-buyers-guide",
     "die-cutting-and-dielines-guide",
+  ],
+  "custom-rigid-boxes": [
+    "custom-rigid-boxes-guide",
+    "die-cutting-and-dielines-guide",
+    "gift-box-ideas-for-brands",
+    "packaging-inserts-guide",
   ],
   "custom-perfume-boxes": [
     "custom-perfume-packaging-guide",
