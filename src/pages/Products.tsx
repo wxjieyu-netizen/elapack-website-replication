@@ -75,7 +75,7 @@ export default function Products() {
                 <div className="catalog-card-image">
                   <img
                     src={product.image}
-                    alt={product.image.endsWith("product-coming-soon.svg") ? "" : product.name}
+                    alt={product.image.endsWith("product-coming-soon.svg") ? `${product.name} - Product photo pending` : product.name}
                     loading="lazy"
                     width={1254}
                     height={1254}

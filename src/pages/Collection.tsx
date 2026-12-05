@@ -81,7 +81,7 @@ export default function Collection({ slug }: { slug: string }) {
                 className={`catalog-card reveal reveal-delay-${(i % 4) + 1}`}
               >
                 <div className="catalog-card-image">
-                  <img src={product.image} alt={product.image.endsWith("product-coming-soon.svg") ? "" : product.name} loading="lazy" width={1254} height={1254} />
+                  <img src={product.image} alt={product.image.endsWith("product-coming-soon.svg") ? `${product.name} - Product photo pending` : product.name} loading="lazy" width={1254} height={1254} />
                   <span className="catalog-category">{product.category}</span>
                   {product.image.endsWith("product-coming-soon.svg") && <span className="catalog-image-pending">Product photo pending</span>}
                 </div>
