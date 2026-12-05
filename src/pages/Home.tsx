@@ -667,6 +667,30 @@ export default function Home() {
               <span className="text-link-arrow">→</span>
             </Link>
           </div>
+          <div className="home-case-proof-grid reveal">
+            <Link
+              to="/case-studies/velvet-gwp-pouches-beauty-brand/"
+              className="home-case-proof-card"
+              style={{ textDecoration: "none" }}
+            >
+              <span className="home-case-proof-meta">Velvet pouches · Beauty · UK/Europe</span>
+              <h3 className="home-case-proof-title">Velvet Gift-with-Purchase Pouches for a UK Beauty Brand</h3>
+              <p className="home-case-proof-outcome">
+                First order of 1,400 pieces shipped on time — then a reorder of 5,000, and reorders still growing.
+              </p>
+            </Link>
+            <Link
+              to="/case-studies/jewelry-drawer-box-pouch-set/"
+              className="home-case-proof-card"
+              style={{ textDecoration: "none" }}
+            >
+              <span className="home-case-proof-meta">Box and pouch set · Fine jewelry · United States</span>
+              <h3 className="home-case-proof-title">A Matched Box-and-Pouch Set for a US Fine Jewelry Brand</h3>
+              <p className="home-case-proof-outcome">
+                Box and pouch colour-matched to ΔE ≤ 2.0; repeat reorders since delivery.
+              </p>
+            </Link>
+          </div>
         </div>
       </section>
 

@@ -4491,9 +4491,62 @@ a.contact-value:hover {
   outline-offset: 3px;
 }
 
+/* Desktop: form-first — the quote button reads solid sage, WhatsApp reads
+   glass. Mobile (<=860px) keeps the base weights: WhatsApp solid, quote
+   glass. Scoped to the two CTA pairs only; standalone quote links
+   ("Discuss Your Project", "Start Your Project") and "Back to Products"
+   keep their glass style on both breakpoints. */
+@media (min-width: 861px) {
+  .product-quote-actions .pd-btn-glass,
+  .product-contact-actions .pd-btn-glass {
+    background: var(--color-accent);
+    border-color: transparent;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    animation: none;
+  }
+
+  .product-quote-actions .pd-btn-glass:hover,
+  .product-contact-actions .pd-btn-glass:hover {
+    background:
+      radial-gradient(130% 180% at 15% -10%, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 58%),
+      linear-gradient(115deg, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0.20) 60%, rgba(255, 255, 255, 0.28));
+    background-size: 230% 230%, 100% 100%;
+    border-color: rgba(43, 43, 43, 0.06);
+    -webkit-backdrop-filter: blur(28px) saturate(190%);
+    backdrop-filter: blur(28px) saturate(190%);
+    animation: pd-glass-drift 9s ease-in-out infinite alternate;
+  }
+
+  .product-quote-actions .pd-btn-sage,
+  .product-contact-actions .pd-btn-sage {
+    background:
+      radial-gradient(130% 180% at 15% -10%, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 58%),
+      linear-gradient(115deg, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0.20) 60%, rgba(255, 255, 255, 0.28));
+    background-size: 230% 230%, 100% 100%;
+    border-color: rgba(43, 43, 43, 0.06);
+    -webkit-backdrop-filter: blur(28px) saturate(190%);
+    backdrop-filter: blur(28px) saturate(190%);
+    animation: pd-glass-drift 9s ease-in-out infinite alternate;
+  }
+
+  .product-quote-actions .pd-btn-sage:hover,
+  .product-contact-actions .pd-btn-sage:hover {
+    background: var(--color-accent);
+    border-color: transparent;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    animation: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .pd-btn-glass,
-  .pd-btn-sage:hover {
+  .pd-btn-sage:hover,
+  .product-quote-actions .pd-btn-sage,
+  .product-contact-actions .pd-btn-sage,
+  .product-quote-actions .pd-btn-glass:hover,
+  .product-contact-actions .pd-btn-glass:hover {
     animation: none;
   }
 }
