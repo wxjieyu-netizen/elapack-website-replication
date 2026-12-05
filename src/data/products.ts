@@ -1813,7 +1813,7 @@ export const products: Product[] = [
     shortDesc:
       "Satin drawstring wig bag; confirm dimensions, fabric contact and logo method on the proposed sample.",
     description:
-      "A satin drawstring bag option for wigs and hair extensions. Confirm the packed item dimensions, fabric contact, closure and proposed logo method on a sample before ordering. Product photography is in progress; request a stock sample to see and feel the material before ordering.",
+      "A satin drawstring bag option for wigs and hair extensions. Confirm the packed item dimensions, fabric contact, closure and proposed logo method on a sample before ordering.",
     image: "/images/products/custom-satin-wig-bag/custom-satin-wig-bag-hero.webp",
     gallery: [
       "/images/products/custom-satin-wig-bag/custom-satin-wig-bag-hero.webp",
