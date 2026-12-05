@@ -360,22 +360,22 @@ export default function Contact() {
                       <div className="form-row">
                         <div className="form-group">
                           <label htmlFor="dimensions">Product / Pack Dimensions</label>
-                          <input id="dimensions" name="dimensions" type="text" placeholder="e.g. 90 x 90 x 40 mm, for a 50 ml bottle" />
+                          <input id="dimensions" name="dimensions" type="text" placeholder="e.g. 90 × 90 × 40 mm (50 ml)" />
                         </div>
                         <div className="form-group">
                           <label htmlFor="material">Material</label>
-                          <input id="material" name="material" type="text" placeholder="e.g. rigid board, velvet, cotton, microfiber" />
+                          <input id="material" name="material" type="text" placeholder="e.g. rigid board, velvet, cotton" />
                         </div>
                       </div>
 
                       <div className="form-row">
                         <div className="form-group">
                           <label htmlFor="finish_insert">Finish / Insert</label>
-                          <input id="finish_insert" name="finish_insert" type="text" placeholder="e.g. foil, emboss, EVA / velvet insert" />
+                          <input id="finish_insert" name="finish_insert" type="text" placeholder="e.g. foil, emboss, EVA insert" />
                         </div>
                         <div className="form-group">
                           <label htmlFor="logo_method">Logo Method</label>
-                          <input id="logo_method" name="logo_method" type="text" placeholder="e.g. hot stamp, silkscreen, woven label" />
+                          <input id="logo_method" name="logo_method" type="text" placeholder="e.g. hot stamp, silkscreen" />
                         </div>
                       </div>
 
@@ -396,8 +396,11 @@ export default function Contact() {
                       </div>
 
                       <div className="form-group">
-                        <label htmlFor="reference_link">Reference Link (artwork / example)</label>
-                        <input id="reference_link" name="reference_link" type="text" placeholder="Paste a link to artwork or a reference product" />
+                        <label htmlFor="reference_link">Reference Link (artwork / dieline / example)</label>
+                        <input id="reference_link" name="reference_link" type="text" placeholder="Google Drive / Dropbox / WeTransfer URL" />
+                        <span className="form-reassure" style={{ display: "block", textAlign: "left", marginTop: "0.4rem", fontSize: "0.8rem" }}>
+                          Have PDF/AI dielines? Share a cloud link above or email files directly to <a href="mailto:tina@elapack.com" style={{ textDecoration: "underline" }}>tina@elapack.com</a>.
+                        </span>
                       </div>
 
                       {(!selectedProduct || selectedProduct.industries.some((i) => i === "Jewelry" || i.startsWith("Eyewear"))) && (

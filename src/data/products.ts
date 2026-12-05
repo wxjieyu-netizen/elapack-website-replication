@@ -1528,7 +1528,7 @@ export const products: Product[] = [
     image: "/images/products/kraft-paper-shopping-bag/paper-gift-bag-hero.webp",
     gallery: [
       "/images/products/kraft-paper-shopping-bag/paper-gift-bag-hero.webp",
-      "/images/carousel/kraft-bag.png",
+      "/images/carousel/kraft-bag.webp",
     ],
     galleryAlts: [
       "Cream white card paper gift bag with burgundy satin ribbon handles and a gold foil logo",

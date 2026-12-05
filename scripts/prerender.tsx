@@ -73,7 +73,7 @@ const ROUTES = [
 
 /** Static title per route (product pages compose their own from the slug). */
 const STATIC_TITLES: Record<string, string> = {
-  "/": "Custom Luxury Packaging with Logo — Rigid Boxes, Pouches & Sets from 200 Pcs | ELAPACK",
+  "/": "Custom Luxury Packaging | Boxes & Pouches from 200 Pcs | ELAPACK",
   "/products/custom-velvet-pouches": "Custom Velvet & Suede Pouches with Logo — Drawstring, Envelope & Zip | ELAPACK",
   "/products/custom-press-on-nail-boxes": "Custom Press-on Nail Boxes with Logo — From 200 Pcs | ELAPACK",
   "/products/custom-ring-boxes": "Custom Ring Boxes & Engagement Ring Boxes with Logo — Slim, Octagon & Drawer | ELAPACK",
@@ -211,7 +211,7 @@ const STATIC_DESCRIPTIONS: Record<string, string> = {
     "Lustrous satin pouches with drawstring or flap closure for jewelry, beauty and gifts — your colour, size and logo. MOQ 200 pcs, samples in 3–5 days. Request a quote.",
   "/products/kraft-paper-shopping-bag":
     "Custom paper gift bags and shopping bags with your logo — 250 g white card with foil and rope handles, or 150 g kraft with one-colour print. Four standard sizes, MOQ 200.",
-  "/": "ELAPACK makes custom luxury packaging for jewelry, beauty, fragrance and gift brands — rigid boxes, velvet pouches, shopping bags and coordinated sets with your logo, from 200 pieces.",
+  "/": "Custom luxury packaging for jewelry, beauty & gift brands — rigid boxes, velvet pouches, bags & sets with your logo, from 200 pcs.",
   "/pouches-bags": "Custom pouches and bags with your logo — velvet, cotton, satin, muslin, microfiber and non-woven, drawstring, zip or envelope, made to your size from 200 pieces. DDP to the US on request.",
   "/boxes": "Custom rigid boxes in two-piece, magnetic flap, drawer and folding structures, with EVA, sponge, pulp or flocked inserts. MOQ 200 pcs; samples in 3–5 days.",
   "/sets": "Custom packaging sets with your logo — box, pouch and insert as one set, Pantone colour-matched. Each component from 200 pieces, made in one factory.",

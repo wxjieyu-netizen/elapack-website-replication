@@ -133,7 +133,7 @@ const caseStudies = [
     client: "Retail Shopping Bag",
     category: "Retail Packaging",
     solution: "Kraft Bag Options",
-    image: "/images/carousel/kraft-bag.png",
+    image: "/images/carousel/kraft-bag.webp",
     points: ["Confirm bag dimensions and handle style", "Share artwork and print requirements", "Request a quote for your order quantity"],
   },
   {
@@ -148,14 +148,14 @@ const caseStudies = [
     client: "Jewelry Presentation",
     category: "Jewelry Packaging",
     solution: "Display Box Options",
-    image: "/images/carousel/black-leather-box.png",
+    image: "/images/carousel/black-leather-box.webp",
     points: ["Match the insert to the jewelry piece", "Confirm finish and branding placement", "Check stock-size or custom tooling needs"],
   },
   {
     client: "Beauty & Fragrance",
     category: "Beauty Packaging",
     solution: "Presentation Box Options",
-    image: "/images/carousel/exec-d88bc44e-a36e-4f12-b991-f3f746e07e39.png",
+    image: "/images/carousel/exec-d88bc44e-a36e-4f12-b991-f3f746e07e39.webp",
     points: ["Share bottle or product dimensions", "Select box structure and surface finish", "Confirm quantities and sample requirements"],
   },
 ];

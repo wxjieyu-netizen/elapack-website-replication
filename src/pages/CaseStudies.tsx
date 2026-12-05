@@ -353,14 +353,7 @@ export default function CaseStudies() {
 
       <section className="section">
         <div className="container">
-          <div
-            className="reveal"
-            style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
-              gap: "1.5rem",
-            }}
-          >
+          <div className="case-studies-grid reveal">
             {CASES.map((c) => (
               <Link
                 key={c.slug}

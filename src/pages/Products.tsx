@@ -65,6 +65,9 @@ export default function Products() {
       {/* Product Grid */}
       <section className="section products-section">
         <div className="container">
+          <h2 className="visually-hidden">
+            {activeCategory === "All" ? "All Custom Packaging Products" : activeCategory}
+          </h2>
           <div className="catalog-grid">
             {filtered.map((product, i) => (
               <Link

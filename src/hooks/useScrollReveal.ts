@@ -1,33 +1,59 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
+function revealElement(el: Element) {
+  el.classList.add("is-visible");
+  // A re-render that changes an element's className rewrites the
+  // whole attribute and drops the class above, which would leave the
+  // element stuck on `.reveal { opacity: 0 }` forever. The data
+  // attribute is never managed by React, so it survives.
+  el.setAttribute("data-revealed", "");
+}
+
 export function useScrollReveal() {
   const { pathname, search } = useLocation();
 
   useEffect(() => {
+    const elements = Array.from(document.querySelectorAll(".reveal"));
+
+    const revealVisibleOrPassed = () => {
+      const cutoff = window.innerHeight * 1.15;
+      elements.forEach((el) => {
+        if (el.hasAttribute("data-revealed")) return;
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= cutoff) {
+          revealElement(el);
+        }
+      });
+    };
+
+    // Reveal above-the-fold and already-scrolled elements synchronously on mount
+    revealVisibleOrPassed();
+
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            // A re-render that changes an element's className rewrites the
-            // whole attribute and drops the class above, which would leave the
-            // element stuck on `.reveal { opacity: 0 }` forever. The data
-            // attribute is never managed by React, so it survives.
-            entry.target.setAttribute("data-revealed", "");
+            revealElement(entry.target);
             observer.unobserve(entry.target);
           }
         });
       },
-      // threshold 0.15 made any block taller than ~6.5x the viewport
-      // (article bodies are 4000-6000px) permanently stuck at opacity:0
-      // on short windows — the reveal never fired and the page looked blank.
-      { threshold: 0, rootMargin: "0px 0px -60px 0px" }
+      { threshold: 0, rootMargin: "200px 0px 120px 0px" }
     );
 
-    const elements = document.querySelectorAll(".reveal");
-    elements.forEach((el) => observer.observe(el));
+    elements.forEach((el) => {
+      if (!el.hasAttribute("data-revealed")) {
+        observer.observe(el);
+      }
+    });
 
-    return () => observer.disconnect();
+    // Fallback for jump-scrolls (e.g. anchor links or programmatic scrollTo)
+    window.addEventListener("scroll", revealVisibleOrPassed, { passive: true });
+
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("scroll", revealVisibleOrPassed);
+    };
   }, [pathname, search]);
 }
