@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-label="PPWR key dates at a glance">
+  <rect width="800" height="470" fill="#F8F8F8"/>
+  <text x="40" y="38" font-family="Montserrat, Arial, sans-serif" font-size="17" font-weight="600" fill="#4a4a4a">PPWR key dates at a glance</text>
+  <line x1="150" y1="62" x2="150" y2="412" stroke="#A3B18A" stroke-width="2"/>
+  <g font-family="Montserrat, Arial, sans-serif">
+    <circle cx="150" cy="92" r="7" fill="#A3B18A"/>
+    <text x="40" y="88" font-size="15" font-weight="600" fill="#4a4a4a">12 Aug 2026</text>
+    <text x="176" y="88" font-size="15" font-weight="600" fill="#4a4a4a">General application</text>
+    <text x="176" y="110" font-size="13" fill="#808080">Art. 71 — individual provisions can have separate dates</text>
+
+    <circle cx="150" cy="158" r="7" fill="#A3B18A"/>
+    <text x="40" y="154" font-size="15" font-weight="600" fill="#4a4a4a">12 Feb 2028</text>
+    <text x="176" y="154" font-size="15" font-weight="600" fill="#4a4a4a">Sales-packaging empty-space minimisation</text>
+    <text x="176" y="176" font-size="13" fill="#808080">Art. 24(4)</text>
+
+    <circle cx="150" cy="224" r="7" fill="#A3B18A"/>
+    <text x="40" y="220" font-size="15" font-weight="600" fill="#4a4a4a">1 Jan 2030*</text>
+    <text x="176" y="220" font-size="15" font-weight="600" fill="#4a4a4a">Design-for-recycling grades; 50% empty-space cap</text>
+    <text x="176" y="242" font-size="13" fill="#808080">Art. 6(2)–(3); Art. 24(1) — grouped, transport and e-commerce packaging</text>
+
+    <circle cx="150" cy="290" r="7" fill="#A3B18A"/>
+    <text x="40" y="286" font-size="15" font-weight="600" fill="#4a4a4a">1 Jan 2035*</text>
+    <text x="176" y="286" font-size="15" font-weight="600" fill="#4a4a4a">Recycled-at-scale requirement</text>
+    <text x="176" y="308" font-size="13" fill="#808080">Art. 6(2)</text>
+
+    <circle cx="150" cy="356" r="7" fill="#A3B18A"/>
+    <text x="40" y="352" font-size="15" font-weight="600" fill="#4a4a4a">1 Jan 2038</text>
+    <text x="176" y="352" font-size="15" font-weight="600" fill="#4a4a4a">Grade A or B market requirement</text>
+    <text x="176" y="374" font-size="13" fill="#808080">Art. 6(3), subject to the Article 6 framework and exemptions</text>
+  </g>
+  <text x="40" y="432" font-family="Montserrat, Arial, sans-serif" font-size="12.5" fill="#808080">* Date is conditional on later delegated or implementing acts — see the table in this guide for the full conditions.</text>
+</svg>

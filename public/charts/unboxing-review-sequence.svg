@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 210" role="img" aria-label="Unboxing review sequence: product and route, fit and access, information, decoration">
+  <rect width="920" height="210" fill="#F8F8F8"/>
+  <g font-family="Montserrat, Arial, sans-serif">
+    <rect x="20" y="40" width="195" height="130" rx="6" fill="#ffffff" stroke="#808080" stroke-width="1.5"/>
+    <rect x="20" y="40" width="195" height="8" rx="4" fill="#A3B18A"/>
+    <text x="36" y="82" font-size="15" font-weight="600" fill="#4a4a4a">1 · Product and route</text>
+    <text x="36" y="106" font-size="12.5" fill="#808080">What can be damaged,</text>
+    <text x="36" y="124" font-size="12.5" fill="#808080">and how will the pack</text>
+    <text x="36" y="142" font-size="12.5" fill="#808080">travel?</text>
+
+    <text x="222" y="112" font-size="26" fill="#808080">→</text>
+
+    <rect x="250" y="40" width="195" height="130" rx="6" fill="#ffffff" stroke="#808080" stroke-width="1.5"/>
+    <rect x="250" y="40" width="195" height="8" rx="4" fill="#A3B18A"/>
+    <text x="266" y="82" font-size="15" font-weight="600" fill="#4a4a4a">2 · Fit and access</text>
+    <text x="266" y="106" font-size="12.5" fill="#808080">Is the item retained</text>
+    <text x="266" y="124" font-size="12.5" fill="#808080">and removable?</text>
+
+    <text x="452" y="112" font-size="26" fill="#808080">→</text>
+
+    <rect x="480" y="40" width="195" height="130" rx="6" fill="#ffffff" stroke="#808080" stroke-width="1.5"/>
+    <rect x="480" y="40" width="195" height="8" rx="4" fill="#A3B18A"/>
+    <text x="496" y="82" font-size="15" font-weight="600" fill="#4a4a4a">3 · Information</text>
+    <text x="496" y="106" font-size="12.5" fill="#808080">Can the user find</text>
+    <text x="496" y="124" font-size="12.5" fill="#808080">required instructions?</text>
+
+    <text x="682" y="112" font-size="26" fill="#808080">→</text>
+
+    <rect x="710" y="40" width="195" height="130" rx="6" fill="#ffffff" stroke="#808080" stroke-width="1.5"/>
+    <rect x="710" y="40" width="195" height="8" rx="4" fill="#A3B18A"/>
+    <text x="726" y="82" font-size="15" font-weight="600" fill="#4a4a4a">4 · Decoration</text>
+    <text x="726" y="106" font-size="12.5" fill="#808080">Does the finish meet</text>
+    <text x="726" y="124" font-size="12.5" fill="#808080">the brief within</text>
+    <text x="726" y="142" font-size="12.5" fill="#808080">budget?</text>
+  </g>
+  <text x="20" y="198" font-family="Montserrat, Arial, sans-serif" font-size="12.5" fill="#808080">Review in this order; the table in this guide adds the evidence for each step.</text>
+</svg>
