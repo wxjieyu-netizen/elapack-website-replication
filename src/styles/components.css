@@ -422,9 +422,75 @@
   background: var(--color-primary-dark);
 }
 
+.quote-dock-close {
+  appearance: none;
+  border: 0;
+  background: none;
+  padding: 0.25rem 0.5rem;
+  font-size: 1.05rem;
+  line-height: 1;
+  color: var(--color-text-soft);
+  cursor: pointer;
+  transition: color var(--transition);
+}
+
+.quote-dock-close:hover {
+  color: var(--color-text);
+}
+
+/* Collapsed state: a small pill that re-opens the bar on click. */
+.quote-dock-capsule {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  z-index: 900;
+  display: none;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--color-primary);
+  border-radius: 999px;
+  box-shadow: var(--shadow-md);
+  padding: 0.5rem 0.5rem 0.5rem 1.25rem;
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: opacity 0.4s var(--ease), transform 0.4s var(--ease);
+}
+
+.quote-dock-capsule.is-visible {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+.quote-dock-capsule-cta {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.quote-dock-capsule .quote-dock-close {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.quote-dock-capsule .quote-dock-close:hover {
+  color: #fff;
+}
+
 @media (min-width: 861px) {
   .quote-dock {
     display: flex;
+  }
+
+  .quote-dock-capsule {
+    display: flex;
+  }
+
+  /* Bottom safety margin so the fixed dock never covers page content. */
+  body.has-quote-dock {
+    padding-bottom: 96px;
   }
 }
 
